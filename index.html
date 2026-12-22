@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>tivinbplus — 为大屏直播而生的极速 IPTV 播放器</title>
+  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极速 IPTV 直播播放器。支持 FCC 毫秒级换台，基于 Rust 内核、本地 SQLite 缓存与原生硬解/bwdif 反交错管线，无广告、无账号、启动即播。" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/app-icon.png" alt="tivinbplus 图标" class="brand-mark" width="32" height="32" />
+        <span>tivinbplus</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#features">核心特性</a>
+        <a href="#platforms">多端支持</a>
+        <a href="#specs">技术规格</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="./en/index.html" class="lang-pill" aria-label="Switch to English">EN</a>
+        <a href="#download" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">获取应用</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge-row">
+          <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
+          <span class="pill">Android TV 8.0+</span>
+          <span class="pill">macOS 14+ (Apple Silicon)</span>
+          <span class="pill">FCC 毫秒级换台</span>
+          <span class="pill">Rust 内核 · 无广告无账号</span>
+        </div>
+
+        <h1>为大屏直播而生的<br />极速 IPTV 播放器</h1>
+        <p class="hero-lead">
+          启动即进入直播画面，没有臃肿首页。tivinbplus 将协议解析、SQLite 缓存与本地代理收敛在同一个 Rust 内核中，<strong>原生支持 FCC 毫秒级快速换台</strong>，并专注解决 <strong>1080i 隔行</strong>、<strong>4K HEVC HDR10/HLG</strong> 与 <strong>万级频道秒搜</strong> 这些真正影响观感的难题。
+        </p>
+
+        <div class="hero-cta" id="download">
+          <a href="#platforms" class="btn btn-primary">查看支持平台与版本</a>
+          <a href="./privacy.html" class="btn btn-secondary">隐私政策与合规说明</a>
+        </div>
+        <p class="hero-note">
+          注：tivinbplus 仅提供本地播放器能力，不内置、不提供、不推荐任何电视频道或订阅源。
+        </p>
+
+        <div class="tv-stage" aria-label="tivinbplus 电视端界面示意">
+          <aside class="tv-drawer">
+            <div class="tv-drawer-title">频道</div>
+            <div class="tv-drawer-sub">128 个 · 央视与卫视（示例）</div>
+            <div class="tv-tabs">
+              <span>订阅</span>
+              <span>›</span>
+              <span>分组</span>
+              <span>›</span>
+              <span class="active">频道</span>
+            </div>
+            <div class="tv-channel-list">
+              <div class="tv-ch">
+                <span class="tv-ch-num">001</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">演示频道 4K</div>
+                  <div class="tv-ch-epg">正在播出 · 晚间纪录片</div>
+                </div>
+                <span class="tv-tag">4K</span>
+              </div>
+              <div class="tv-ch focused">
+                <span class="tv-ch-num">002</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">演示体育高清</div>
+                  <div class="tv-ch-epg">正在播出 · 赛事直播</div>
+                </div>
+                <span class="tv-tag">50p</span>
+              </div>
+              <div class="tv-ch">
+                <span class="tv-ch-num">003</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">演示综合频道</div>
+                  <div class="tv-ch-epg">正在播出 · 新闻联播时段</div>
+                </div>
+                <span class="tv-tag">1080i</span>
+              </div>
+              <div class="tv-ch">
+                <span class="tv-ch-num">004</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">演示影院</div>
+                  <div class="tv-ch-epg">可回放 · 经典影片重播</div>
+                </div>
+                <span class="tv-tag">回看</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="tv-canvas">
+            <div class="tv-top-right">
+              <span class="tv-ch-badge">002</span>
+              <span class="tv-clock">20:30</span>
+            </div>
+
+            <div class="tv-bottom-card">
+              <div class="tv-card-head">
+                <h3>演示体育高清</h3>
+                <span class="tv-spec">1080i · 50fps · H.264 · bwdif</span>
+                <span class="tv-spec">预热命中</span>
+              </div>
+              <div class="tv-epg-line">20:00 – 22:00 &nbsp; 赛事直播 · 下一档 22:00 赛后集锦</div>
+              <div class="tv-progress"><span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="tv-preview-caption">界面结构示意：左侧扁平化三列抽屉 + 右上角频道号/时钟 + 底部磨砂频道信息卡（实际运行使用你自己的订阅源）。</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">核心优势</div>
+          <h2>不是又一个“列表播放器”，而是围绕直播体验重写的播放链路</h2>
+          <p>把复杂留在 Rust 内核和渲染管线里，把简单留给遥控器。</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>FCC 毫秒级换台与预热</h3>
+            <p>支持运营商 <strong>FCC 快速换台</strong>参数（如配合 <code>rtp2httpd</code> 等上游实现毫秒级出帧）；同时内置仅绑定本地回环地址（<code>127.0.0.1</code>）的 Rust HTTP 代理，提供邻台预拉流、TS 解复用、fMP4/AU 双模供流与多源自动故障切换。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>1080i 反交错与 4K HDR 直通</h3>
+            <p>渐进式 4K H.265 HDR10/HLG 走系统原生硬解与色彩管线；tvOS 隔行（1080i / MBAFF）流启用 FFmpeg <code>bwdif</code> 自适应反交错并按 VUI 色彩标记输出，配合显示模式去重与冷却防抖，缓解电视/投影频繁黑屏握手。</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📺</div>
+            <h3>启动即播的极简交互</h3>
+            <p>扁平暗色影院风格，无首页广告，无账号体系。三端统一“订阅 › 分组 › 频道 › 节目单/回放”抽屉结构，支持长按收藏、回放暂停加速选点与万级频道 SQLite 毫秒级筛选。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">多端同源</div>
+          <h2>一套 Rust 内核，覆盖客厅大屏与桌面</h2>
+          <p>无论家里是 Apple TV、Android TV 还是 Mac，都有同样熟悉的频道管理、收藏与回放体验。</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="平台切换">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tvos">Apple TV (tvOS)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="macos">macOS</button>
+        </div>
+
+        <div class="tab-panel active" data-tab-panel="tvos" role="tabpanel">
+          <div>
+            <div class="meta">tvOS 17+ · SwiftUI + Rust (UniFFI) + FFmpeg</div>
+            <h3>为 Siri Remote 深度调优</h3>
+            <p>针对 Apple TV 焦点引擎与显示匹配机制专门优化，兼顾流畅滚动与高画质直播。</p>
+            <ul class="check-list">
+              <li>渐进流（含 4K HEVC HDR）走本地代理 fMP4/HLS + AVPlayer 原生管线</li>
+              <li>隔行 1080i / 特殊音频 / 回放走 FFmpeg 软解 + <code>bwdif</code> 反交错与 PCM 同步</li>
+              <li>手动 <code>AVDisplayManager</code> 帧率与动态范围匹配（25→50 / 30→60 归一化 + 冷却防抖）</li>
+              <li>频道列长按确认键 2 秒回到顶部，返回键精准回到锚定频道</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">获取方式</span>
+              <span class="spec-value">App Store / TestFlight 上线筹备中</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">本地数据目录</span>
+              <span class="spec-value">沙盒 SQLite + 台标 LRU 缓存（可自定义上限）</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">诊断面板</span>
+              <span class="spec-value">可选显示解码路径、帧率、丢帧、显示模式与首帧耗时</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="android" role="tabpanel">
+          <div>
+            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer + Rust (UniFFI)</div>
+            <h3>原生硬解直通，轻量低功耗</h3>
+            <p>不打包 FFmpeg 软解，充分利用 Android TV SoC 的 MediaCodec 硬件解码与 SurfaceView 直通管线。</p>
+            <ul class="check-list">
+              <li>Media3 ExoPlayer 1.5.1 + MediaCodec 硬解 + SurfaceView 直通输出</li>
+              <li>支持无缝帧率匹配（Android 11+）、可选 Tunneling 解码（实验）</li>
+              <li>支持数字键直达频道号、长按收藏、三列抽屉与节目回放加速定位</li>
+              <li>与 tvOS 版共享 Rust 内核，M3U/Xtream/EPG/回放模板规则完全一致</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">获取方式</span>
+              <span class="spec-value">Google Play / Release APK 上线筹备中</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">兼容说明</span>
+              <span class="spec-value">组播流（udp/rtp）建议配合 rtp2httpd 或 udpxy 转 HTTP 单播</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">架构支持</span>
+              <span class="spec-value">arm64-v8a / armeabi-v7a / x86_64</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="macos" role="tabpanel">
+          <div>
+            <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
+            <h3>桌面端的全键盘与触控板直播工具</h3>
+            <p>复用同一套 Rust 内核与播放引擎，适合在书房或副屏随时打开看直播与回放。</p>
+            <ul class="check-list">
+              <li>完整键盘映射：方向键换台/切列、数字键跳台、<code>⌘F</code> 搜索、<code>F</code> 收藏/全屏</li>
+              <li>支持鼠标滚轮、触控板与 Magic Mouse 滑动手势</li>
+              <li>与 tvOS 版一致的底部频道信息卡、收藏心形与回放进度交互</li>
+              <li>原生窗口体验，按 <code>?</code> 或 <code>H</code> 随时查看快捷键速查</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">获取方式</span>
+              <span class="spec-value">macOS arm64 安装包筹备中</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">显示说明</span>
+              <span class="spec-value">跟随 macOS 系统显示模式输出</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">技术规格</div>
+          <h2>透明、克制、面向本地优先</h2>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-row">
+            <span class="spec-label">播放列表协议</span>
+            <span class="spec-value">M3U / M3U8（含 tvg-id、tvg-logo、catchup 属性）、Xtream Codes</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">节目指南 (EPG)</span>
+            <span class="spec-value">XMLTV、M3U url-tvg、Xtream xmltv.php</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">回放模板</span>
+            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">存储与隐私</span>
+            <span class="spec-value">本地 SQLite (WAL) 存储，无账号体系，无广告与第三方追踪 SDK</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">快速换台与故障切换</span>
+            <span class="spec-value">FCC 毫秒级换台支持（保留源 FCC 参数）、邻台预热、多源测速与自动切换</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">开源组件说明</span>
+            <span class="spec-value">tvOS / macOS 版内含裁剪版 FFmpeg（LGPL 2.1+）</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">常见问题</div>
+          <h2>开始使用前你可能想知道的</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>tivinbplus 自带电视频道或订阅源吗？</summary>
+            <div class="faq-body">
+              不自带。tivinbplus 是一个纯本地视频播放器工具，不提供、不内置、也不推荐任何电视直播频道或第三方 IPTV 服务。你需要添加自己合法拥有的 M3U / M3U8 列表或 Xtream Codes 账号后方可播放。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>为什么有些 1080i 频道在别的播放器上会卡顿或锯齿，在这里更顺滑？</summary>
+            <div class="faq-body">
+              在 Apple TV 上，系统原生 AVPlayer 并不擅长处理隔行扫描的原始 TS 流（1080i / MBAFF）。tivinbplus 在识别到隔行流后会自动切换到本地 AU 供帧路径，由裁剪版 FFmpeg 执行成熟的 <code>bwdif</code> 自适应反交错并同步输出，同时配合显示刷新率匹配减少帧率拍频抖动。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>连接投影仪开启“匹配帧率与动态范围”时频繁黑屏怎么办？</summary>
+            <div class="faq-body">
+              投影仪（尤其是激光/DLP 投影）的 HDMI 锁相时间通常明显长于电视，在 SDR 与 HDR10/HLG 或不同刷新率间频繁切换会出现短暂黑屏。tivinbplus 已在 tvOS 端加入了模式去重与切换冷却保护；若你的观看内容以国内 SDR 直播为主，也可以在设置中仅保留帧率匹配或将 Apple TV 输出固定在 4K SDR 50Hz。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>会收集我的订阅源地址或观看记录吗？</summary>
+            <div class="faq-body">
+              不会。你的订阅源、频道列表、收藏、EPG 与播放设置全部保存在你自己的设备本地数据库中，应用不包含账号系统、广告 SDK 或行为统计上报。详情可查看 <a href="./privacy.html" style="color: var(--accent-blue); text-decoration: underline;">隐私政策</a>。
+            </div>
+          </details>
+        </div>
+
+        <div class="disclaimer">
+          <strong>免责声明：</strong>tivinbplus 是一款通用流媒体播放器软件，本身不包含任何受版权保护的音视频内容。用户应确保所导入的播放列表与视频源来源合法，并遵守所在地区的法律法规。
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 tivinbplus. 仅作为播放器软件提供。</div>
+      <div class="footer-links">
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./en/index.html">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./site.js"></script>
+</body>
+</html>

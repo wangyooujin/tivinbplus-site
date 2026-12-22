@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 / Privacy Policy — tivinbplus</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/app-icon.png" alt="tivinbplus 图标" class="brand-mark" width="32" height="32" />
+        <span>tivinbplus</span>
+      </a>
+      <div class="nav-actions">
+        <a href="./index.html" class="lang-pill">返回中文首页</a>
+        <a href="./en/index.html" class="lang-pill">English Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container doc-page">
+    <h1>隐私政策 / Privacy Policy</h1>
+    <p class="doc-meta">最后更新：2026-12-22 · 适用范围：tivinbplus（tvOS / Android TV / macOS）</p>
+
+    <h2>中文说明</h2>
+    <p>tivinbplus 是一款本地优先的 IPTV 直播播放器。我们不设账号系统，不展示广告，不接入第三方统计或追踪 SDK，也不会将你的个人数据上传至开发者服务器。</p>
+    <ul>
+      <li><strong>本地存储的数据</strong>：你手动添加的订阅源（M3U / Xtream Codes）、EPG 地址、频道列表、收藏、播放设置与台标缓存，仅保存在你设备本地的 SQLite 数据库及应用缓存目录中。</li>
+      <li><strong>网络请求</strong>：应用仅在你主动添加、刷新或播放时，直接向你填写的订阅源 URL、EPG URL 或台标 URL 发起连接。本地代理服务仅绑定 <code>127.0.0.1</code> 回环地址，不对外网暴露。</li>
+      <li><strong>数据删除</strong>：你可以随时在应用内删除订阅源、清理台标缓存，或直接卸载应用以移除全部本地数据。</li>
+      <li><strong>内容声明</strong>：tivinbplus 仅作为视频播放器提供，不包含、不分发任何音视频频道内容。</li>
+    </ul>
+
+    <h2>English Summary</h2>
+    <p>tivinbplus is a local-first IPTV media player. It requires no user account, displays no ads, includes no third-party analytics or tracking SDKs, and does not upload your data to any developer-operated servers.</p>
+    <ul>
+      <li><strong>On-device storage</strong>: Playlists (M3U / Xtream Codes), EPG URLs, channel lists, favorites, playback preferences, and cached channel logos are stored locally in SQLite and app cache directories on your device.</li>
+      <li><strong>Network requests</strong>: The app connects directly to the playlist, EPG, logo, and stream URLs you configure. Its built-in HTTP loopback proxy binds exclusively to <code>127.0.0.1</code>.</li>
+      <li><strong>Data removal</strong>: You can delete sources or clear logo caches inside the app at any time, or uninstall the app to remove all locally stored data.</li>
+      <li><strong>Content notice</strong>: tivinbplus is strictly a player tool and does not include or distribute any media content or channels.</li>
+    </ul>
+
+    <h2>开源许可 / Open Source Licenses</h2>
+    <p>tvOS 与 macOS 版本包含裁剪构建的 FFmpeg 静态库（基于 LGPL 2.1+ 协议分发），完整许可文本随应用包内的 <code>FFmpeg-LICENSE.txt</code> 一并提供。</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 tivinbplus</div>
+      <div class="footer-links">
+        <a href="./index.html">中文首页</a>
+        <a href="./en/index.html">English</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

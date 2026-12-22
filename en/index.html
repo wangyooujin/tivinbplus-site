@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>tivinbplus — Fast Live IPTV Player for Big Screens</title>
+  <meta name="description" content="tivinbplus is a fast, native IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. Supports FCC millisecond channel switching, powered by a shared Rust core, local SQLite cache, and bwdif deinterlacing with no ads and no accounts." />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="../assets/app-icon.png" alt="tivinbplus icon" class="brand-mark" width="32" height="32" />
+        <span>tivinbplus</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#specs">Specs</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../index.html" class="lang-pill" aria-label="切换至中文">中文</a>
+        <a href="#download" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">Get the App</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge-row">
+          <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
+          <span class="pill">Android TV 8.0+</span>
+          <span class="pill">macOS 14+ (Apple Silicon)</span>
+          <span class="pill">FCC ms Zapping</span>
+          <span class="pill">Rust Core · No Ads · No Accounts</span>
+        </div>
+
+        <h1>A fast IPTV player<br />built for big screens</h1>
+        <p class="hero-lead">
+          Launch straight into live TV with zero cluttered home screens. tivinbplus puts playlist parsing, SQLite caching, and a local loopback proxy into a single Rust core—with <strong>FCC millisecond channel switching</strong>, engineered for <strong>1080i interlaced streams</strong>, <strong>4K HEVC HDR10/HLG</strong>, and <strong>10,000+ channel search</strong>.
+        </p>
+
+        <div class="hero-cta" id="download">
+          <a href="#platforms" class="btn btn-primary">Explore Platforms</a>
+          <a href="../privacy.html" class="btn btn-secondary">Privacy Policy</a>
+        </div>
+        <p class="hero-note">
+          Note: tivinbplus is a media player only. It does not include, provide, or recommend any channels or playlists.
+        </p>
+
+        <div class="tv-stage" aria-label="tivinbplus TV interface preview">
+          <aside class="tv-drawer">
+            <div class="tv-drawer-title">Channels</div>
+            <div class="tv-drawer-sub">128 items · Sample Group</div>
+            <div class="tv-tabs">
+              <span>Sources</span>
+              <span>›</span>
+              <span>Groups</span>
+              <span>›</span>
+              <span class="active">Channels</span>
+            </div>
+            <div class="tv-channel-list">
+              <div class="tv-ch">
+                <span class="tv-ch-num">001</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">Demo 4K UHD</div>
+                  <div class="tv-ch-epg">Now · Nature Documentary</div>
+                </div>
+                <span class="tv-tag">4K</span>
+              </div>
+              <div class="tv-ch focused">
+                <span class="tv-ch-num">002</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">Demo Sports HD</div>
+                  <div class="tv-ch-epg">Now · Live Match Coverage</div>
+                </div>
+                <span class="tv-tag">50p</span>
+              </div>
+              <div class="tv-ch">
+                <span class="tv-ch-num">003</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">Demo News</div>
+                  <div class="tv-ch-epg">Now · Evening Bulletin</div>
+                </div>
+                <span class="tv-tag">1080i</span>
+              </div>
+              <div class="tv-ch">
+                <span class="tv-ch-num">004</span>
+                <div class="tv-ch-info">
+                  <div class="tv-ch-name">Demo Cinema</div>
+                  <div class="tv-ch-epg">Catch-up · Classic Replay</div>
+                </div>
+                <span class="tv-tag">Replay</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="tv-canvas">
+            <div class="tv-top-right">
+              <span class="tv-ch-badge">002</span>
+              <span class="tv-clock">20:30</span>
+            </div>
+
+            <div class="tv-bottom-card">
+              <div class="tv-card-head">
+                <h3>Demo Sports HD</h3>
+                <span class="tv-spec">1080i · 50fps · H.264 · bwdif</span>
+                <span class="tv-spec">Prewarm Hit</span>
+              </div>
+              <div class="tv-epg-line">20:00 – 22:00 &nbsp; Live Match Coverage · Next: 22:00 Highlights</div>
+              <div class="tv-progress"><span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="tv-preview-caption">Interface mockup: flat three-column guide drawer, top-right channel number/clock, and frosted bottom info card (bring your own playlists).</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Why tivinbplus</div>
+          <h2>Engineered around live playback, not bloated media walls</h2>
+          <p>Complexity stays inside the Rust core and rendering pipeline; the remote stays effortless.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>FCC Millisecond Zapping</h3>
+            <p>Preserves operator <strong>FCC (Fast Channel Change)</strong> parameters (e.g. with <code>rtp2httpd</code> upstreams for millisecond-level switching), backed by a loopback-only (<code>127.0.0.1</code>) Rust HTTP proxy with neighbor prewarming, TS demuxing, dual fMP4/AU delivery, and automatic failover.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>1080i bwdif &amp; 4K HDR</h3>
+            <p>Progressive 4K H.265 HDR10/HLG plays through the native hardware pipeline. On tvOS, interlaced 1080i/MBAFF feeds use FFmpeg <code>bwdif</code> deinterlacing with proper VUI colour metadata and debounced display-mode matching.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📺</div>
+            <h3>Instant-On Minimal UI</h3>
+            <p>Dark theater design with zero ads and zero accounts. Consistent Sources › Groups › Channels › Guide/Catch-up navigation, long-press favorites, accelerated paused scrubbing, and instant SQLite search.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Cross-Platform</div>
+          <h2>One Rust core across TV and desktop</h2>
+          <p>Same playlist parsing, EPG, favorites, and catch-up behavior on Apple TV, Android TV, and Mac.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Platforms">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tvos">Apple TV (tvOS)</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="macos">macOS</button>
+        </div>
+
+        <div class="tab-panel active" data-tab-panel="tvos" role="tabpanel">
+          <div>
+            <div class="meta">tvOS 17+ · SwiftUI + Rust (UniFFI) + FFmpeg</div>
+            <h3>Tuned for the Siri Remote</h3>
+            <p>Carefully built around tvOS focus navigation and HDMI display-mode matching for living rooms and projectors.</p>
+            <ul class="check-list">
+              <li>Native AVPlayer fMP4/HLS path for progressive streams including 4K HEVC HDR</li>
+              <li>FFmpeg <code>bwdif</code> software deinterlacing + PCM sync for 1080i / MBAFF &amp; catch-up</li>
+              <li>Manual <code>AVDisplayManager</code> rate/range matching with 25→50 / 30→60 normalization &amp; cooldown</li>
+              <li>Long-press Select (2s) jumps to top; Back restores your anchored channel first</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">Availability</span>
+              <span class="spec-value">App Store / TestFlight coming soon</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">Local Cache</span>
+              <span class="spec-value">On-device SQLite + LRU logo cache with configurable cap</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">Diagnostics Overlay</span>
+              <span class="spec-value">Optional decode path, fps, drops, display mode &amp; startup timing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="android" role="tabpanel">
+          <div>
+            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer + Rust (UniFFI)</div>
+            <h3>Direct Hardware Decoding</h3>
+            <p>Lightweight native playback using Android TV's MediaCodec and SurfaceView passthrough without bundling FFmpeg.</p>
+            <ul class="check-list">
+              <li>Media3 ExoPlayer 1.5.1 + MediaCodec hardware decoding + SurfaceView output</li>
+              <li>Seamless frame-rate matching (Android 11+) and optional tunneling mode</li>
+              <li>Numeric channel jump, long-press favorites, guide drawer &amp; catch-up scrubbing</li>
+              <li>Shares the exact same Rust core rules for M3U, Xtream, EPG, and catch-up URLs</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">Availability</span>
+              <span class="spec-value">Google Play / Release APK coming soon</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">Multicast Note</span>
+              <span class="spec-value">Convert udp/rtp streams to HTTP unicast via rtp2httpd or udpxy</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">ABIs</span>
+              <span class="spec-value">arm64-v8a / armeabi-v7a / x86_64</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="macos" role="tabpanel">
+          <div>
+            <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
+            <h3>Keyboard &amp; Trackpad Live TV</h3>
+            <p>The same Rust core and engine in a native macOS window—built for fast desk viewing.</p>
+            <ul class="check-list">
+              <li>Full keyboard controls: arrows, number jump, <code>⌘F</code> search, <code>F</code> favorite/fullscreen</li>
+              <li>Mouse wheel, trackpad, and Magic Mouse swipe gestures</li>
+              <li>Matching bottom info card, heart indicator, and catch-up progress controls</li>
+              <li>Press <code>?</code> or <code>H</code> anytime for the shortcut cheat sheet</li>
+            </ul>
+          </div>
+          <div class="spec-grid" style="grid-template-columns: 1fr;">
+            <div class="spec-row">
+              <span class="spec-label">Availability</span>
+              <span class="spec-value">macOS arm64 build coming soon</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">Display Output</span>
+              <span class="spec-value">Follows system macOS display mode</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Specifications</div>
+          <h2>Built local-first and transparent</h2>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-row">
+            <span class="spec-label">Playlists</span>
+            <span class="spec-value">M3U / M3U8 (tvg-id, tvg-logo, catchup), Xtream Codes</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Program Guide (EPG)</span>
+            <span class="spec-value">XMLTV, M3U url-tvg, Xtream xmltv.php</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Catch-up Templates</span>
+            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Storage &amp; Privacy</span>
+            <span class="spec-value">On-device SQLite (WAL), no user accounts, no ads or trackers</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Fast Zapping &amp; Failover</span>
+            <span class="spec-value">FCC millisecond switching support, neighbor prewarming, multi-source probing &amp; failover</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Open Source</span>
+            <span class="spec-value">tvOS &amp; macOS include a trimmed FFmpeg build (LGPL 2.1+)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">FAQ</div>
+          <h2>Before you get started</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does tivinbplus include any TV channels or subscriptions?</summary>
+            <div class="faq-body">
+              No. tivinbplus is strictly a video player. It does not bundle, provide, sell, or recommend any live channels or third-party IPTV services. You must add your own legally obtained M3U / M3U8 playlists or Xtream Codes credentials.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Why do interlaced 1080i channels look smoother on Apple TV?</summary>
+            <div class="faq-body">
+              Native AVPlayer struggles with interlaced raw TS streams (1080i / MBAFF). tivinbplus routes those streams through its local AU queue into FFmpeg's <code>bwdif</code> adaptive deinterlacer and synchronizes video and audio on a shared PTS clock, while matching refresh rates to avoid judder.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>My projector briefly blacks out when switching between HDR and SDR channels.</summary>
+            <div class="faq-body">
+              Projectors typically take longer than TVs to renegotiate HDMI/HDCP when changing refresh rate or dynamic range. tivinbplus deduplicates identical modes and enforces a cooldown between switches on tvOS; if you mostly watch SDR broadcasts, you can also keep Match Dynamic Range off or set Apple TV to 4K SDR 50Hz.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Do you collect my playlists or viewing history?</summary>
+            <div class="faq-body">
+              No. All playlists, channels, favorites, EPG data, and settings stay locally in SQLite on your device. There are no accounts, no ads, and no analytics SDKs. Read the full <a href="../privacy.html" style="color: var(--accent-blue); text-decoration: underline;">Privacy Policy</a>.
+            </div>
+          </details>
+        </div>
+
+        <div class="disclaimer">
+          <strong>Disclaimer:</strong> tivinbplus is a general-purpose media player software and contains no copyrighted media content. Users are solely responsible for ensuring they have the rights to access any streams or playlists they load into the app.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 tivinbplus. Media player software only.</div>
+      <div class="footer-links">
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../index.html">中文</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js"></script>
+</body>
+</html>
