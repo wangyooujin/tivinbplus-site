@@ -1,11 +1,13 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const buttons = document.querySelectorAll("[data-tab-target]");
-  const panels = document.querySelectorAll("[data-tab-panel]");
+  // Generic scoped tab groups: platform tabs + screenshot showcase tabs
+  const bindTabs = (btnAttr, panelAttr) => {
+    const buttons = document.querySelectorAll(`[${btnAttr}]`);
+    const panels = document.querySelectorAll(`[${panelAttr}]`);
+    if (!buttons.length || !panels.length) return;
 
-  if (buttons.length && panels.length) {
     buttons.forEach((btn) => {
       btn.addEventListener("click", () => {
-        const target = btn.getAttribute("data-tab-target");
+        const target = btn.getAttribute(btnAttr);
         buttons.forEach((b) => {
           const isActive = b === btn;
           b.classList.toggle("active", isActive);
@@ -14,10 +16,13 @@ document.addEventListener("DOMContentLoaded", () => {
         panels.forEach((panel) => {
           panel.classList.toggle(
             "active",
-            panel.getAttribute("data-tab-panel") === target
+            panel.getAttribute(panelAttr) === target
           );
         });
       });
     });
-  }
+  };
+
+  bindTabs("data-tab-target", "data-tab-panel");
+  bindTabs("data-shot-target", "data-shot-panel");
 });

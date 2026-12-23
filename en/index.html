@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>tivinbplus — Fast Live IPTV Player for Big Screens</title>
-  <meta name="description" content="tivinbplus is a fast, native IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. Supports FCC millisecond channel switching, powered by a shared Rust core, local SQLite cache, and bwdif deinterlacing with no ads and no accounts." />
+  <title>tivinbplus — Instant zapping. Pure cinema picture.</title>
+  <meta name="description" content="tivinbplus is a fast, minimal IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. Supports FCC millisecond channel switching, powered by a shared Rust core, local SQLite cache, and bwdif deinterlacing with no ads and no accounts." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="tivinbplus — Fast Live IPTV Player for Big Screens" />
-  <meta property="og:description" content="A fast, local-first IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
+  <meta property="og:title" content="tivinbplus — Instant zapping. Pure cinema picture." />
+  <meta property="og:description" content="A fast, monochrome, local-first IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="../style.css" />
@@ -16,20 +16,20 @@
   <header class="nav">
     <div class="container nav-inner">
       <a href="./index.html" class="brand">
-        <img src="../assets/app-icon.png" alt="tivinbplus icon" class="brand-mark" width="32" height="32" />
+        <img src="../assets/app-icon.png" alt="tivinbplus icon" class="brand-mark" width="30" height="30" />
         <span>tivinbplus</span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
+        <a href="#showcase">Preview</a>
         <a href="#features">Features</a>
         <a href="#platforms">Platforms</a>
         <a href="#downloads">Downloads</a>
-        <a href="#specs">Specs</a>
         <a href="#faq">FAQ</a>
         <a href="../support.html">Support</a>
       </nav>
       <div class="nav-actions">
         <a href="../index.html" class="lang-pill" aria-label="切换至中文">中文</a>
-        <a href="#downloads" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">Get the App</a>
+        <a href="#downloads" class="btn btn-primary btn-sm">Get the App</a>
       </div>
     </div>
   </header>
@@ -37,92 +37,65 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="hero-badge-row">
-          <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
-          <span class="pill">Android TV 8.0+</span>
-          <span class="pill">macOS 14+ (Apple Silicon)</span>
-          <span class="pill">FCC ms Zapping</span>
-          <span class="pill">Rust Core · No Ads · No Accounts</span>
+        <div class="hero-banner-wrap">
+          <img
+            src="../assets/hero-top-shelf-en.jpg"
+            alt="tivinbplus — Instant zapping. Pure cinema picture."
+            class="hero-banner-img"
+            width="1493"
+            height="640"
+          />
         </div>
 
-        <h1>A fast IPTV player<br />built for big screens</h1>
-        <p class="hero-lead">
-          Launch straight into live TV with zero cluttered home screens. tivinbplus puts playlist parsing, SQLite caching, and a local loopback proxy into a single Rust core—with <strong>FCC millisecond channel switching</strong>, engineered for <strong>1080i interlaced streams</strong>, <strong>4K HEVC HDR10/HLG</strong>, and <strong>10,000+ channel search</strong>.
-        </p>
+        <div class="hero-copy">
+          <div class="hero-badge-row">
+            <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
+            <span class="pill">Android TV 8.0+</span>
+            <span class="pill">macOS 14+ (Apple Silicon)</span>
+            <span class="pill">FCC ms Zapping</span>
+            <span class="pill">Rust Core · No Ads · No Accounts</span>
+          </div>
 
-        <div class="hero-cta" id="download">
-          <a href="#downloads" class="btn btn-primary">Downloads &amp; Releases</a>
-          <a href="../support.html" class="btn btn-secondary">Support &amp; Feedback</a>
+          <h1>Minimal dark chrome, built purely for live TV</h1>
+          <p class="hero-lead">
+            Launch straight into live playback with zero cluttered home screens. tivinbplus puts playlist parsing, SQLite caching, and a local loopback proxy into one Rust core—with <strong>FCC millisecond channel switching</strong>, engineered for <strong>1080i interlaced streams</strong>, <strong>4K HEVC HDR10/HLG</strong>, and <strong>10,000+ channel search</strong>.
+          </p>
+
+          <div class="hero-cta" id="download">
+            <a href="#downloads" class="btn btn-primary">Downloads &amp; Releases</a>
+            <a href="../support.html" class="btn btn-secondary">Support &amp; Feedback</a>
+          </div>
+          <p class="hero-note">
+            Note: tivinbplus is a media player only. It does not include, provide, or recommend any channels or playlists.
+          </p>
         </div>
-        <p class="hero-note">
-          Note: tivinbplus is a media player only. It does not include, provide, or recommend any channels or playlists.
-        </p>
+      </div>
+    </section>
 
-        <div class="tv-stage" aria-label="tivinbplus TV interface preview">
-          <aside class="tv-drawer">
-            <div class="tv-drawer-title">Channels</div>
-            <div class="tv-drawer-sub">128 items · Sample Group</div>
-            <div class="tv-tabs">
-              <span>Sources</span>
-              <span>›</span>
-              <span>Groups</span>
-              <span>›</span>
-              <span class="active">Channels</span>
-            </div>
-            <div class="tv-channel-list">
-              <div class="tv-ch">
-                <span class="tv-ch-num">001</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">Demo 4K UHD</div>
-                  <div class="tv-ch-epg">Now · Nature Documentary</div>
-                </div>
-                <span class="tv-tag">4K</span>
-              </div>
-              <div class="tv-ch focused">
-                <span class="tv-ch-num">002</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">Demo Sports HD</div>
-                  <div class="tv-ch-epg">Now · Live Match Coverage</div>
-                </div>
-                <span class="tv-tag">50p</span>
-              </div>
-              <div class="tv-ch">
-                <span class="tv-ch-num">003</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">Demo News</div>
-                  <div class="tv-ch-epg">Now · Evening Bulletin</div>
-                </div>
-                <span class="tv-tag">1080i</span>
-              </div>
-              <div class="tv-ch">
-                <span class="tv-ch-num">004</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">Demo Cinema</div>
-                  <div class="tv-ch-epg">Catch-up · Classic Replay</div>
-                </div>
-                <span class="tv-tag">Replay</span>
-              </div>
-            </div>
-          </aside>
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Interface Preview</div>
+          <h2>Flat monochrome design that stays out of the way</h2>
+          <p>Pure black gradient drawers, crisp 2px white focus rings, and quiet iconography keep attention on the picture.</p>
+        </div>
 
-          <div class="tv-canvas">
-            <div class="tv-top-right">
-              <span class="tv-ch-badge">002</span>
-              <span class="tv-clock">20:30</span>
-            </div>
+        <div class="tabs" role="tablist" aria-label="Interface preview tabs">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="en-groups">Groups</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="en-playlists">Playlists</button>
+        </div>
 
-            <div class="tv-bottom-card">
-              <div class="tv-card-head">
-                <h3>Demo Sports HD</h3>
-                <span class="tv-spec">1080i · 50fps · H.264 · bwdif</span>
-                <span class="tv-spec">Prewarm Hit</span>
-              </div>
-              <div class="tv-epg-line">20:00 – 22:00 &nbsp; Live Match Coverage · Next: 22:00 Highlights</div>
-              <div class="tv-progress"><span></span></div>
+        <div class="showcase-wrap">
+          <div class="showcase-frame">
+            <div class="shot-panel active" data-shot-panel="en-groups" role="tabpanel">
+              <img src="../assets/screen-en-groups.jpg" alt="tivinbplus Groups interface" width="1344" height="756" loading="lazy" />
+            </div>
+            <div class="shot-panel" data-shot-panel="en-playlists" role="tabpanel">
+              <img src="../assets/screen-en-playlists.jpg" alt="tivinbplus Playlists interface" width="1344" height="756" loading="lazy" />
             </div>
           </div>
+          <p class="tv-preview-caption">Copyright-free interface previews modeled after the real app UI (bring your own playlists).</p>
         </div>
-        <p class="tv-preview-caption">Interface mockup: flat three-column guide drawer, top-right channel number/clock, and frosted bottom info card (bring your own playlists).</p>
       </div>
     </section>
 
@@ -130,15 +103,15 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">Why tivinbplus</div>
-          <h2>Engineered around live playback, not bloated media walls</h2>
-          <p>Complexity stays inside the Rust core and rendering pipeline; the remote stays effortless.</p>
+          <h2>Complexity in Rust, simplicity on the remote</h2>
+          <p>Engineered around living-room live playback instead of bloated media walls.</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon">⚡</div>
             <h3>FCC Millisecond Zapping</h3>
-            <p>Preserves operator <strong>FCC (Fast Channel Change)</strong> parameters (e.g. with <code>rtp2httpd</code> upstreams for millisecond-level switching), backed by a loopback-only (<code>127.0.0.1</code>) Rust HTTP proxy with neighbor prewarming, TS demuxing, dual fMP4/AU delivery, and automatic failover.</p>
+            <p>Preserves operator <strong>FCC (Fast Channel Change)</strong> parameters (e.g. with <code>rtp2httpd</code> upstreams for millisecond switching), backed by a loopback-only (<code>127.0.0.1</code>) Rust HTTP proxy with neighbor prewarming, TS demuxing, dual fMP4/AU delivery, and automatic failover.</p>
           </article>
           <article class="card">
             <div class="card-icon">🎬</div>
@@ -148,7 +121,7 @@
           <article class="card">
             <div class="card-icon">📺</div>
             <h3>Instant-On Minimal UI</h3>
-            <p>Dark theater design with zero ads and zero accounts. Consistent Sources › Groups › Channels › Guide/Catch-up navigation, long-press favorites, accelerated paused scrubbing, and instant SQLite search.</p>
+            <p>Stark monochrome theater design with zero ads and zero accounts. Consistent Playlists › Groups › Channels › Guide/Catch-up navigation, long-press favorites, accelerated paused scrubbing, and instant SQLite search.</p>
           </article>
         </div>
       </div>

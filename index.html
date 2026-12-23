@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>tivinbplus — 为大屏直播而生的极速 IPTV 播放器</title>
-  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极速 IPTV 直播播放器。支持 FCC 毫秒级换台，基于 Rust 内核、本地 SQLite 缓存与原生硬解/bwdif 反交错管线，无广告、无账号、启动即播。" />
+  <title>tivinbplus — 秒切不卡，原彩直出</title>
+  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极简极速 IPTV 直播播放器。支持 FCC 毫秒级换台，基于 Rust 内核、本地 SQLite 缓存与原生硬解/bwdif 反交错管线，无广告、无账号、启动即播。" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="tivinbplus — 为大屏直播而生的极速 IPTV 播放器" />
-  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极速本地 IPTV 播放器，无广告、无账号、启动即播。" />
+  <meta property="og:title" content="tivinbplus — 秒切不卡，原彩直出" />
+  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极简纯黑 IPTV 播放器，无广告、无账号、启动即播。" />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="stylesheet" href="./style.css" />
@@ -16,20 +16,20 @@
   <header class="nav">
     <div class="container nav-inner">
       <a href="./index.html" class="brand">
-        <img src="./assets/app-icon.png" alt="tivinbplus 图标" class="brand-mark" width="32" height="32" />
+        <img src="./assets/app-icon.png" alt="tivinbplus 图标" class="brand-mark" width="30" height="30" />
         <span>tivinbplus</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
+        <a href="#showcase">界面预览</a>
         <a href="#features">核心特性</a>
         <a href="#platforms">多端支持</a>
         <a href="#downloads">下载</a>
-        <a href="#specs">技术规格</a>
         <a href="#faq">常见问题</a>
         <a href="./support.html">支持</a>
       </nav>
       <div class="nav-actions">
         <a href="./en/index.html" class="lang-pill" aria-label="Switch to English">EN</a>
-        <a href="#downloads" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">获取应用</a>
+        <a href="#downloads" class="btn btn-primary btn-sm">获取应用</a>
       </div>
     </div>
   </header>
@@ -37,92 +37,65 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="hero-badge-row">
-          <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
-          <span class="pill">Android TV 8.0+</span>
-          <span class="pill">macOS 14+ (Apple Silicon)</span>
-          <span class="pill">FCC 毫秒级换台</span>
-          <span class="pill">Rust 内核 · 无广告无账号</span>
+        <div class="hero-banner-wrap">
+          <img
+            src="./assets/hero-top-shelf-zh.jpg"
+            alt="tivinbplus — 秒切不卡，原彩直出"
+            class="hero-banner-img"
+            width="1493"
+            height="640"
+          />
         </div>
 
-        <h1>为大屏直播而生的<br />极速 IPTV 播放器</h1>
-        <p class="hero-lead">
-          启动即进入直播画面，没有臃肿首页。tivinbplus 将协议解析、SQLite 缓存与本地代理收敛在同一个 Rust 内核中，<strong>原生支持 FCC 毫秒级快速换台</strong>，并专注解决 <strong>1080i 隔行</strong>、<strong>4K HEVC HDR10/HLG</strong> 与 <strong>万级频道秒搜</strong> 这些真正影响观感的难题。
-        </p>
+        <div class="hero-copy">
+          <div class="hero-badge-row">
+            <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
+            <span class="pill">Android TV 8.0+</span>
+            <span class="pill">macOS 14+ (Apple Silicon)</span>
+            <span class="pill">FCC 毫秒级换台</span>
+            <span class="pill">Rust 内核 · 零广告零账号</span>
+          </div>
 
-        <div class="hero-cta" id="download">
-          <a href="#downloads" class="btn btn-primary">下载与获取版本</a>
-          <a href="./support.html" class="btn btn-secondary">技术支持与反馈</a>
+          <h1>极简纯黑，只为更好的直播</h1>
+          <p class="hero-lead">
+            启动即进入直播画面，没有臃肿首页。tivinbplus 将协议解析、SQLite 缓存与本地代理收敛在同一个 Rust 内核中，<strong>原生支持 FCC 毫秒级快速换台</strong>，专注解决 <strong>1080i 隔行</strong>、<strong>4K HEVC HDR10/HLG</strong> 与 <strong>万级频道秒搜</strong>。
+          </p>
+
+          <div class="hero-cta" id="download">
+            <a href="#downloads" class="btn btn-primary">下载与获取版本</a>
+            <a href="./support.html" class="btn btn-secondary">技术支持与反馈</a>
+          </div>
+          <p class="hero-note">
+            注：tivinbplus 仅提供本地播放器能力，不内置、不提供、不推荐任何电视频道或订阅源。
+          </p>
         </div>
-        <p class="hero-note">
-          注：tivinbplus 仅提供本地播放器能力，不内置、不提供、不推荐任何电视频道或订阅源。
-        </p>
+      </div>
+    </section>
 
-        <div class="tv-stage" aria-label="tivinbplus 电视端界面示意">
-          <aside class="tv-drawer">
-            <div class="tv-drawer-title">频道</div>
-            <div class="tv-drawer-sub">128 个 · 示例分组</div>
-            <div class="tv-tabs">
-              <span>订阅</span>
-              <span>›</span>
-              <span>分组</span>
-              <span>›</span>
-              <span class="active">频道</span>
-            </div>
-            <div class="tv-channel-list">
-              <div class="tv-ch">
-                <span class="tv-ch-num">001</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">演示频道 4K</div>
-                  <div class="tv-ch-epg">正在播出 · 晚间纪录片</div>
-                </div>
-                <span class="tv-tag">4K</span>
-              </div>
-              <div class="tv-ch focused">
-                <span class="tv-ch-num">002</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">演示体育高清</div>
-                  <div class="tv-ch-epg">正在播出 · 赛事直播</div>
-                </div>
-                <span class="tv-tag">50p</span>
-              </div>
-              <div class="tv-ch">
-                <span class="tv-ch-num">003</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">演示综合频道</div>
-                  <div class="tv-ch-epg">正在播出 · 新闻联播时段</div>
-                </div>
-                <span class="tv-tag">1080i</span>
-              </div>
-              <div class="tv-ch">
-                <span class="tv-ch-num">004</span>
-                <div class="tv-ch-info">
-                  <div class="tv-ch-name">演示影院</div>
-                  <div class="tv-ch-epg">可回放 · 经典影片重播</div>
-                </div>
-                <span class="tv-tag">回看</span>
-              </div>
-            </div>
-          </aside>
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">界面预览</div>
+          <h2>与真实应用一致的扁平黑白极简交互</h2>
+          <p>纯黑渐隐左侧抽屉、2px 纯白圆角焦点框、克制的单色图标，把画面完整留给直播。</p>
+        </div>
 
-          <div class="tv-canvas">
-            <div class="tv-top-right">
-              <span class="tv-ch-badge">002</span>
-              <span class="tv-clock">20:30</span>
-            </div>
+        <div class="tabs" role="tablist" aria-label="界面预览切换">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="zh-groups">分组浏览</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-playlists">播放列表管理</button>
+        </div>
 
-            <div class="tv-bottom-card">
-              <div class="tv-card-head">
-                <h3>演示体育高清</h3>
-                <span class="tv-spec">1080i · 50fps · H.264 · bwdif</span>
-                <span class="tv-spec">预热命中</span>
-              </div>
-              <div class="tv-epg-line">20:00 – 22:00 &nbsp; 赛事直播 · 下一档 22:00 赛后集锦</div>
-              <div class="tv-progress"><span></span></div>
+        <div class="showcase-wrap">
+          <div class="showcase-frame">
+            <div class="shot-panel active" data-shot-panel="zh-groups" role="tabpanel">
+              <img src="./assets/screen-zh-groups.jpg" alt="tivinbplus 分组浏览界面" width="1344" height="756" loading="lazy" />
+            </div>
+            <div class="shot-panel" data-shot-panel="zh-playlists" role="tabpanel">
+              <img src="./assets/screen-zh-playlists.jpg" alt="tivinbplus 播放列表管理界面" width="1344" height="756" loading="lazy" />
             </div>
           </div>
+          <p class="tv-preview-caption">基于真实界面结构制作的无版权示例图（实际运行使用你自己的订阅源）。</p>
         </div>
-        <p class="tv-preview-caption">界面结构示意：左侧扁平化三列抽屉 + 右上角频道号/时钟 + 底部磨砂频道信息卡（实际运行使用你自己的订阅源）。</p>
       </div>
     </section>
 
@@ -130,15 +103,15 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">核心优势</div>
-          <h2>不是又一个“列表播放器”，而是围绕直播体验重写的播放链路</h2>
-          <p>把复杂留在 Rust 内核和渲染管线里，把简单留给遥控器。</p>
+          <h2>把复杂留在 Rust 内核，把简单留给遥控器</h2>
+          <p>不是又一个“列表播放器”，而是围绕客厅大屏直播体验重写的播放链路。</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon">⚡</div>
             <h3>FCC 毫秒级换台与预热</h3>
-            <p>支持运营商 <strong>FCC 快速换台</strong>参数（如配合 <code>rtp2httpd</code> 等上游实现毫秒级出帧）；同时内置仅绑定本地回环地址（<code>127.0.0.1</code>）的 Rust HTTP 代理，提供邻台预拉流、TS 解复用、fMP4/AU 双模供流与多源自动故障切换。</p>
+            <p>支持运营商 <strong>FCC 快速换台</strong>参数（配合 <code>rtp2httpd</code> 等上游实现毫秒级出帧）；内置仅绑定 <code>127.0.0.1</code> 的 Rust HTTP 代理，提供邻台预拉流、TS 解复用、fMP4/AU 双模供流与多源自动故障切换。</p>
           </article>
           <article class="card">
             <div class="card-icon">🎬</div>
@@ -148,7 +121,7 @@
           <article class="card">
             <div class="card-icon">📺</div>
             <h3>启动即播的极简交互</h3>
-            <p>扁平暗色影院风格，无首页广告，无账号体系。三端统一“订阅 › 分组 › 频道 › 节目单/回放”抽屉结构，支持长按收藏、回放暂停加速选点与万级频道 SQLite 毫秒级筛选。</p>
+            <p>纯黑扁平影院风格，无首页广告，无账号体系。三端统一“播放列表 › 分组 › 频道 › 节目单/回放”抽屉结构，支持长按收藏、回放暂停加速选点与万级频道 SQLite 毫秒级筛选。</p>
           </article>
         </div>
       </div>
