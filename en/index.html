@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>tivinbplus — Fast Live IPTV Player for Big Screens</title>
   <meta name="description" content="tivinbplus is a fast, native IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. Supports FCC millisecond channel switching, powered by a shared Rust core, local SQLite cache, and bwdif deinterlacing with no ads and no accounts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="tivinbplus — Fast Live IPTV Player for Big Screens" />
+  <meta property="og:description" content="A fast, local-first IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
+  <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="../style.css" />
 </head>
@@ -18,12 +22,14 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#platforms">Platforms</a>
+        <a href="#downloads">Downloads</a>
         <a href="#specs">Specs</a>
         <a href="#faq">FAQ</a>
+        <a href="../support.html">Support</a>
       </nav>
       <div class="nav-actions">
         <a href="../index.html" class="lang-pill" aria-label="切换至中文">中文</a>
-        <a href="#download" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">Get the App</a>
+        <a href="#downloads" class="btn btn-primary" style="padding: 8px 16px; font-size: 13.5px;">Get the App</a>
       </div>
     </div>
   </header>
@@ -45,8 +51,8 @@
         </p>
 
         <div class="hero-cta" id="download">
-          <a href="#platforms" class="btn btn-primary">Explore Platforms</a>
-          <a href="../privacy.html" class="btn btn-secondary">Privacy Policy</a>
+          <a href="#downloads" class="btn btn-primary">Downloads &amp; Releases</a>
+          <a href="../support.html" class="btn btn-secondary">Support &amp; Feedback</a>
         </div>
         <p class="hero-note">
           Note: tivinbplus is a media player only. It does not include, provide, or recommend any channels or playlists.
@@ -244,6 +250,95 @@
       </div>
     </section>
 
+    <section class="section" id="downloads">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Downloads &amp; Releases</div>
+          <h2>Get tivinbplus for your devices</h2>
+          <p>Direct installers for macOS and Android TV will be published via GitHub Releases with release notes and SHA-256 checksums.</p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="download-card-head">
+              <h3>macOS</h3>
+              <span class="download-status">Coming Soon</span>
+            </div>
+            <div class="download-meta">
+              <span>Version: <code>v0.2.0</code> (pending Release)</span>
+              <span>Requirements: macOS 14+ · Apple Silicon (arm64)</span>
+              <span>Package: <code>.dmg</code> / <code>.zip</code></span>
+            </div>
+            <div class="checksum-box">
+              <span class="checksum-label">SHA-256 Checksum (TBD)</span>
+              Will be added with the first published release
+            </div>
+            <div class="download-actions">
+              <!-- TODO: Replace href with direct GitHub Releases asset URL -->
+              <a href="../support.html" class="btn btn-primary btn-sm">GitHub Releases (Soon)</a>
+              <a href="../support.html" class="btn btn-secondary btn-sm">Changelog</a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <div class="download-card-head">
+              <h3>Android TV</h3>
+              <span class="download-status">Coming Soon</span>
+            </div>
+            <div class="download-meta">
+              <span>Version: pending Release APK</span>
+              <span>Requirements: Android TV 8.0+ (API 26+)</span>
+              <span>ABIs: <code>arm64-v8a</code> / <code>armeabi-v7a</code> / <code>x86_64</code></span>
+            </div>
+            <div class="checksum-box">
+              <span class="checksum-label">SHA-256 Checksum (TBD)</span>
+              Will be added with the first published release
+            </div>
+            <div class="download-actions">
+              <!-- TODO: Replace href with direct GitHub Releases APK URL -->
+              <a href="../support.html" class="btn btn-primary btn-sm">GitHub Releases (Soon)</a>
+              <a href="../support.html" class="btn btn-secondary btn-sm">Changelog</a>
+            </div>
+          </article>
+
+          <article class="download-card">
+            <div class="download-card-head">
+              <h3>Apple TV (tvOS)</h3>
+              <span class="download-status">In Preparation</span>
+            </div>
+            <div class="download-meta">
+              <span>Version: <code>v0.1.0</code></span>
+              <span>Requirements: tvOS 17+</span>
+              <span>Channel: App Store / TestFlight</span>
+            </div>
+            <div class="checksum-box">
+              <span class="checksum-label">Note</span>
+              Distributed via Apple's official App Store / TestFlight—no sideloading needed.
+            </div>
+            <div class="download-actions">
+              <!-- TODO: Replace href with App Store / TestFlight link -->
+              <a href="../support.html" class="btn btn-secondary btn-sm">Support &amp; Updates</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="install-guide">
+          <div class="card">
+            <h3>Android TV Sideloading Guide</h3>
+            <p>Choose <code>arm64-v8a</code> for most modern TVs/boxes, or <code>armeabi-v7a</code> for older 32-bit hardware.</p>
+            <p style="margin-top: 8px;">1. Enable installing apps from unknown sources in TV settings and install the APK via USB or a file manager.</p>
+            <p style="margin-top: 6px;">2. Or install over ADB if network debugging is enabled:</p>
+            <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus.apk</div>
+          </div>
+          <div class="card">
+            <h3>macOS First Launch Note</h3>
+            <p>If an unnotarized standalone build is downloaded from GitHub Releases, macOS Gatekeeper may show a warning on first launch.</p>
+            <p style="margin-top: 8px;">Open <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>, or wait for the Mac App Store release.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="specs">
       <div class="container">
         <div class="section-header">
@@ -274,7 +369,7 @@
           </div>
           <div class="spec-row">
             <span class="spec-label">Open Source</span>
-            <span class="spec-value">tvOS &amp; macOS include a trimmed FFmpeg build (LGPL 2.1+)</span>
+            <span class="spec-value">tvOS &amp; macOS include a trimmed FFmpeg 7.1.1 build (LGPL 2.1+)</span>
           </div>
         </div>
       </div>
@@ -309,7 +404,7 @@
           <details class="faq-item">
             <summary>Do you collect my playlists or viewing history?</summary>
             <div class="faq-body">
-              No. All playlists, channels, favorites, EPG data, and settings stay locally in SQLite on your device. There are no accounts, no ads, and no analytics SDKs. Read the full <a href="../privacy.html" style="color: var(--accent-blue); text-decoration: underline;">Privacy Policy</a>.
+              No. All playlists, channels, favorites, EPG data, and settings stay locally in SQLite on your device. There are no accounts, no ads, and no analytics SDKs. Read the full <a href="../privacy.html" class="doc-link">Privacy Policy</a>.
             </div>
           </details>
         </div>
@@ -325,6 +420,8 @@
     <div class="container footer-inner">
       <div>© 2026 tivinbplus. Media player software only.</div>
       <div class="footer-links">
+        <a href="#downloads">Downloads</a>
+        <a href="../support.html">Support</a>
         <a href="../privacy.html">Privacy Policy</a>
         <a href="../index.html">中文</a>
       </div>

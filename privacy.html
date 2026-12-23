@@ -23,7 +23,7 @@
 
   <main class="container doc-page">
     <h1>隐私政策 / Privacy Policy</h1>
-    <p class="doc-meta">最后更新：2026-12-22 · 适用范围：tivinbplus（tvOS / Android TV / macOS）</p>
+    <p class="doc-meta">最后更新：2026-12-23 · 适用范围：tivinbplus（tvOS / Android TV / macOS）</p>
 
     <h2>中文说明</h2>
     <p>tivinbplus 是一款本地优先的 IPTV 直播播放器。我们不设账号系统，不展示广告，不接入第三方统计或追踪 SDK，也不会将你的个人数据上传至开发者服务器。</p>
@@ -32,6 +32,7 @@
       <li><strong>网络请求</strong>：应用仅在你主动添加、刷新或播放时，直接向你填写的订阅源 URL、EPG URL 或台标 URL 发起连接。本地代理服务仅绑定 <code>127.0.0.1</code> 回环地址，不对外网暴露。</li>
       <li><strong>数据删除</strong>：你可以随时在应用内删除订阅源、清理台标缓存，或直接卸载应用以移除全部本地数据。</li>
       <li><strong>内容声明</strong>：tivinbplus 仅作为视频播放器提供，不包含、不分发任何音视频频道内容。</li>
+      <li><strong>联系方式</strong>：如对本隐私政策有疑问，请发送邮件至 <a class="doc-link" href="mailto:wangyooujin@gmail.com">wangyooujin@gmail.com</a>。</li>
     </ul>
 
     <h2>English Summary</h2>
@@ -41,10 +42,16 @@
       <li><strong>Network requests</strong>: The app connects directly to the playlist, EPG, logo, and stream URLs you configure. Its built-in HTTP loopback proxy binds exclusively to <code>127.0.0.1</code>.</li>
       <li><strong>Data removal</strong>: You can delete sources or clear logo caches inside the app at any time, or uninstall the app to remove all locally stored data.</li>
       <li><strong>Content notice</strong>: tivinbplus is strictly a player tool and does not include or distribute any media content or channels.</li>
+      <li><strong>Contact</strong>: For privacy inquiries, contact <a class="doc-link" href="mailto:wangyooujin@gmail.com">wangyooujin@gmail.com</a>.</li>
     </ul>
 
     <h2>开源许可 / Open Source Licenses</h2>
-    <p>tvOS 与 macOS 版本包含裁剪构建的 FFmpeg 静态库（基于 LGPL 2.1+ 协议分发），完整许可文本随应用包内的 <code>FFmpeg-LICENSE.txt</code> 一并提供。</p>
+    <p>tvOS 与 macOS 版本静态链接了裁剪构建的 <strong>FFmpeg 7.1.1</strong>（基于 <strong>LGPL 2.1+</strong> 协议分发，未启用 <code>--enable-gpl</code> 或 <code>--enable-nonfree</code>），完整许可文本随应用包内的 <code>FFmpeg-LICENSE.txt</code> 一并提供。</p>
+    <ul>
+      <li><strong>裁剪范围</strong>：仅包含解码与反交错所需子集（<code>avcodec</code> / <code>avfilter</code> / <code>avutil</code> / <code>swresample</code>，解码器 <code>h264, hevc, aac, ac3, eac3, mp3float, mp2float</code>，滤镜 <code>bwdif</code>，以及 <code>VideoToolbox</code> 硬解加速）。不包含 <code>avformat</code>、<code>swscale</code> 与网络模块。</li>
+      <li><strong>源码与构建信息</strong>：依据 LGPL 2.1 要求，如需获取对应版本的 FFmpeg 7.1.1 源码及完整裁剪编译脚本/参数说明，请通过 <a class="doc-link" href="mailto:wangyooujin@gmail.com">wangyooujin@gmail.com</a> 联系我们，我们将提供相应材料。</li>
+    </ul>
+    <p>The tvOS and macOS builds statically link a trimmed subset of <strong>FFmpeg 7.1.1</strong> under the <strong>LGPL 2.1+</strong> license (configured without <code>--enable-gpl</code> or <code>--enable-nonfree</code>). Full license text is bundled inside the app as <code>FFmpeg-LICENSE.txt</code>. To request the corresponding FFmpeg source code and build configuration/script under LGPL 2.1, contact <a class="doc-link" href="mailto:wangyooujin@gmail.com">wangyooujin@gmail.com</a>.</p>
   </main>
 
   <footer class="footer">
@@ -52,6 +59,7 @@
       <div>© 2026 tivinbplus</div>
       <div class="footer-links">
         <a href="./index.html">中文首页</a>
+        <a href="./support.html">技术支持</a>
         <a href="./en/index.html">English</a>
       </div>
     </div>

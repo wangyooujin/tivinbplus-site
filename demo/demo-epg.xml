@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="tivinbplus-demo">
+  <channel id="demo.bbb">
+    <display-name>Big Buck Bunny HD</display-name>
+  </channel>
+  <channel id="demo.tos">
+    <display-name>Tears of Steel HD</display-name>
+  </channel>
+  <channel id="demo.hevc">
+    <display-name>Apple HEVC Reference</display-name>
+  </channel>
+  <channel id="demo.fmp4">
+    <display-name>Apple 1080p fMP4</display-name>
+  </channel>
+  <channel id="demo.ts">
+    <display-name>Apple BipBop 16:9 TS</display-name>
+  </channel>
+  <channel id="demo.live">
+    <display-name>Akamai Live Test</display-name>
+  </channel>
+
+  <!-- 2026-12-23 UTC -->
+  <programme start="20261223000000 +0000" stop="20261223120000 +0000" channel="demo.bbb">
+    <title>Big Buck Bunny (Open Movie)</title>
+    <desc>Blender Foundation open-source animated short hosted for adaptive HLS playback testing (CC-BY 3.0).</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261224000000 +0000" channel="demo.bbb">
+    <title>Nature Animation Showcase</title>
+    <desc>Continuous multi-bitrate HLS demonstration loop of Big Buck Bunny.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223120000 +0000" channel="demo.tos">
+    <title>Tears of Steel (Open Movie)</title>
+    <desc>Sci-fi live-action and VFX short film by Blender Foundation for HLS TS streaming verification.</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261224000000 +0000" channel="demo.tos">
+    <title>Cinema VFX Reference Loop</title>
+    <desc>Adaptive bitrate showcase featuring high-contrast scenes and dynamic motion.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="demo.hevc">
+    <title>HEVC Multi-Bitrate Test</title>
+    <desc>Official Apple Developer H.265/HEVC fMP4 reference stream for hardware decoding checks.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="demo.fmp4">
+    <title>1080p fMP4 Reference Feed</title>
+    <desc>Official Apple Developer fragmented MP4 adaptive stream up to 1080p.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="demo.ts">
+    <title>MPEG-TS Compatibility Loop</title>
+    <desc>Classic 16:9 HLS/MPEG-TS test feed with H.264 video and AAC audio.</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261224000000 +0000" channel="demo.live">
+    <title>24/7 Live Stream Check</title>
+    <desc>Continuous live HLS reference stream provided by Akamai CDN.</desc>
+  </programme>
+
+  <!-- 2026-12-24 UTC -->
+  <programme start="20261224000000 +0000" stop="20261224120000 +0000" channel="demo.bbb">
+    <title>Big Buck Bunny (Open Movie)</title>
+    <desc>Blender Foundation open-source animated short hosted for adaptive HLS playback testing (CC-BY 3.0).</desc>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261225000000 +0000" channel="demo.bbb">
+    <title>Nature Animation Showcase</title>
+    <desc>Continuous multi-bitrate HLS demonstration loop of Big Buck Bunny.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224120000 +0000" channel="demo.tos">
+    <title>Tears of Steel (Open Movie)</title>
+    <desc>Sci-fi live-action and VFX short film by Blender Foundation for HLS TS streaming verification.</desc>
+  </programme>
+  <programme start="20261224120000 +0000" stop="20261225000000 +0000" channel="demo.tos">
+    <title>Cinema VFX Reference Loop</title>
+    <desc>Adaptive bitrate showcase featuring high-contrast scenes and dynamic motion.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="demo.hevc">
+    <title>HEVC Multi-Bitrate Test</title>
+    <desc>Official Apple Developer H.265/HEVC fMP4 reference stream for hardware decoding checks.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="demo.fmp4">
+    <title>1080p fMP4 Reference Feed</title>
+    <desc>Official Apple Developer fragmented MP4 adaptive stream up to 1080p.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="demo.ts">
+    <title>MPEG-TS Compatibility Loop</title>
+    <desc>Classic 16:9 HLS/MPEG-TS test feed with H.264 video and AAC audio.</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261225000000 +0000" channel="demo.live">
+    <title>24/7 Live Stream Check</title>
+    <desc>Continuous live HLS reference stream provided by Akamai CDN.</desc>
+  </programme>
+
+  <!-- 2026-12-25 UTC -->
+  <programme start="20261225000000 +0000" stop="20261225120000 +0000" channel="demo.bbb">
+    <title>Big Buck Bunny (Open Movie)</title>
+    <desc>Blender Foundation open-source animated short hosted for adaptive HLS playback testing (CC-BY 3.0).</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261226000000 +0000" channel="demo.bbb">
+    <title>Nature Animation Showcase</title>
+    <desc>Continuous multi-bitrate HLS demonstration loop of Big Buck Bunny.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225120000 +0000" channel="demo.tos">
+    <title>Tears of Steel (Open Movie)</title>
+    <desc>Sci-fi live-action and VFX short film by Blender Foundation for HLS TS streaming verification.</desc>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261226000000 +0000" channel="demo.tos">
+    <title>Cinema VFX Reference Loop</title>
+    <desc>Adaptive bitrate showcase featuring high-contrast scenes and dynamic motion.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226000000 +0000" channel="demo.hevc">
+    <title>HEVC Multi-Bitrate Test</title>
+    <desc>Official Apple Developer H.265/HEVC fMP4 reference stream for hardware decoding checks.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226000000 +0000" channel="demo.fmp4">
+    <title>1080p fMP4 Reference Feed</title>
+    <desc>Official Apple Developer fragmented MP4 adaptive stream up to 1080p.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226000000 +0000" channel="demo.ts">
+    <title>MPEG-TS Compatibility Loop</title>
+    <desc>Classic 16:9 HLS/MPEG-TS test feed with H.264 video and AAC audio.</desc>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226000000 +0000" channel="demo.live">
+    <title>24/7 Live Stream Check</title>
+    <desc>Continuous live HLS reference stream provided by Akamai CDN.</desc>
+  </programme>
+
+  <!-- 2026-12-26 UTC -->
+  <programme start="20261226000000 +0000" stop="20261226120000 +0000" channel="demo.bbb">
+    <title>Big Buck Bunny (Open Movie)</title>
+    <desc>Blender Foundation open-source animated short hosted for adaptive HLS playback testing (CC-BY 3.0).</desc>
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261227000000 +0000" channel="demo.bbb">
+    <title>Nature Animation Showcase</title>
+    <desc>Continuous multi-bitrate HLS demonstration loop of Big Buck Bunny.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226120000 +0000" channel="demo.tos">
+    <title>Tears of Steel (Open Movie)</title>
+    <desc>Sci-fi live-action and VFX short film by Blender Foundation for HLS TS streaming verification.</desc>
+  </programme>
+  <programme start="20261226120000 +0000" stop="20261227000000 +0000" channel="demo.tos">
+    <title>Cinema VFX Reference Loop</title>
+    <desc>Adaptive bitrate showcase featuring high-contrast scenes and dynamic motion.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261227000000 +0000" channel="demo.hevc">
+    <title>HEVC Multi-Bitrate Test</title>
+    <desc>Official Apple Developer H.265/HEVC fMP4 reference stream for hardware decoding checks.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261227000000 +0000" channel="demo.fmp4">
+    <title>1080p fMP4 Reference Feed</title>
+    <desc>Official Apple Developer fragmented MP4 adaptive stream up to 1080p.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261227000000 +0000" channel="demo.ts">
+    <title>MPEG-TS Compatibility Loop</title>
+    <desc>Classic 16:9 HLS/MPEG-TS test feed with H.264 video and AAC audio.</desc>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261227000000 +0000" channel="demo.live">
+    <title>24/7 Live Stream Check</title>
+    <desc>Continuous live HLS reference stream provided by Akamai CDN.</desc>
+  </programme>
+
+  <!-- 2026-12-27 UTC -->
+  <programme start="20261227000000 +0000" stop="20261227120000 +0000" channel="demo.bbb">
+    <title>Big Buck Bunny (Open Movie)</title>
+    <desc>Blender Foundation open-source animated short hosted for adaptive HLS playback testing (CC-BY 3.0).</desc>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261228000000 +0000" channel="demo.bbb">
+    <title>Nature Animation Showcase</title>
+    <desc>Continuous multi-bitrate HLS demonstration loop of Big Buck Bunny.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261227120000 +0000" channel="demo.tos">
+    <title>Tears of Steel (Open Movie)</title>
+    <desc>Sci-fi live-action and VFX short film by Blender Foundation for HLS TS streaming verification.</desc>
+  </programme>
+  <programme start="20261227120000 +0000" stop="20261228000000 +0000" channel="demo.tos">
+    <title>Cinema VFX Reference Loop</title>
+    <desc>Adaptive bitrate showcase featuring high-contrast scenes and dynamic motion.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="demo.hevc">
+    <title>HEVC Multi-Bitrate Test</title>
+    <desc>Official Apple Developer H.265/HEVC fMP4 reference stream for hardware decoding checks.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="demo.fmp4">
+    <title>1080p fMP4 Reference Feed</title>
+    <desc>Official Apple Developer fragmented MP4 adaptive stream up to 1080p.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="demo.ts">
+    <title>MPEG-TS Compatibility Loop</title>
+    <desc>Classic 16:9 HLS/MPEG-TS test feed with H.264 video and AAC audio.</desc>
+  </programme>
+  <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="demo.live">
+    <title>24/7 Live Stream Check</title>
+    <desc>Continuous live HLS reference stream provided by Akamai CDN.</desc>
+  </programme>
+</tv>
