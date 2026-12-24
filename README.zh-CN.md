@@ -32,7 +32,7 @@
 
 ![tivinbplus 界面设置](./assets/screen-zh-settings.jpg)
 
-<sub>真实应用实拍截图（演示流为开源电影 Tears of Steel，实际运行使用你自己的订阅源）。</sub>
+<sub>真实应用实拍截图（画面来自用户自备订阅源，应用本身不内置任何频道）。</sub>
 
 ## 核心特性
 
