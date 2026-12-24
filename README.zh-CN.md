@@ -22,11 +22,17 @@
 
 ## 界面预览
 
+| 播放信息条 | 频道与节目单 |
+| :---: | :---: |
+| ![tivinbplus 播放界面与信息条](./assets/screen-zh-player.jpg) | ![tivinbplus 频道列表与 EPG 节目单](./assets/screen-zh-epg.jpg) |
+
 | 分组浏览 | 播放列表管理 |
 | :---: | :---: |
 | ![tivinbplus 分组浏览界面](./assets/screen-zh-groups.jpg) | ![tivinbplus 播放列表管理界面](./assets/screen-zh-playlists.jpg) |
 
-<sub>基于真实界面结构制作的无版权示例图（实际运行使用你自己的订阅源）。</sub>
+![tivinbplus 界面设置](./assets/screen-zh-settings.jpg)
+
+<sub>真实应用实拍截图（演示流为开源电影 Tears of Steel，实际运行使用你自己的订阅源）。</sub>
 
 ## 核心特性
 

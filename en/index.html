@@ -82,20 +82,37 @@
         </div>
 
         <div class="tabs" role="tablist" aria-label="Interface preview tabs">
-          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="en-groups">Groups</button>
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="en-player">Live HUD</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="en-channels">Channels &amp; Search</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="en-groups">Groups</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="en-playlists">Playlists</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="en-settings">Settings</button>
         </div>
 
         <div class="showcase-wrap">
           <div class="showcase-frame">
-            <div class="shot-panel active" data-shot-panel="en-groups" role="tabpanel">
-              <img src="../assets/screen-en-groups.jpg" alt="tivinbplus Groups interface" width="1344" height="756" loading="lazy" />
+            <div class="shot-panel active" data-shot-panel="en-player" role="tabpanel">
+              <img src="../assets/screen-en-player.jpg" alt="tivinbplus live playback HUD" width="1600" height="900" />
+              <p class="shot-caption">Minimal bottom info bar showing resolution, frame rate, hardware decode badge, audio codec, and live/next EPG progress.</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="en-channels" role="tabpanel">
+              <img src="../assets/screen-en-channels.jpg" alt="tivinbplus channel list and search" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Instant SQLite search by channel name, group, or tvg-id alongside live now-playing program labels.</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="en-groups" role="tabpanel">
+              <img src="../assets/screen-en-groups.jpg" alt="tivinbplus Groups interface" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Three-column drawer breadcrumbs (Playlists › Group › Channel) with crisp 2px white focus frames.</p>
             </div>
             <div class="shot-panel" data-shot-panel="en-playlists" role="tabpanel">
-              <img src="../assets/screen-en-playlists.jpg" alt="tivinbplus Playlists interface" width="1344" height="756" loading="lazy" />
+              <img src="../assets/screen-en-playlists.jpg" alt="tivinbplus Playlists interface" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Manage multiple M3U/M3U8 or Xtream Codes playlists with per-source refresh, edit, and background EPG updates.</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="en-settings" role="tabpanel">
+              <img src="../assets/screen-en-settings.jpg" alt="tivinbplus Settings drawer" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Instant-apply display preferences: language, aspect ratio, text size, channel number, clock, info duration, and opacity.</p>
             </div>
           </div>
-          <p class="tv-preview-caption">Copyright-free interface previews modeled after the real app UI (bring your own playlists).</p>
+          <p class="tv-preview-caption">Real app screenshots using the open movie Big Buck Bunny (bring your own playlists).</p>
         </div>
       </div>
     </section>
@@ -185,7 +202,7 @@
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">Availability</span>
-              <span class="spec-value">Google Play / Release APK coming soon</span>
+              <span class="spec-value">v0.2.1 APK available (Google Play coming soon)</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">Multicast Note</span>

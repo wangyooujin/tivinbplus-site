@@ -82,20 +82,37 @@
         </div>
 
         <div class="tabs" role="tablist" aria-label="界面预览切换">
-          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="zh-groups">分组浏览</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-playlists">播放列表管理</button>
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-shot-target="zh-player">播放信息条</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-epg">频道与节目单</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-groups">分组浏览</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-playlists">播放列表</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-shot-target="zh-settings">界面设置</button>
         </div>
 
         <div class="showcase-wrap">
           <div class="showcase-frame">
-            <div class="shot-panel active" data-shot-panel="zh-groups" role="tabpanel">
-              <img src="./assets/screen-zh-groups.jpg" alt="tivinbplus 分组浏览界面" width="1344" height="756" loading="lazy" />
+            <div class="shot-panel active" data-shot-panel="zh-player" role="tabpanel">
+              <img src="./assets/screen-zh-player.jpg" alt="tivinbplus 播放界面与信息条" width="1600" height="900" />
+              <p class="shot-caption">底部极简频道信息条：实时展示分辨率、帧率、硬解状态、音频编码与当前/下期节目进度。</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="zh-epg" role="tabpanel">
+              <img src="./assets/screen-zh-epg.jpg" alt="tivinbplus 频道列表与 EPG 节目单" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">频道列表与多日 EPG 节目单并排浏览，支持跨日期查看已结束、直播中与即将播出节目。</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="zh-groups" role="tabpanel">
+              <img src="./assets/screen-zh-groups.jpg" alt="tivinbplus 分组浏览界面" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">清晰的三级抽屉面包屑（播放列表 › 分组 › 频道），2px 纯白焦点框适配遥控器与键盘。</p>
             </div>
             <div class="shot-panel" data-shot-panel="zh-playlists" role="tabpanel">
-              <img src="./assets/screen-zh-playlists.jpg" alt="tivinbplus 播放列表管理界面" width="1344" height="756" loading="lazy" />
+              <img src="./assets/screen-zh-playlists.jpg" alt="tivinbplus 播放列表管理界面" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">支持多订阅源管理（M3U / M3U8 / Xtream Codes），单项刷新、编辑与后台 EPG 自动更新。</p>
+            </div>
+            <div class="shot-panel" data-shot-panel="zh-settings" role="tabpanel">
+              <img src="./assets/screen-zh-settings.jpg" alt="tivinbplus 界面设置" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">即时生效的显示设置：语言、画面比例、字号、频道号、时钟、信息条停留时长与透明度。</p>
             </div>
           </div>
-          <p class="tv-preview-caption">基于真实界面结构制作的无版权示例图（实际运行使用你自己的订阅源）。</p>
+          <p class="tv-preview-caption">真实应用实拍截图（演示流为开源电影 Tears of Steel，实际运行使用你自己的订阅源）。</p>
         </div>
       </div>
     </section>
@@ -185,7 +202,7 @@
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">获取方式</span>
-              <span class="spec-value">Google Play / Release APK 上线筹备中</span>
+              <span class="spec-value">v0.2.1 APK 已发布（Google Play 筹备中）</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">兼容说明</span>

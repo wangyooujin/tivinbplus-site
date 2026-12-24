@@ -22,11 +22,17 @@
 
 ## Screenshots
 
+| Live Player HUD | Channels & Search |
+| :---: | :---: |
+| ![tivinbplus live playback HUD](./assets/screen-en-player.jpg) | ![tivinbplus channel list and search](./assets/screen-en-channels.jpg) |
+
 | Groups | Playlists |
 | :---: | :---: |
 | ![tivinbplus Groups interface](./assets/screen-en-groups.jpg) | ![tivinbplus Playlists interface](./assets/screen-en-playlists.jpg) |
 
-<sub>Copyright-free interface previews modeled after the real app UI.</sub>
+![tivinbplus Settings drawer](./assets/screen-en-settings.jpg)
+
+<sub>Real app screenshots using the open movie Big Buck Bunny.</sub>
 
 ## Highlights
 
