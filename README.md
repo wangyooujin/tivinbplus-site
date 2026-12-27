@@ -9,7 +9,7 @@
 <p>
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://wangyooujin.github.io/tivinbplus-site/">Website</a> ·
-  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v0.2.2">Android TV / macOS v0.2.2</a>
+  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v0.2.2">Android TV v0.2.2</a>
 </p>
 
 <p>
@@ -47,20 +47,12 @@
 | :--- | :--- | :--- | :--- |
 | **Android TV** | Android TV 8.0+ (API 26+) · `arm64-v8a` / `armeabi-v7a` / `x86_64` | `v0.2.2` (2026-12-24) | [Download APK (10M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v0.2.2/tivinbplus-0.2.2-android-tv.apk) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v0.2.2) |
 | **Apple TV (tvOS)** | tvOS 17+ | `v0.1.0` | In preparation (App Store / TestFlight) |
-| **macOS** | macOS 14+ · Apple Silicon (`arm64`) | `v0.2.2` (2026-12-24) | [Download DMG (13M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v0.2.2/tivinbplus-0.2.2-macos-arm64.dmg) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v0.2.2) |
+| **macOS** | macOS 14+ · Apple Silicon (`arm64`) | `v1.0.0` | In preparation (App Store / TestFlight) |
 
-### v0.2.2 SHA-256 Checksums
-
-Android TV APK:
+### Android TV v0.2.2 SHA-256 Checksum
 
 ```text
 9e53e40dbccd294dfcaeeba24753c6a02263e39807dabb743f69cc41c535a163
-```
-
-macOS DMG:
-
-```text
-4ef0fa2cc0968f4a743a9f4dfc100d8fed5834c830544201ebf7c9649e7af13e
 ```
 
 ### Android TV Sideloading

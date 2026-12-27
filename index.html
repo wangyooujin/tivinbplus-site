@@ -230,7 +230,7 @@
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">获取方式</span>
-              <span class="spec-value">v0.2.2 DMG 已发布（Apple Silicon）</span>
+              <span class="spec-value">App Store / TestFlight 上线筹备中</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">显示说明</span>
@@ -253,20 +253,20 @@
           <article class="download-card">
             <div class="download-card-head">
               <h3>macOS</h3>
-              <span class="download-status ready">v1.0.0 已发布</span>
+              <span class="download-status">提审筹备中</span>
             </div>
             <div class="download-meta">
-              <span>版本：<code>v1.0.0</code> · 2026-12-25</span>
+              <span>版本：<code>v1.0.0</code></span>
               <span>系统要求：macOS 14+ · Apple Silicon (arm64)</span>
-              <span>安装包：<code>tivinbplus-1.0.0-macos-universal.dmg</code>（13M）</span>
+              <span>分发渠道：App Store / TestFlight</span>
             </div>
             <div class="checksum-box">
-              <span class="checksum-label">SHA-256 校验值</span>
-              41bd0d7da91642987868fd38f785a615045717cb636d3a5360980d71d563b596
+              <span class="checksum-label">说明</span>
+              macOS 版本统一通过 Apple 官方商店分发，无需手动校验或绕过公证提示。
             </div>
             <div class="download-actions">
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.0/tivinbplus-1.0.0-macos-universal.dmg" class="btn btn-primary btn-sm">下载 DMG</a>
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.0" class="btn btn-secondary btn-sm">更新日志</a>
+              <!-- TODO: 上架后替换为 App Store / TestFlight 链接 -->
+              <a href="./support.html" class="btn btn-secondary btn-sm">订阅更新 / 支持</a>
             </div>
           </article>
 
@@ -320,9 +320,8 @@
             <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus.apk</div>
           </div>
           <div class="card">
-            <h3>macOS 首次打开说明</h3>
-            <p>若通过 GitHub Releases 下载独立安装包且尚未完成 Apple 公证（Notarization），首次双击时 macOS 可能会拦截提示“无法验证开发者”。</p>
-            <p style="margin-top: 8px;">请前往“系统设置 → 隐私与安全性”点击“仍要打开”，或等待后续 Mac App Store 正式上架版本。</p>
+            <h3>macOS / Apple TV 分发说明</h3>
+            <p>macOS 与 Apple TV (tvOS) 版本统一通过 Apple 官方 App Store / TestFlight 分发与自动更新，无需手动下载 DMG、校验哈希或绕过 Gatekeeper 提示。</p>
           </div>
         </div>
       </div>
