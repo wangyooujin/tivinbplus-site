@@ -22,6 +22,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#showcase">Preview</a>
         <a href="#features">Features</a>
+        <a href="#captions">Captions</a>
         <a href="#platforms">Platforms</a>
         <a href="#downloads">Downloads</a>
         <a href="#faq">FAQ</a>
@@ -53,6 +54,7 @@
             <span class="pill">Android TV 8.0+</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
             <span class="pill">FCC ms Zapping</span>
+            <span class="pill">On-Device Captions · $0 API</span>
             <span class="pill">10 Languages (incl. RTL)</span>
             <span class="pill">Rust Core · No Ads · No Accounts</span>
           </div>
@@ -141,6 +143,92 @@
             <h3>Instant-On Minimal UI</h3>
             <p>Stark monochrome theater design with zero ads and zero accounts. Consistent Playlists › Groups › Channels › Guide/Catch-up navigation, long-press favorites, accelerated paused scrubbing, and instant SQLite search.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section caption-section" id="captions">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker-badge"><span class="kicker-dot"></span>NEW · On-Device Live Captions</div>
+          <h2>Turn your Mac into a zero-cost live caption engine for Apple TV</h2>
+          <p>Zero API fees, zero cloud uploads, zero token anxiety. Bundled Core ML language ID paired with Apple's on-device speech and translation frameworks—watch foreign live broadcasts with real-time subtitles.</p>
+        </div>
+
+        <div class="caption-pillars">
+          <div class="caption-stat">
+            <div class="caption-stat-value accent">$0 / Forever</div>
+            <div class="caption-stat-label">Runs entirely on Apple's on-device <code>SpeechTranscriber</code> and <code>Translation</code> frameworks. No third-party cloud API keys or usage bills.</div>
+          </div>
+          <div class="caption-stat">
+            <div class="caption-stat-value">AES-256-GCM</div>
+            <div class="caption-stat-label">Bonjour auto-discovery, 4-digit PIN pairing, and Curve25519 ECDH key exchange. Audio never leaves your home network.</div>
+          </div>
+          <div class="caption-stat">
+            <div class="caption-stat-value">11 Src / 19+ Target</div>
+            <div class="caption-stat-label">Bundled VoxLingua107 Core ML model auto-detects spoken language in 3s—translating live across EN, ZH, JA, KO, ES, FR, DE, IT, PT, and more.</div>
+          </div>
+        </div>
+
+        <div class="caption-flow" aria-label="LAN live caption data flow">
+          <div class="flow-node">
+            <span class="flow-title">Apple TV Live Stream</span>
+            <span class="flow-sub">tvOS 26+ · Audio tap</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">16 kHz Encrypted PCM</span>
+            <span class="flow-sub">~32 KB/s · LAN TCP</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">Mac Compute Node</span>
+            <span class="flow-sub">LID + Transcribe + Translate</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">tvOS Live Overlay</span>
+            <span class="flow-sub">Low-latency subtitles</span>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Live caption workflow">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-cap-target="en-cap-live">Live Result</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-mac-set">1. Enable on Mac</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-tv-find">2. Auto-Discover</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-tv-pair">3. 4-Digit Pair</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-mac-host">4. Mac Dashboard</button>
+        </div>
+
+        <div class="showcase-wrap">
+          <div class="showcase-frame">
+            <div class="shot-panel active" data-cap-panel="en-cap-live" role="tabpanel">
+              <img src="../assets/caption-tv-live.jpg" alt="Apple TV live translated subtitles over Spanish broadcast" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Real-time translated English subtitles on Apple TV over a Spanish broadcast (CGTN Español), processed locally by a paired LAN Mac.</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="en-cap-mac-set" role="tabpanel">
+              <img src="../assets/caption-mac-settings.jpg" alt="Enable LAN Caption Service in macOS Settings" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Step 1: Enable "LAN Caption Service" on macOS. Toggle "Translation Service Only" to pause local playback and run quietly as a dedicated caption node.</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="en-cap-tv-find" role="tabpanel">
+              <img src="../assets/caption-tv-discover.jpg" alt="Apple TV discovers Mac via Bonjour" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Step 2: Apple TV automatically discovers your Mac over Bonjour—no IP addresses or port forwarding required.</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="en-cap-tv-pair" role="tabpanel">
+              <img src="../assets/caption-tv-pair.jpg" alt="Enter 4-digit pairing code on Apple TV" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Step 3: Enter the 4-digit pairing code shown on your Mac to complete Curve25519 ECDH pairing and store the trusted token in Keychain.</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="en-cap-mac-host" role="tabpanel">
+              <img src="../assets/caption-mac-host.jpg" alt="macOS LAN Caption & Translation Service live dashboard" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Step 4: The Mac service dashboard displays connected devices, detected source/target language, live status, and a real-time caption preview.</p>
+            </div>
+          </div>
+          <div class="caption-meta-strip">
+            <span>Requires: <code>macOS 26+</code> / <code>tvOS 26+</code></span>
+            <span>Discovery: <code>_tivinbcap._tcp</code> (Bonjour)</span>
+            <span>Encryption: <code>Curve25519</code> + <code>HKDF-SHA256</code> + <code>AES-256-GCM</code></span>
+            <span>LID Model: <code>VoxLingua107</code> (Core ML · Apache 2.0)</span>
+          </div>
         </div>
       </div>
     </section>

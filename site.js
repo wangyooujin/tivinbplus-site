@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Generic scoped tab groups: platform tabs + screenshot showcase tabs
+  // Generic scoped tab groups: platform tabs + screenshot showcase tabs + caption flow tabs
   const bindTabs = (btnAttr, panelAttr) => {
     const buttons = Array.from(document.querySelectorAll(`[${btnAttr}]`));
     const panels = Array.from(document.querySelectorAll(`[${panelAttr}]`));
@@ -41,6 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   bindTabs("data-tab-target", "data-tab-panel");
   bindTabs("data-shot-target", "data-shot-panel");
+  bindTabs("data-cap-target", "data-cap-panel");
 
   // Top scroll progress hairline
   const progressBar = document.createElement("div");
@@ -63,6 +64,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const revealSelectors = [
     ".section-header",
     ".showcase-wrap",
+    ".caption-pillars .caption-stat",
+    ".caption-flow",
     ".grid-3 .card",
     ".tab-panel.active",
     ".download-grid .download-card",
@@ -123,7 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // Cursor-tracking spotlight on cards
-  const cards = document.querySelectorAll(".card, .download-card");
+  const cards = document.querySelectorAll(".card, .download-card, .caption-stat");
   cards.forEach((card) => {
     card.addEventListener("mousemove", (e) => {
       const rect = card.getBoundingClientRect();

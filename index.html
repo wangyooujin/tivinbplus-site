@@ -22,6 +22,7 @@
       <nav class="nav-links" aria-label="主导航">
         <a href="#showcase">界面预览</a>
         <a href="#features">核心特性</a>
+        <a href="#captions">字幕翻译</a>
         <a href="#platforms">多端支持</a>
         <a href="#downloads">下载</a>
         <a href="#faq">常见问题</a>
@@ -53,6 +54,7 @@
             <span class="pill">Android TV 8.0+</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
             <span class="pill">FCC 毫秒级换台</span>
+            <span class="pill">端侧实时字幕 · ¥0 API</span>
             <span class="pill">10 种语言（含 RTL）</span>
             <span class="pill">Rust 内核 · 零广告零账号</span>
           </div>
@@ -141,6 +143,92 @@
             <h3>启动即播的极简交互</h3>
             <p>纯黑扁平影院风格，无首页广告，无账号体系。三端统一“播放列表 › 分组 › 频道 › 节目单/回放”抽屉结构，支持长按收藏、回放暂停加速选点与万级频道 SQLite 毫秒级筛选。</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section caption-section" id="captions">
+      <div class="container">
+        <div class="section-header">
+          <div class="kicker-badge"><span class="kicker-dot"></span>NEW · 端侧实时字幕翻译</div>
+          <h2>把家里的 Mac，变成 Apple TV 的零成本翻译算力</h2>
+          <p>零 API 费用、零云端上传、零 token 焦虑。内置 Core ML 语种识别与 Apple 原生端侧语音/翻译框架，外语直播打开即出母语字幕。</p>
+        </div>
+
+        <div class="caption-pillars">
+          <div class="caption-stat">
+            <div class="caption-stat-value accent">¥0 / 永久免费</div>
+            <div class="caption-stat-label">完全基于端侧 <code>SpeechTranscriber</code> 与系统 <code>Translation</code>，不调用任何第三方云端 API，无按量账单。</div>
+          </div>
+          <div class="caption-stat">
+            <div class="caption-stat-value">AES-256-GCM</div>
+            <div class="caption-stat-label">Bonjour 自动发现 + 4 位配对码 + Curve25519 ECDH 密钥协商，音视频全程不出家庭局域网。</div>
+          </div>
+          <div class="caption-stat">
+            <div class="caption-stat-value">11 源 / 19+ 目标</div>
+            <div class="caption-stat-label">内置 VoxLingua107 Core ML 模型，3 秒音频自动判别语种；支持中/英/日/韩/西/法/德/意/葡等实时互译。</div>
+          </div>
+        </div>
+
+        <div class="caption-flow" aria-label="局域网字幕翻译数据流">
+          <div class="flow-node">
+            <span class="flow-title">Apple TV 播外语直播</span>
+            <span class="flow-sub">tvOS 26+ · 自动抽音</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">16 kHz 加密音频流</span>
+            <span class="flow-sub">约 32 KB/s · 局域网直连</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">Mac 端侧算力节点</span>
+            <span class="flow-sub">语种识别 + 转录 + 翻译</span>
+          </div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-node">
+            <span class="flow-title">tvOS 实时叠字输出</span>
+            <span class="flow-sub">低延迟字幕 · 亦支持内嵌字幕</span>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="字幕翻译使用流程">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-cap-target="zh-cap-live">实时效果</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-mac-set">1. Mac 开启服务</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-tv-find">2. TV 自动发现</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-tv-pair">3. 4 位码配对</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-mac-host">4. Mac 算力看板</button>
+        </div>
+
+        <div class="showcase-wrap">
+          <div class="showcase-frame">
+            <div class="shot-panel active" data-cap-panel="zh-cap-live" role="tabpanel">
+              <img src="./assets/caption-zh-live.jpg" alt="Apple TV 实时翻译英语节目输出中文字幕" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Apple TV 实时显示翻译字幕：画面来自英语纪录片直播（CGTN），由局域网 Mac 实时识别并翻译为中文回传叠字。</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="zh-cap-mac-set" role="tabpanel">
+              <img src="./assets/caption-zh-mac-settings.jpg" alt="macOS 中文设置开启局域网字幕服务" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">第 1 步：在 macOS 设置中开启「局域网字幕服务（Apple TV）」，可选「仅作为翻译服务」停止本地播放，静默充当客厅翻译机。</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="zh-cap-tv-find" role="tabpanel">
+              <img src="./assets/caption-zh-tv-discover.jpg" alt="Apple TV 通过 Bonjour 自动发现局域网 Mac" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">第 2 步：Apple TV「局域网 Mac 字幕配对」自动通过 Bonjour 发现同局域网内的 Mac，无需手输 IP 或配置端口。</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="zh-cap-tv-pair" role="tabpanel">
+              <img src="./assets/caption-zh-tv-pair.jpg" alt="Apple TV 输入 4 位配对码完成加密配对" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">第 3 步：输入 Mac 端显示的 4 位配对码，完成 Curve25519 ECDH 协商并存入 Keychain，后续自动免密重连。</p>
+            </div>
+            <div class="shot-panel" data-cap-panel="zh-cap-mac-host" role="tabpanel">
+              <img src="./assets/caption-zh-mac-host.jpg" alt="macOS 中文局域网字幕翻译服务看板" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">第 4 步：Mac 端服务看板实时显示连接设备、识别语种（English → 中文（简体））、翻译状态与当前译文预览，支持一键管理已配对设备。</p>
+            </div>
+          </div>
+          <div class="caption-meta-strip">
+            <span>系统要求：<code>macOS 26+</code> / <code>tvOS 26+</code></span>
+            <span>发现协议：<code>_tivinbcap._tcp</code> (Bonjour)</span>
+            <span>加密传输：<code>Curve25519</code> + <code>HKDF-SHA256</code> + <code>AES-256-GCM</code></span>
+            <span>语种模型：<code>VoxLingua107</code> (Core ML · Apache 2.0)</span>
+          </div>
         </div>
       </div>
     </section>
