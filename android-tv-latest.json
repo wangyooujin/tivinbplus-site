@@ -1,15 +1,15 @@
 {
-  "version": "1.0.6",
-  "tag_name": "v1.0.6",
-  "apk_name": "tivinbplus-1.0.6-android-tv.apk",
-  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.6/tivinbplus-1.0.6-android-tv.apk",
+  "version": "1.0.7",
+  "tag_name": "v1.0.7",
+  "apk_name": "tivinbplus-1.0.7-android-tv.apk",
+  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.7/tivinbplus-1.0.7-android-tv.apk",
   "mirror_urls": [
-    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.6/tivinbplus-1.0.6-android-tv.apk",
-    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.6/tivinbplus-1.0.6-android-tv.apk"
+    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.7/tivinbplus-1.0.7-android-tv.apk",
+    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.7/tivinbplus-1.0.7-android-tv.apk"
   ],
-  "size": 11237971,
-  "sha256": "c97577301f243107981a94149819745d91c0e498a8d698ae7722dfb553122336",
-  "notes": "fix 回放失败：catchup-source 不支持 myTV 风格的 ${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss} 时间占位符",
+  "size": 11237975,
+  "sha256": "c56776581bef5f8458e1b5a3127e14f1c3f98c3ec9e08a2b3692b3b4e81998e3",
+  "notes": "多端同步更新，优化播放稳定性与体验。",
   "date": "2026-12-29",
-  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.6"
+  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.7"
 }
