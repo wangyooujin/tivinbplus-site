@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>tivinbplus — Instant zapping. Pure cinema picture.</title>
-  <meta name="description" content="tivinbplus is a fast, minimal IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. Supports FCC millisecond channel switching, powered by a shared Rust core, local SQLite cache, and bwdif deinterlacing with no ads and no accounts." />
+  <title>tivinbplus — Fast zapping, clean picture, launch straight into live TV</title>
+  <meta name="description" content="tivinbplus is a fast, straightforward IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. M3U / Xtream / XMLTV, catch-up replay, 1080i deinterlacing, 4K HDR, and free on-device live captions. No ads, no accounts." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="tivinbplus — Instant zapping. Pure cinema picture." />
-  <meta property="og:description" content="A fast, monochrome, local-first IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
+  <meta property="og:title" content="tivinbplus — Fast zapping, clean picture, launch straight into live TV" />
+  <meta property="og:description" content="A fast, clean IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="../style.css" />
@@ -53,15 +53,15 @@
             <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
             <span class="pill">Android TV 8.0+</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
-            <span class="pill">FCC ms Zapping</span>
-            <span class="pill">On-Device Captions · $0 API</span>
+            <span class="pill">Optional FCC Fast Switch</span>
+            <span class="pill">Free On-Device Captions</span>
             <span class="pill">10 Languages (incl. RTL)</span>
-            <span class="pill">Rust Core · No Ads · No Accounts</span>
+            <span class="pill">No Ads · No Accounts</span>
           </div>
 
-          <h1>Minimal dark chrome, built purely for live TV</h1>
+          <h1>Open the app and start watching</h1>
           <p class="hero-lead">
-            Launch straight into live playback with zero cluttered home screens. tivinbplus puts playlist parsing, SQLite caching, and a local loopback proxy into one Rust core—with <strong>FCC millisecond channel switching</strong>, engineered for <strong>1080i interlaced streams</strong>, <strong>4K HEVC HDR10/HLG</strong>, and <strong>10,000+ channel search</strong>.
+            No crowded home screen or promo banners. tivinbplus puts playlist parsing, SQLite caching, and a local loopback proxy into one shared Rust core, focused on the basics that actually matter: <strong>fast channel switching</strong>, <strong>smooth 1080i</strong>, <strong>proper 4K HDR</strong>, and instant search across 10,000+ channels.
           </p>
 
           <div class="hero-cta" id="download">
@@ -69,7 +69,7 @@
             <a href="../support.html" class="btn btn-secondary">Support &amp; Feedback</a>
           </div>
           <p class="hero-note">
-            Note: tivinbplus is a media player only. It does not include, provide, or recommend any channels or playlists.
+            Note: tivinbplus is a media player only. It does not include, provide, or recommend any TV channels or playlists.
           </p>
         </div>
       </div>
@@ -79,8 +79,8 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">Interface Preview</div>
-          <h2>Flat monochrome design that stays out of the way</h2>
-          <p>Pure black gradient drawers, crisp 2px white focus rings, and quiet iconography keep attention on the picture.</p>
+          <h2>Clean black-and-white UI built for remotes and keyboards</h2>
+          <p>Translucent black side drawers and crisp white focus frames keep menus easy to read from the couch without covering your stream.</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Interface preview tabs">
@@ -95,23 +95,23 @@
           <div class="showcase-frame">
             <div class="shot-panel active" data-shot-panel="en-player" role="tabpanel">
               <img src="../assets/screen-en-player.jpg" alt="tivinbplus live playback HUD" width="1600" height="900" />
-              <p class="shot-caption">Minimal bottom info bar showing resolution, frame rate, hardware decode badge, audio codec, and live/next EPG progress.</p>
+              <p class="shot-caption">Bottom info bar showing resolution, frame rate, hardware decode badge, audio codec, and current/next program progress.</p>
             </div>
             <div class="shot-panel" data-shot-panel="en-channels" role="tabpanel">
               <img src="../assets/screen-en-channels.jpg" alt="tivinbplus channel list and search" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Instant SQLite search by channel name, group, or tvg-id alongside live now-playing program labels.</p>
+              <p class="shot-caption">Fast SQLite search by channel name, group, or tvg-id right next to what is currently playing.</p>
             </div>
             <div class="shot-panel" data-shot-panel="en-groups" role="tabpanel">
               <img src="../assets/screen-en-groups.jpg" alt="tivinbplus Groups interface" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Three-column drawer breadcrumbs (Playlists › Group › Channel) with crisp 2px white focus frames.</p>
+              <p class="shot-caption">Three-column drawer (Playlists › Group › Channel) with crisp 2px white focus frames.</p>
             </div>
             <div class="shot-panel" data-shot-panel="en-playlists" role="tabpanel">
               <img src="../assets/screen-en-playlists.jpg" alt="tivinbplus Playlists interface" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Manage multiple M3U/M3U8 or Xtream Codes playlists with per-source refresh, edit, and background EPG updates.</p>
+              <p class="shot-caption">Manage multiple M3U/M3U8 or Xtream Codes playlists with per-source refresh, edit, and automatic EPG updates.</p>
             </div>
             <div class="shot-panel" data-shot-panel="en-settings" role="tabpanel">
               <img src="../assets/screen-en-settings.jpg" alt="tivinbplus Settings drawer" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Instant-apply display preferences: language, aspect ratio, text size, channel number, clock, info duration, and opacity.</p>
+              <p class="shot-caption">Changes apply immediately. Everyday controls stay up front, while decoding and network options sit inside collapsible groups.</p>
             </div>
           </div>
           <p class="tv-preview-caption">Real app screenshots using the open movie Big Buck Bunny (bring your own playlists).</p>
@@ -122,26 +122,26 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">Why tivinbplus</div>
-          <h2>Complexity in Rust, simplicity on the remote</h2>
-          <p>Engineered around living-room live playback instead of bloated media walls.</p>
+          <div class="section-kicker">Features</div>
+          <h2>Built around how people actually watch live TV</h2>
+          <p>Less fluff, more care put into zapping speed, interlaced channels, catch-up playback, and everyday controls.</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon">⚡</div>
-            <h3>FCC Millisecond Zapping</h3>
-            <p>Preserves operator <strong>FCC (Fast Channel Change)</strong> parameters (e.g. with <code>rtp2httpd</code> upstreams for millisecond switching), backed by a loopback-only (<code>127.0.0.1</code>) Rust HTTP proxy with neighbor prewarming, TS demuxing, dual fMP4/AU delivery, and automatic failover.</p>
+            <h3>Fast Zapping &amp; Backup Switching</h3>
+            <p>A loopback-only (<code>127.0.0.1</code>) Rust HTTP proxy keeps channel startup snappy and supports optional <strong>FCC fast channel change</strong> for upstreams like <code>rtp2httpd</code> (off by default). If a primary stream drops, it can switch to a backup URL automatically.</p>
           </article>
           <article class="card">
             <div class="card-icon">🎬</div>
-            <h3>1080i bwdif &amp; 4K HDR</h3>
-            <p>Progressive 4K H.265 HDR10/HLG plays through the native hardware pipeline. On tvOS, interlaced 1080i/MBAFF feeds use FFmpeg <code>bwdif</code> deinterlacing with proper VUI colour metadata and debounced display-mode matching.</p>
+            <h3>1080i Deinterlacing &amp; 4K HDR</h3>
+            <p>Progressive 4K H.265 HDR10/HLG plays through native hardware decoding. On Apple TV, interlaced 1080i/MBAFF feeds automatically use FFmpeg <code>bwdif</code> deinterlacing with deduplicated, cooled-down display-mode switching to cut down on black-screen flashes.</p>
           </article>
           <article class="card">
             <div class="card-icon">📺</div>
-            <h3>Instant-On Minimal UI</h3>
-            <p>Stark monochrome theater design with zero ads and zero accounts. Consistent Playlists › Groups › Channels › Guide/Catch-up navigation, long-press favorites, accelerated paused scrubbing, and instant SQLite search.</p>
+            <h3>Practical Daily Controls</h3>
+            <p>Consistent Playlists › Groups › Channels › Guide/Catch-up navigation on every platform. Long-press to favorite, scrub paused catch-up smoothly, auto-refresh EPG guides, and check the built-in Siri Remote button map on tvOS.</p>
           </article>
         </div>
       </div>
@@ -151,22 +151,22 @@
       <div class="container">
         <div class="section-header">
           <div class="kicker-badge"><span class="kicker-dot"></span>NEW · On-Device Live Captions</div>
-          <h2>Turn your Mac into a zero-cost live caption engine for Apple TV</h2>
-          <p>Zero API fees, zero cloud uploads, zero token anxiety. Bundled Core ML language ID paired with Apple's on-device speech and translation frameworks—watch foreign live broadcasts with real-time subtitles.</p>
+          <h2>Use your Mac to translate foreign live TV on Apple TV for free</h2>
+          <p>No API keys, no cloud uploads, and no per-minute bills. Apple's built-in speech recognition and translation frameworks run locally so you get real-time subtitles right on your TV.</p>
         </div>
 
         <div class="caption-pillars">
           <div class="caption-stat">
-            <div class="caption-stat-value accent">$0 / Forever</div>
-            <div class="caption-stat-label">Runs entirely on Apple's on-device <code>SpeechTranscriber</code> and <code>Translation</code> frameworks. No third-party cloud API keys or usage bills.</div>
+            <div class="caption-stat-value accent">$0 / No API Fee</div>
+            <div class="caption-stat-label">Runs locally via Apple's <code>SpeechTranscriber</code> and <code>Translation</code> frameworks—no third-party keys or usage charges.</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">AES-256-GCM</div>
-            <div class="caption-stat-label">Bonjour auto-discovery, 4-digit PIN pairing, and Curve25519 ECDH key exchange. Audio never leaves your home network.</div>
+            <div class="caption-stat-label">Auto-discovery on your home network, 4-digit pairing code, and encrypted audio—nothing leaves your LAN.</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">11 Src / 19+ Target</div>
-            <div class="caption-stat-label">Bundled VoxLingua107 Core ML model auto-detects spoken language in 3s—translating live across EN, ZH, JA, KO, ES, FR, DE, IT, PT, and more.</div>
+            <div class="caption-stat-label">Bundled VoxLingua107 model detects spoken language in ~3s and translates live across EN, ZH, JA, KO, ES, FR, DE, IT, PT, and more.</div>
           </div>
         </div>
 
@@ -177,18 +177,18 @@
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">16 kHz Encrypted PCM</span>
-            <span class="flow-sub">~32 KB/s · LAN TCP</span>
+            <span class="flow-title">Encrypted LAN Audio</span>
+            <span class="flow-sub">~32 KB/s · Home network only</span>
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">Mac Compute Node</span>
-            <span class="flow-sub">LID + Transcribe + Translate</span>
+            <span class="flow-title">Mac Local Translation</span>
+            <span class="flow-sub">Detect + Transcribe + Translate</span>
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">tvOS Live Overlay</span>
-            <span class="flow-sub">Low-latency subtitles</span>
+            <span class="flow-title">Live Subtitles on TV</span>
+            <span class="flow-sub">Low-latency overlay</span>
           </div>
         </div>
 
@@ -197,30 +197,30 @@
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-mac-set">1. Enable on Mac</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-tv-find">2. Auto-Discover</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-tv-pair">3. 4-Digit Pair</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-mac-host">4. Mac Dashboard</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="en-cap-mac-host">4. Mac Status</button>
         </div>
 
         <div class="showcase-wrap">
           <div class="showcase-frame">
             <div class="shot-panel active" data-cap-panel="en-cap-live" role="tabpanel">
               <img src="../assets/caption-tv-live.jpg" alt="Apple TV live translated subtitles over Spanish broadcast" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Real-time translated English subtitles on Apple TV over a Spanish broadcast (CGTN Español), processed locally by a paired LAN Mac.</p>
+              <p class="shot-caption">Live English subtitles on Apple TV over a Spanish broadcast (CGTN Español), translated locally by a paired Mac on the same network.</p>
             </div>
             <div class="shot-panel" data-cap-panel="en-cap-mac-set" role="tabpanel">
               <img src="../assets/caption-mac-settings.jpg" alt="Enable LAN Caption Service in macOS Settings" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Step 1: Enable "LAN Caption Service" on macOS. Toggle "Translation Service Only" to pause local playback and run quietly as a dedicated caption node.</p>
+              <p class="shot-caption">Step 1: Turn on "LAN Caption Service" in macOS Settings. Enable "Translation Service Only" if you want your Mac to pause local playback while serving captions.</p>
             </div>
             <div class="shot-panel" data-cap-panel="en-cap-tv-find" role="tabpanel">
               <img src="../assets/caption-tv-discover.jpg" alt="Apple TV discovers Mac via Bonjour" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Step 2: Apple TV automatically discovers your Mac over Bonjour—no IP addresses or port forwarding required.</p>
+              <p class="shot-caption">Step 2: Apple TV finds your Mac automatically over Bonjour—no IP addresses or port forwarding needed.</p>
             </div>
             <div class="shot-panel" data-cap-panel="en-cap-tv-pair" role="tabpanel">
               <img src="../assets/caption-tv-pair.jpg" alt="Enter 4-digit pairing code on Apple TV" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Step 3: Enter the 4-digit pairing code shown on your Mac to complete Curve25519 ECDH pairing and store the trusted token in Keychain.</p>
+              <p class="shot-caption">Step 3: Enter the 4-digit pairing code displayed on your Mac. Once paired, future connections happen automatically.</p>
             </div>
             <div class="shot-panel" data-cap-panel="en-cap-mac-host" role="tabpanel">
-              <img src="../assets/caption-mac-host.jpg" alt="macOS LAN Caption & Translation Service live dashboard" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Step 4: The Mac service dashboard displays connected devices, detected source/target language, live status, and a real-time caption preview.</p>
+              <img src="../assets/caption-mac-host.jpg" alt="macOS LAN Caption & Translation Service live status" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">Step 4: The Mac window shows connected TVs, detected source/target languages, live status, and a real-time caption preview.</p>
             </div>
           </div>
           <div class="caption-meta-strip">
@@ -238,7 +238,7 @@
         <div class="section-header">
           <div class="section-kicker">Cross-Platform</div>
           <h2>One Rust core across TV and desktop</h2>
-          <p>Same playlist parsing, EPG, favorites, and catch-up behavior on Apple TV, Android TV, and Mac.</p>
+          <p>Playlist parsing, EPG, favorites, and catch-up rules behave the same on Apple TV, Android TV, and Mac.</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Platforms">
@@ -251,12 +251,12 @@
           <div>
             <div class="meta">tvOS 17+ · SwiftUI + Rust (UniFFI) + FFmpeg</div>
             <h3>Tuned for the Siri Remote</h3>
-            <p>Carefully built around tvOS focus navigation and HDMI display-mode matching for living rooms and projectors.</p>
+            <p>Built around tvOS focus navigation and HDMI display-mode matching for living rooms and projectors.</p>
             <ul class="check-list">
-              <li>Native AVPlayer fMP4/HLS path for progressive streams including 4K HEVC HDR</li>
-              <li>FFmpeg <code>bwdif</code> software deinterlacing + PCM sync for 1080i / MBAFF &amp; catch-up</li>
-              <li>Manual <code>AVDisplayManager</code> rate/range matching with 25→50 / 30→60 normalization &amp; cooldown</li>
-              <li>Long-press Select (2s) jumps to top; Back restores your anchored channel first</li>
+              <li>Native AVPlayer path for progressive streams including 4K HEVC HDR</li>
+              <li>FFmpeg <code>bwdif</code> deinterlacing + PCM audio sync for 1080i / MBAFF &amp; catch-up</li>
+              <li>Manual <code>AVDisplayManager</code> rate/range matching (25→50 / 30→60) with deduplication &amp; cooldown</li>
+              <li>Long-press Select (2s) jumps to top; Back restores your channel; built-in remote button map in About</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
@@ -277,20 +277,24 @@
 
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
-            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer + Rust (UniFFI)</div>
+            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
             <h3>Direct Hardware Decoding</h3>
-            <p>Lightweight native playback using Android TV's MediaCodec and SurfaceView passthrough without bundling FFmpeg.</p>
+            <p>Lightweight native playback using Android TV's MediaCodec and SurfaceView passthrough—no bundled FFmpeg.</p>
             <ul class="check-list">
-              <li>Media3 ExoPlayer 1.5.1 + MediaCodec hardware decoding + SurfaceView output</li>
-              <li>Seamless frame-rate matching (Android 11+) and optional tunneling mode</li>
+              <li>Media3 ExoPlayer 1.9.3 with HLS, DASH, and RTSP catch-up support</li>
+              <li>Seamless frame-rate matching (Android 11+), audio passthrough, optional tunneling mode, and boot auto-start</li>
               <li>Numeric channel jump, long-press favorites, guide drawer &amp; catch-up scrubbing</li>
-              <li>Shares the exact same Rust core rules for M3U, Xtream, EPG, and catch-up URLs</li>
+              <li>Built-in update checker with mirror fallback; shares the same Rust core rules as tvOS</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">Availability</span>
-              <span class="spec-value">v0.2.2 APK available (Google Play coming soon)</span>
+              <span class="spec-value">v1.0.6 APK available (Google Play coming soon)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">Licensing</span>
+              <span class="spec-value">Core live TV is free; Pro is a lifetime license key (QR pairing, up to 3 TVs)</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">Multicast Note</span>
@@ -307,7 +311,7 @@
           <div>
             <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
             <h3>Keyboard &amp; Trackpad Live TV</h3>
-            <p>The same Rust core and engine in a native macOS window—built for fast desk viewing.</p>
+            <p>The same Rust core and playback engine in a native Mac window—and on macOS 26+, it can also serve free live captions to your Apple TV.</p>
             <ul class="check-list">
               <li>Full keyboard controls: arrows, number jump, <code>⌘F</code> search, <code>F</code> favorite/fullscreen</li>
               <li>Mouse wheel, trackpad, and Magic Mouse swipe gestures</li>
@@ -334,7 +338,7 @@
         <div class="section-header">
           <div class="section-kicker">Downloads &amp; Releases</div>
           <h2>Get tivinbplus for your devices</h2>
-          <p>Android TV installers are published via GitHub Releases with release notes and SHA-256 checksums; macOS and Apple TV (tvOS) builds are distributed through the App Store / TestFlight.</p>
+          <p>Android TV builds ship via GitHub Releases with release notes and SHA-256 checksums; macOS and Apple TV (tvOS) are distributed via the App Store / TestFlight.</p>
         </div>
 
         <div class="download-grid">
@@ -349,7 +353,7 @@
             </div>
             <div class="checksum-box">
               <span class="checksum-label">Note</span>
-              Distributed via Apple's official App Store / TestFlight—no manual DMG download or checksum verification needed.
+              Distributed via Apple's official App Store / TestFlight—no manual DMG download or checksum check needed.
             </div>
             <div class="download-actions">
               <!-- TODO: Replace href with App Store / TestFlight link -->
@@ -399,15 +403,15 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV Sideloading Guide</h3>
-            <p>Choose <code>arm64-v8a</code> for most modern TVs/boxes, or <code>armeabi-v7a</code> for older 32-bit hardware.</p>
-            <p style="margin-top: 8px;">1. Enable installing apps from unknown sources in TV settings and install the APK via USB or a file manager.</p>
-            <p style="margin-top: 6px;">2. Or install over ADB if network debugging is enabled:</p>
-            <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus.apk</div>
+            <h3>Android TV Install Steps</h3>
+            <p>The APK bundles <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> in a single download.</p>
+            <p style="margin-top: 8px;">1. Allow installing unknown apps in your TV settings, then install via USB drive or a file manager.</p>
+            <p style="margin-top: 6px;">2. Or install over ADB if network debugging is turned on:</p>
+            <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.6-android-tv.apk</div>
           </div>
           <div class="card">
             <h3>macOS &amp; Apple TV Distribution</h3>
-            <p>Both macOS and Apple TV (tvOS) builds are distributed and updated through Apple's official App Store / TestFlight—no manual DMG downloads, checksum checks, or Gatekeeper overrides needed.</p>
+            <p>Both macOS and Apple TV (tvOS) builds are delivered and updated through Apple's official App Store / TestFlight—no manual DMG downloads or Gatekeeper workarounds required.</p>
           </div>
         </div>
       </div>
@@ -417,7 +421,7 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">Specifications</div>
-          <h2>Built local-first and transparent</h2>
+          <h2>Features &amp; protocols at a glance</h2>
         </div>
 
         <div class="spec-grid">
@@ -427,19 +431,19 @@
           </div>
           <div class="spec-row">
             <span class="spec-label">Program Guide (EPG)</span>
-            <span class="spec-value">XMLTV, M3U url-tvg, Xtream xmltv.php</span>
+            <span class="spec-value">XMLTV, M3U url-tvg, Xtream xmltv.php (with auto-refresh)</span>
           </div>
           <div class="spec-row">
-            <span class="spec-label">Catch-up Templates</span>
-            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator</span>
+            <span class="spec-label">Catch-up Support</span>
+            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator / /PLTV/ auto-detect / RTSP</span>
           </div>
           <div class="spec-row">
             <span class="spec-label">Storage &amp; Privacy</span>
             <span class="spec-value">On-device SQLite (WAL), no user accounts, no ads or trackers</span>
           </div>
           <div class="spec-row">
-            <span class="spec-label">Fast Zapping &amp; Failover</span>
-            <span class="spec-value">FCC millisecond switching support, neighbor prewarming, multi-source probing &amp; failover</span>
+            <span class="spec-label">Switching &amp; Failover</span>
+            <span class="spec-value">Optional FCC fast switching (off by default), multi-source probing &amp; automatic failover</span>
           </div>
           <div class="spec-row">
             <span class="spec-label">Languages (10)</span>
@@ -464,25 +468,31 @@
           <details class="faq-item" open>
             <summary>Does tivinbplus include any TV channels or subscriptions?</summary>
             <div class="faq-body">
-              No. tivinbplus is strictly a video player. It does not bundle, provide, sell, or recommend any live channels or third-party IPTV services. You must add your own legally obtained M3U / M3U8 playlists or Xtream Codes credentials.
+              No. tivinbplus is strictly a video player. It does not bundle, provide, sell, or recommend any live channels or third-party IPTV services. You need to add your own legally obtained M3U / M3U8 playlists or Xtream Codes credentials.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>What is the difference between Free and Pro?</summary>
+            <div class="faq-body">
+              Live playback, search, favorites, and 1 playlist are free forever. Pro unlocks unlimited playlists, catch-up replay, automatic backup source switching, and advanced TV controls. Apple TV / macOS use App Store subscriptions or a lifetime unlock (Universal Purchase with Family Sharing); Android TV uses a lifetime license key with QR pairing for up to 3 TVs and self-service unbinding. See <a href="../support.html" class="doc-link">Support &amp; Pro details</a>.
             </div>
           </details>
           <details class="faq-item">
             <summary>Why do interlaced 1080i channels look smoother on Apple TV?</summary>
             <div class="faq-body">
-              Native AVPlayer struggles with interlaced raw TS streams (1080i / MBAFF). tivinbplus routes those streams through its local AU queue into FFmpeg's <code>bwdif</code> adaptive deinterlacer and synchronizes video and audio on a shared PTS clock, while matching refresh rates to avoid judder.
+              Native AVPlayer struggles with interlaced raw TS streams (1080i / MBAFF). tivinbplus routes those streams into FFmpeg's <code>bwdif</code> deinterlacer on a shared audio/video clock and matches refresh rates to avoid judder.
             </div>
           </details>
           <details class="faq-item">
             <summary>My projector briefly blacks out when switching between HDR and SDR channels.</summary>
             <div class="faq-body">
-              Projectors typically take longer than TVs to renegotiate HDMI/HDCP when changing refresh rate or dynamic range. tivinbplus deduplicates identical modes and enforces a cooldown between switches on tvOS; if you mostly watch SDR broadcasts, you can also keep Match Dynamic Range off or set Apple TV to 4K SDR 50Hz.
+              Projectors typically take longer than TVs to renegotiate HDMI when changing refresh rate or dynamic range. tivinbplus deduplicates identical modes and adds a cooldown between switches on tvOS; if you mostly watch SDR broadcasts, you can also turn off Match Dynamic Range or set Apple TV to 4K SDR 50Hz.
             </div>
           </details>
           <details class="faq-item">
             <summary>Do you collect my playlists or viewing history?</summary>
             <div class="faq-body">
-              No. All playlists, channels, favorites, EPG data, and settings stay locally in SQLite on your device. There are no accounts, no ads, and no analytics SDKs. Read the full <a href="../privacy.html" class="doc-link">Privacy Policy</a>.
+              No. All playlists, channels, favorites, EPG data, and settings stay locally in SQLite on your device. There are no accounts, ads, or analytics SDKs. On Android TV, if you activate a Pro license key, only the key and a hashed device ID are sent to verify activation (with 30-day offline grace). Read the full <a href="../privacy.html" class="doc-link">Privacy Policy</a>.
             </div>
           </details>
         </div>

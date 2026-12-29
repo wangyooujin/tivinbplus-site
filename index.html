@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>tivinbplus — 秒切不卡，原彩直出</title>
-  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极简极速 IPTV 直播播放器。支持 FCC 毫秒级换台，基于 Rust 内核、本地 SQLite 缓存与原生硬解/bwdif 反交错管线，无广告、无账号、启动即播。" />
+  <title>tivinbplus — 换台快，画质稳，打开就看</title>
+  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的清爽 IPTV 直播播放器。支持 M3U / Xtream / XMLTV、节目回放、1080i 反交错、4K HDR 与端侧实时字幕翻译，无广告、无账号、启动即播。" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="tivinbplus — 秒切不卡，原彩直出" />
-  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的极简纯黑 IPTV 播放器，无广告、无账号、启动即播。" />
+  <meta property="og:title" content="tivinbplus — 换台快，画质稳，打开就看" />
+  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的清爽 IPTV 播放器，无广告、无账号、启动即播。" />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="stylesheet" href="./style.css" />
@@ -53,15 +53,15 @@
             <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
             <span class="pill">Android TV 8.0+</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
-            <span class="pill">FCC 毫秒级换台</span>
-            <span class="pill">端侧实时字幕 · ¥0 API</span>
+            <span class="pill">支持 FCC 快速换台</span>
+            <span class="pill">端侧实时字幕 · 免费</span>
             <span class="pill">10 种语言（含 RTL）</span>
-            <span class="pill">Rust 内核 · 零广告零账号</span>
+            <span class="pill">无广告 · 无需注册</span>
           </div>
 
-          <h1>极简纯黑，只为更好的直播</h1>
+          <h1>打开就看直播，界面干净不折腾</h1>
           <p class="hero-lead">
-            启动即进入直播画面，没有臃肿首页。tivinbplus 将协议解析、SQLite 缓存与本地代理收敛在同一个 Rust 内核中，<strong>原生支持 FCC 毫秒级快速换台</strong>，专注解决 <strong>1080i 隔行</strong>、<strong>4K HEVC HDR10/HLG</strong> 与 <strong>万级频道秒搜</strong>。
+            启动直接进画面，没有多余的首页和推荐栏。播放列表解析、本地缓存和代理都放在同一个 Rust 内核里，重点做好几件事：<strong>换台够快</strong>、<strong>1080i 不卡不抖</strong>、<strong>4K HDR 正常出彩</strong>，上万个频道也能秒搜。
           </p>
 
           <div class="hero-cta" id="download">
@@ -69,7 +69,7 @@
             <a href="./support.html" class="btn btn-secondary">技术支持与反馈</a>
           </div>
           <p class="hero-note">
-            注：tivinbplus 仅提供本地播放器能力，不内置、不提供、不推荐任何电视频道或订阅源。
+            说明：tivinbplus 只是播放器软件，不内置、不提供、也不推荐任何电视频道或订阅源。
           </p>
         </div>
       </div>
@@ -79,8 +79,8 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">界面预览</div>
-          <h2>与真实应用一致的扁平黑白极简交互</h2>
-          <p>纯黑渐隐左侧抽屉、2px 纯白圆角焦点框、克制的单色图标，把画面完整留给直播。</p>
+          <h2>干净的黑白界面，遥控器和键盘都顺手</h2>
+          <p>半透明黑色侧栏搭配清晰的白色焦点框，菜单不花哨，把屏幕留给正在播的画面。</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="界面预览切换">
@@ -95,26 +95,26 @@
           <div class="showcase-frame">
             <div class="shot-panel active" data-shot-panel="zh-player" role="tabpanel">
               <img src="./assets/screen-zh-player.jpg" alt="tivinbplus 播放界面与信息条" width="1600" height="900" />
-              <p class="shot-caption">底部极简频道信息条：实时展示分辨率、帧率、硬解状态、音频编码与当前/下期节目进度。</p>
+              <p class="shot-caption">底部信息条会显示分辨率、帧率、硬解状态、音频编码，以及当前和下一档节目进度。</p>
             </div>
             <div class="shot-panel" data-shot-panel="zh-epg" role="tabpanel">
               <img src="./assets/screen-zh-epg.jpg" alt="tivinbplus 频道列表与 EPG 节目单" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">频道列表与多日 EPG 节目单并排浏览，支持跨日期查看已结束、直播中与即将播出节目。</p>
+              <p class="shot-caption">频道列表和按天分组的 EPG 节目单并排显示，一眼就能看出哪些节目正在播、哪些可以回看。</p>
             </div>
             <div class="shot-panel" data-shot-panel="zh-groups" role="tabpanel">
               <img src="./assets/screen-zh-groups.jpg" alt="tivinbplus 分组浏览界面" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">清晰的三级抽屉面包屑（播放列表 › 分组 › 频道），2px 纯白焦点框适配遥控器与键盘。</p>
+              <p class="shot-caption">左侧抽屉按“播放列表 › 分组 › 频道”三级展开，白色焦点框在客厅沙发上看也很清楚。</p>
             </div>
             <div class="shot-panel" data-shot-panel="zh-playlists" role="tabpanel">
               <img src="./assets/screen-zh-playlists.jpg" alt="tivinbplus 播放列表管理界面" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">支持多订阅源管理（M3U / M3U8 / Xtream Codes），单项刷新、编辑与后台 EPG 自动更新。</p>
+              <p class="shot-caption">支持添加多个 M3U / M3U8 或 Xtream Codes 源，可以单独刷新、编辑，也会定期自动更新 EPG。</p>
             </div>
             <div class="shot-panel" data-shot-panel="zh-settings" role="tabpanel">
               <img src="./assets/screen-zh-settings.jpg" alt="tivinbplus 界面设置" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">即时生效的显示设置：语言、画面比例、字号、频道号、时钟、信息条停留时长与透明度。</p>
+              <p class="shot-caption">设置改完马上生效，常用项放在外层，解码和网络等高级选项收在折叠分组里，不容易误调。</p>
             </div>
           </div>
-          <p class="tv-preview-caption">真实应用实拍截图（画面来自用户自备订阅源，应用本身不内置任何频道）。</p>
+          <p class="tv-preview-caption">应用实拍截图（画面来自自备测试源，软件本身不含任何频道）。</p>
         </div>
       </div>
     </section>
@@ -122,26 +122,26 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">核心优势</div>
-          <h2>把复杂留在 Rust 内核，把简单留给遥控器</h2>
-          <p>不是又一个“列表播放器”，而是围绕客厅大屏直播体验重写的播放链路。</p>
+          <div class="section-kicker">核心特性</div>
+          <h2>平时看直播最常碰到的问题，基本都照顾到了</h2>
+          <p>少一点花架子，多花点精力在换台速度、隔行画面、回放和日常操作上。</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon">⚡</div>
-            <h3>FCC 毫秒级换台与预热</h3>
-            <p>支持运营商 <strong>FCC 快速换台</strong>参数（配合 <code>rtp2httpd</code> 等上游实现毫秒级出帧）；内置仅绑定 <code>127.0.0.1</code> 的 Rust HTTP 代理，提供邻台预拉流、TS 解复用、fMP4/AU 双模供流与多源自动故障切换。</p>
+            <h3>换台快，断流能自动切源</h3>
+            <p>内置仅监听本机（<code>127.0.0.1</code>）的 Rust 代理，连接更快；如果你的上游（如 <code>rtp2httpd</code>）支持 <strong>FCC 快速换台</strong>，也可在设置里按需开启（默认关闭）。主地址失败时会自动尝试备用地址。</p>
           </article>
           <article class="card">
             <div class="card-icon">🎬</div>
-            <h3>1080i 反交错与 4K HDR 直通</h3>
-            <p>渐进式 4K H.265 HDR10/HLG 走系统原生硬解与色彩管线；tvOS 隔行（1080i / MBAFF）流启用 FFmpeg <code>bwdif</code> 自适应反交错并按 VUI 色彩标记输出，配合显示模式去重与冷却防抖，缓解电视/投影频繁黑屏握手。</p>
+            <h3>1080i 反交错与 4K HDR</h3>
+            <p>4K H.265 HDR10/HLG 直接走系统硬解；Apple TV 遇到 1080i 隔行直播时会自动用 FFmpeg <code>bwdif</code> 反交错，画面更顺滑。同时对显示模式切换做了去重和冷却，减少电视或投影频繁黑屏。</p>
           </article>
           <article class="card">
             <div class="card-icon">📺</div>
-            <h3>启动即播的极简交互</h3>
-            <p>纯黑扁平影院风格，无首页广告，无账号体系。三端统一“播放列表 › 分组 › 频道 › 节目单/回放”抽屉结构，支持长按收藏、回放暂停加速选点与万级频道 SQLite 毫秒级筛选。</p>
+            <h3>好用的日常操作</h3>
+            <p>三端统一“播放列表 › 分组 › 频道 › 节目单/回放”结构。支持长按确认键 2 秒收藏、回放暂停后左右加速选时间点、EPG 自动刷新，以及万级频道秒搜。tvOS 关于页还带遥控器按键说明图。</p>
           </article>
         </div>
       </div>
@@ -150,45 +150,45 @@
     <section class="section caption-section" id="captions">
       <div class="container">
         <div class="section-header">
-          <div class="kicker-badge"><span class="kicker-dot"></span>NEW · 端侧实时字幕翻译</div>
-          <h2>把家里的 Mac，变成 Apple TV 的零成本翻译算力</h2>
-          <p>零 API 费用、零云端上传、零 token 焦虑。内置 Core ML 语种识别与 Apple 原生端侧语音/翻译框架，外语直播打开即出母语字幕。</p>
+          <div class="kicker-badge"><span class="kicker-dot"></span>新功能 · 端侧实时字幕翻译</div>
+          <h2>用家里的 Mac，免费给 Apple TV 翻译外语直播</h2>
+          <p>不用买 API、不上传云端、也不按时长计费。利用 Apple 自带的语音识别和翻译能力，外语频道打开就能在屏幕上看到实时字幕。</p>
         </div>
 
         <div class="caption-pillars">
           <div class="caption-stat">
-            <div class="caption-stat-value accent">¥0 / 永久免费</div>
-            <div class="caption-stat-label">完全基于端侧 <code>SpeechTranscriber</code> 与系统 <code>Translation</code>，不调用任何第三方云端 API，无按量账单。</div>
+            <div class="caption-stat-value accent">¥0 / 无接口费</div>
+            <div class="caption-stat-label">全部在设备本地通过系统 <code>SpeechTranscriber</code> 和 <code>Translation</code> 完成，不需要填第三方 Key，也没有流量账单。</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">AES-256-GCM</div>
-            <div class="caption-stat-label">Bonjour 自动发现 + 4 位配对码 + Curve25519 ECDH 密钥协商，音视频全程不出家庭局域网。</div>
+            <div class="caption-stat-label">局域网自动发现 + 4 位配对码 + 加密传输，音频只在家里网络内流通，不经过任何外部服务器。</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">11 源 / 19+ 目标</div>
-            <div class="caption-stat-label">内置 VoxLingua107 Core ML 模型，3 秒音频自动判别语种；支持中/英/日/韩/西/法/德/意/葡等实时互译。</div>
+            <div class="caption-stat-label">内置 VoxLingua107 语种识别模型，约 3 秒自动判断语种，支持中、英、日、韩、西、法、德、意、葡等实时互译。</div>
           </div>
         </div>
 
         <div class="caption-flow" aria-label="局域网字幕翻译数据流">
           <div class="flow-node">
-            <span class="flow-title">Apple TV 播外语直播</span>
-            <span class="flow-sub">tvOS 26+ · 自动抽音</span>
+            <span class="flow-title">Apple TV 播外语台</span>
+            <span class="flow-sub">tvOS 26+ · 提取声音</span>
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">16 kHz 加密音频流</span>
-            <span class="flow-sub">约 32 KB/s · 局域网直连</span>
+            <span class="flow-title">加密传给 Mac</span>
+            <span class="flow-sub">约 32 KB/s · 仅限局域网</span>
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">Mac 端侧算力节点</span>
-            <span class="flow-sub">语种识别 + 转录 + 翻译</span>
+            <span class="flow-title">Mac 本地识别翻译</span>
+            <span class="flow-sub">判语种 + 转文字 + 翻译</span>
           </div>
           <span class="flow-arrow" aria-hidden="true">→</span>
           <div class="flow-node">
-            <span class="flow-title">tvOS 实时叠字输出</span>
-            <span class="flow-sub">低延迟字幕 · 亦支持内嵌字幕</span>
+            <span class="flow-title">电视实时出字幕</span>
+            <span class="flow-sub">低延迟叠字显示</span>
           </div>
         </div>
 
@@ -197,37 +197,37 @@
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-mac-set">1. Mac 开启服务</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-tv-find">2. TV 自动发现</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-tv-pair">3. 4 位码配对</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-mac-host">4. Mac 算力看板</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-cap-target="zh-cap-mac-host">4. Mac 状态窗口</button>
         </div>
 
         <div class="showcase-wrap">
           <div class="showcase-frame">
             <div class="shot-panel active" data-cap-panel="zh-cap-live" role="tabpanel">
               <img src="./assets/caption-zh-live.jpg" alt="Apple TV 实时翻译英语节目输出中文字幕" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">Apple TV 实时显示翻译字幕：画面来自英语纪录片直播（CGTN），由局域网 Mac 实时识别并翻译为中文回传叠字。</p>
+              <p class="shot-caption">实际效果：英语频道（CGTN）的音频传给局域网里的 Mac，实时识别并翻译成中文字幕显示在电视上。</p>
             </div>
             <div class="shot-panel" data-cap-panel="zh-cap-mac-set" role="tabpanel">
               <img src="./assets/caption-zh-mac-settings.jpg" alt="macOS 中文设置开启局域网字幕服务" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">第 1 步：在 macOS 设置中开启「局域网字幕服务（Apple TV）」，可选「仅作为翻译服务」停止本地播放，静默充当客厅翻译机。</p>
+              <p class="shot-caption">第 1 步：在 Mac 设置里打开「局域网字幕服务（Apple TV）」。如果不想在 Mac 上同时放视频，可以勾选「仅作为翻译服务」。</p>
             </div>
             <div class="shot-panel" data-cap-panel="zh-cap-tv-find" role="tabpanel">
               <img src="./assets/caption-zh-tv-discover.jpg" alt="Apple TV 通过 Bonjour 自动发现局域网 Mac" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">第 2 步：Apple TV「局域网 Mac 字幕配对」自动通过 Bonjour 发现同局域网内的 Mac，无需手输 IP 或配置端口。</p>
+              <p class="shot-caption">第 2 步：在 Apple TV 打开「局域网 Mac 字幕配对」，会自动找到同一局域网的 Mac，不用手输 IP 或端口。</p>
             </div>
             <div class="shot-panel" data-cap-panel="zh-cap-tv-pair" role="tabpanel">
               <img src="./assets/caption-zh-tv-pair.jpg" alt="Apple TV 输入 4 位配对码完成加密配对" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">第 3 步：输入 Mac 端显示的 4 位配对码，完成 Curve25519 ECDH 协商并存入 Keychain，后续自动免密重连。</p>
+              <p class="shot-caption">第 3 步：输入 Mac 屏幕上显示的 4 位配对码完成绑定，以后打开就会自动连上。</p>
             </div>
             <div class="shot-panel" data-cap-panel="zh-cap-mac-host" role="tabpanel">
-              <img src="./assets/caption-zh-mac-host.jpg" alt="macOS 中文局域网字幕翻译服务看板" width="1600" height="900" loading="lazy" />
-              <p class="shot-caption">第 4 步：Mac 端服务看板实时显示连接设备、识别语种（English → 中文（简体））、翻译状态与当前译文预览，支持一键管理已配对设备。</p>
+              <img src="./assets/caption-zh-mac-host.jpg" alt="macOS 中文局域网字幕翻译服务窗口" width="1600" height="900" loading="lazy" />
+              <p class="shot-caption">第 4 步：Mac 端会实时显示已连接的电视、识别到的语种、翻译状态和当前字幕，也能随时管理已配对设备。</p>
             </div>
           </div>
           <div class="caption-meta-strip">
             <span>系统要求：<code>macOS 26+</code> / <code>tvOS 26+</code></span>
-            <span>发现协议：<code>_tivinbcap._tcp</code> (Bonjour)</span>
-            <span>加密传输：<code>Curve25519</code> + <code>HKDF-SHA256</code> + <code>AES-256-GCM</code></span>
-            <span>语种模型：<code>VoxLingua107</code> (Core ML · Apache 2.0)</span>
+            <span>局域网发现：<code>_tivinbcap._tcp</code> (Bonjour)</span>
+            <span>加密方式：<code>Curve25519</code> + <code>HKDF-SHA256</code> + <code>AES-256-GCM</code></span>
+            <span>语种识别：<code>VoxLingua107</code> (Core ML · Apache 2.0)</span>
           </div>
         </div>
       </div>
@@ -236,9 +236,9 @@
     <section class="section" id="platforms">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">多端同源</div>
-          <h2>一套 Rust 内核，覆盖客厅大屏与桌面</h2>
-          <p>无论家里是 Apple TV、Android TV 还是 Mac，都有同样熟悉的频道管理、收藏与回放体验。</p>
+          <div class="section-kicker">多端支持</div>
+          <h2>同一套 Rust 内核，电视和电脑都能用</h2>
+          <p>Apple TV、Android TV 和 Mac 上的频道管理、EPG、收藏和回放规则保持一致，换台设备也能很快上手。</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="平台切换">
@@ -250,13 +250,13 @@
         <div class="tab-panel active" data-tab-panel="tvos" role="tabpanel">
           <div>
             <div class="meta">tvOS 17+ · SwiftUI + Rust (UniFFI) + FFmpeg</div>
-            <h3>为 Siri Remote 深度调优</h3>
-            <p>针对 Apple TV 焦点引擎与显示匹配机制专门优化，兼顾流畅滚动与高画质直播。</p>
+            <h3>为 Siri Remote 遥控器专门调整</h3>
+            <p>针对 Apple TV 的焦点移动和 HDMI 显示切换做了细化，看直播和翻列表都更自然。</p>
             <ul class="check-list">
-              <li>渐进流（含 4K HEVC HDR）走本地代理 fMP4/HLS + AVPlayer 原生管线</li>
-              <li>隔行 1080i / 特殊音频 / 回放走 FFmpeg 软解 + <code>bwdif</code> 反交错与 PCM 同步</li>
-              <li>手动 <code>AVDisplayManager</code> 帧率与动态范围匹配（25→50 / 30→60 归一化 + 冷却防抖）</li>
-              <li>频道列长按确认键 2 秒回到顶部，返回键精准回到锚定频道</li>
+              <li>渐进流（含 4K HEVC HDR）走本地代理与原生 AVPlayer 管线</li>
+              <li>1080i 隔行 / 特殊音频 / 回放走 FFmpeg <code>bwdif</code> 反交错与音频同步</li>
+              <li>支持帧率与动态范围匹配（25→50 / 30→60），自带去重与冷却防黑屏</li>
+              <li>频道列长按确认键 2 秒回顶，返回键先回到刚才浏览的频道；关于页自带按键图</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
@@ -265,39 +265,43 @@
               <span class="spec-value">App Store / TestFlight 上线筹备中</span>
             </div>
             <div class="spec-row">
-              <span class="spec-label">本地数据目录</span>
-              <span class="spec-value">沙盒 SQLite + 台标 LRU 缓存（可自定义上限）</span>
+              <span class="spec-label">本地数据</span>
+              <span class="spec-value">本地 SQLite + 台标缓存（可设大小上限）</span>
             </div>
             <div class="spec-row">
-              <span class="spec-label">诊断面板</span>
-              <span class="spec-value">可选显示解码路径、帧率、丢帧、显示模式与首帧耗时</span>
+              <span class="spec-label">播放诊断</span>
+              <span class="spec-value">可开启查看解码方式、帧率、丢帧、显示模式和起播耗时</span>
             </div>
           </div>
         </div>
 
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
-            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer + Rust (UniFFI)</div>
-            <h3>原生硬解直通，轻量低功耗</h3>
-            <p>不打包 FFmpeg 软解，充分利用 Android TV SoC 的 MediaCodec 硬件解码与 SurfaceView 直通管线。</p>
+            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
+            <h3>走电视原生硬解，体积小更省资源</h3>
+            <p>不打包 FFmpeg 软解，直接调用电视或盒子的 MediaCodec 硬解和 SurfaceView 输出，适合日常长期挂着看直播。</p>
             <ul class="check-list">
-              <li>Media3 ExoPlayer 1.5.1 + MediaCodec 硬解 + SurfaceView 直通输出</li>
-              <li>支持无缝帧率匹配（Android 11+）、可选 Tunneling 解码（实验）</li>
-              <li>支持数字键直达频道号、长按收藏、三列抽屉与节目回放加速定位</li>
-              <li>与 tvOS 版共享 Rust 内核，M3U/Xtream/EPG/回放模板规则完全一致</li>
+              <li>已升级至 Media3 ExoPlayer 1.9.3，支持 HLS、DASH 及 RTSP 回放</li>
+              <li>支持无缝帧率匹配（Android 11+）、音频直通、可选 Tunneling 解码与开机自启</li>
+              <li>支持数字键输台号、长按收藏、三列抽屉与回放进度拖动/快进</li>
+              <li>内置应用内检查更新（支持多镜像回退），与 tvOS 共享同一套播放列表和回放规则</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">获取方式</span>
-              <span class="spec-value">v0.2.2 APK 已发布（Google Play 筹备中）</span>
+              <span class="spec-value">v1.0.6 APK 已发布（Google Play 筹备中）</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">授权方式</span>
+              <span class="spec-value">基础直播免费；Pro 为终身买断激活码（支持扫码绑定，最多 3 台设备）</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">兼容说明</span>
-              <span class="spec-value">组播流（udp/rtp）建议配合 rtp2httpd 或 udpxy 转 HTTP 单播</span>
+              <span class="spec-value">组播流（udp/rtp）建议先用 rtp2httpd 或 udpxy 转 HTTP 单播</span>
             </div>
             <div class="spec-row">
-              <span class="spec-label">架构支持</span>
+              <span class="spec-label">支持架构</span>
               <span class="spec-value">arm64-v8a / armeabi-v7a / x86_64</span>
             </div>
           </div>
@@ -306,13 +310,13 @@
         <div class="tab-panel" data-tab-panel="macos" role="tabpanel">
           <div>
             <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
-            <h3>桌面端的全键盘与触控板直播工具</h3>
-            <p>复用同一套 Rust 内核与播放引擎，适合在书房或副屏随时打开看直播与回放。</p>
+            <h3>在电脑上用键盘或触控板看直播</h3>
+            <p>与 Apple TV 共用同一套内核和播放引擎，放在书房或副屏看球、看新闻很方便；macOS 26+ 还能给 Apple TV 提供免费实时字幕翻译。</p>
             <ul class="check-list">
-              <li>完整键盘映射：方向键换台/切列、数字键跳台、<code>⌘F</code> 搜索、<code>F</code> 收藏/全屏</li>
+              <li>键盘全操作：方向键换台/切列、数字键跳台、<code>⌘F</code> 搜索、<code>F</code> 收藏/全屏</li>
               <li>支持鼠标滚轮、触控板与 Magic Mouse 滑动手势</li>
-              <li>与 tvOS 版一致的底部频道信息卡、收藏心形与回放进度交互</li>
-              <li>原生窗口体验，按 <code>?</code> 或 <code>H</code> 随时查看快捷键速查</li>
+              <li>一致的底部信息条、收藏心形和回放进度控制</li>
+              <li>按 <code>?</code> 或 <code>H</code> 随时弹出快捷键说明</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
@@ -321,8 +325,8 @@
               <span class="spec-value">App Store / TestFlight 上线筹备中</span>
             </div>
             <div class="spec-row">
-              <span class="spec-label">显示说明</span>
-              <span class="spec-value">跟随 macOS 系统显示模式输出</span>
+              <span class="spec-label">显示输出</span>
+              <span class="spec-value">跟随 macOS 系统显示模式</span>
             </div>
           </div>
         </div>
@@ -334,7 +338,7 @@
         <div class="section-header">
           <div class="section-kicker">下载与发行</div>
           <h2>获取各平台安装包</h2>
-          <p>Android TV 安装包通过 GitHub Releases 分发并附带版本说明与 SHA-256 校验值；macOS 与 Apple TV (tvOS) 版本通过 App Store / TestFlight 分发。</p>
+          <p>Android TV 版本在 GitHub Releases 发布，附带更新说明和 SHA-256 校验值；macOS 与 Apple TV (tvOS) 通过 App Store / TestFlight 分发。</p>
         </div>
 
         <div class="download-grid">
@@ -399,15 +403,15 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV 侧载安装指引</h3>
-            <p>绝大多数新款电视/盒子选择 <code>arm64-v8a</code>；较老的 32 位设备选择 <code>armeabi-v7a</code>。</p>
-            <p style="margin-top: 8px;">1. 在电视“安全与限制”中允许安装未知来源应用，通过 U 盘或文件管理器安装 APK。</p>
-            <p style="margin-top: 6px;">2. 若已开启网络调试，也可用 ADB 安装：</p>
-            <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus.apk</div>
+            <h3>Android TV 安装步骤</h3>
+            <p>APK 已包含 <code>arm64-v8a</code>、<code>armeabi-v7a</code> 与 <code>x86_64</code>，装一个包就行。</p>
+            <p style="margin-top: 8px;">1. 在电视“安全与限制”里允许安装未知来源应用，用 U 盘或文件管理器安装 APK。</p>
+            <p style="margin-top: 6px;">2. 开启了网络调试的话，也可以直接用 ADB 安装：</p>
+            <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.6-android-tv.apk</div>
           </div>
           <div class="card">
-            <h3>macOS / Apple TV 分发说明</h3>
-            <p>macOS 与 Apple TV (tvOS) 版本统一通过 Apple 官方 App Store / TestFlight 分发与自动更新，无需手动下载 DMG、校验哈希或绕过 Gatekeeper 提示。</p>
+            <h3>macOS / Apple TV 获取说明</h3>
+            <p>macOS 和 Apple TV (tvOS) 统一通过 App Store / TestFlight 安装和更新，不需要手动下载 DMG 或处理 Gatekeeper 提示。上架前如有测试需求，可通过支持页联系。</p>
           </div>
         </div>
       </div>
@@ -417,7 +421,7 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker">技术规格</div>
-          <h2>透明、克制、面向本地优先</h2>
+          <h2>功能与协议一览</h2>
         </div>
 
         <div class="spec-grid">
@@ -427,26 +431,26 @@
           </div>
           <div class="spec-row">
             <span class="spec-label">节目指南 (EPG)</span>
-            <span class="spec-value">XMLTV、M3U url-tvg、Xtream xmltv.php</span>
+            <span class="spec-value">XMLTV、M3U url-tvg、Xtream xmltv.php（支持后台自动刷新）</span>
           </div>
           <div class="spec-row">
-            <span class="spec-label">回放模板</span>
-            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator</span>
+            <span class="spec-label">回放支持</span>
+            <span class="spec-value">default / append / shift / timeshift / archive / xc / OTT Navigator / /PLTV/ 自动推断 / RTSP 回放</span>
           </div>
           <div class="spec-row">
             <span class="spec-label">存储与隐私</span>
             <span class="spec-value">本地 SQLite (WAL) 存储，无账号体系，无广告与第三方追踪 SDK</span>
           </div>
           <div class="spec-row">
-            <span class="spec-label">快速换台与故障切换</span>
-            <span class="spec-value">FCC 毫秒级换台支持（保留源 FCC 参数）、邻台预热、多源测速与自动切换</span>
+            <span class="spec-label">换台与容错</span>
+            <span class="spec-value">可选 FCC 快速换台（默认关闭）、多源测速与失败自动切换备用地址</span>
           </div>
           <div class="spec-row">
             <span class="spec-label">界面语言（10 种）</span>
             <span class="spec-value">English、简体中文、繁體中文、Español、Português (Brasil)、Français、Deutsch、日本語、한국어、العربية（RTL）</span>
           </div>
           <div class="spec-row">
-            <span class="spec-label">开源组件说明</span>
+            <span class="spec-label">开源组件</span>
             <span class="spec-value">tvOS / macOS 版内含裁剪版 FFmpeg 7.1.1（LGPL 2.1+）</span>
           </div>
         </div>
@@ -464,25 +468,31 @@
           <details class="faq-item" open>
             <summary>tivinbplus 自带电视频道或订阅源吗？</summary>
             <div class="faq-body">
-              不自带。tivinbplus 是一个纯本地视频播放器工具，不提供、不内置、也不推荐任何电视直播频道或第三方 IPTV 服务。你需要添加自己合法拥有的 M3U / M3U8 列表或 Xtream Codes 账号后方可播放。
+              不自带。tivinbplus 只是一个本地播放器，不提供、不内置、也不推荐任何电视直播频道或第三方 IPTV 服务。你需要自己导入合法的 M3U / M3U8 列表或 Xtream Codes 账号才能观看。
             </div>
           </details>
           <details class="faq-item">
-            <summary>为什么有些 1080i 频道在别的播放器上会卡顿或锯齿，在这里更顺滑？</summary>
+            <summary>免费版和 Pro 有什么区别？</summary>
             <div class="faq-body">
-              在 Apple TV 上，系统原生 AVPlayer 并不擅长处理隔行扫描的原始 TS 流（1080i / MBAFF）。tivinbplus 在识别到隔行流后会自动切换到本地 AU 供帧路径，由裁剪版 FFmpeg 执行成熟的 <code>bwdif</code> 自适应反交错并同步输出，同时配合显示刷新率匹配减少帧率拍频抖动。
+              基础直播、搜索、收藏和 1 个播放列表长期免费。Pro 会解锁无限播放列表、节目回放（Catch-up）、自动切换备用源等进阶功能：Apple TV / macOS 通过 App Store 订阅或买断（通用购买，支持家庭共享）；Android TV 为终身买断激活码，支持扫码绑定最多 3 台设备，换电视时可在应用内自助解绑。详见 <a href="./support.html" class="doc-link">支持与 Pro 说明</a>。
             </div>
           </details>
           <details class="faq-item">
-            <summary>连接投影仪开启“匹配帧率与动态范围”时频繁黑屏怎么办？</summary>
+            <summary>为什么有些 1080i 频道在别的播放器上会卡顿或有锯齿，这里更顺？</summary>
             <div class="faq-body">
-              投影仪（尤其是激光/DLP 投影）的 HDMI 锁相时间通常明显长于电视，在 SDR 与 HDR10/HLG 或不同刷新率间频繁切换会出现短暂黑屏。tivinbplus 已在 tvOS 端加入了模式去重与切换冷却保护；若你的观看内容以 SDR 直播为主，也可以在设置中仅保留帧率匹配或将 Apple TV 输出固定在 4K SDR 50Hz。
+              在 Apple TV 上，系统自带的 AVPlayer 处理隔行原始 TS 流（1080i / MBAFF）效果一般。tivinbplus 识别到隔行流后会自动切换到裁剪版 FFmpeg 做 <code>bwdif</code> 反交错，并配合显示刷新率匹配，画面会顺畅很多。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>接投影仪开启“匹配帧率与动态范围”时偶尔黑屏怎么办？</summary>
+            <div class="faq-body">
+              投影仪切换分辨率、刷新率或 HDR/SDR 时的 HDMI 握手时间通常比电视长。tivinbplus 已经在 tvOS 端加了模式去重和切换冷却；如果你平时主要看 SDR 直播，也可以在设置里关掉动态范围匹配，或把 Apple TV 输出固定在 4K SDR 50Hz。
             </div>
           </details>
           <details class="faq-item">
             <summary>会收集我的订阅源地址或观看记录吗？</summary>
             <div class="faq-body">
-              不会。你的订阅源、频道列表、收藏、EPG 与播放设置全部保存在你自己的设备本地数据库中，应用不包含账号系统、广告 SDK 或行为统计上报。详情可查看 <a href="./privacy.html" class="doc-link">隐私政策</a>。
+              不会。订阅源、频道列表、收藏、EPG 和设置都存在你自己的设备本地，没有账号系统，也不接入广告或行为统计 SDK。Android TV 如主动激活 Pro，仅会向授权服务器提交激活码和设备指纹哈希用于校验授权（离线 30 天内仍可正常使用）。详情请看 <a href="./privacy.html" class="doc-link">隐私政策</a>。
             </div>
           </details>
         </div>
