@@ -24,12 +24,13 @@
 
   <main class="container doc-page">
     <h1>技术支持 / Support</h1>
-    <p class="doc-meta">最后更新：2026-12-29 · 适用范围：tivinbplus（tvOS 17+ / Android TV 8.0+ / macOS 14+）</p>
+    <p class="doc-meta">最后更新：2026-12-30 · 适用范围：tivinbplus（tvOS 17+ / Android TV 8.0+ / macOS 14+）</p>
 
     <h2>联系与反馈（中文）</h2>
     <p>如果你在安装、播放、EPG 加载或界面交互中遇到问题，欢迎通过以下方式联系：</p>
     <ul>
       <li><strong>支持邮箱</strong>：<a class="doc-link" href="mailto:wangyooujin@gmail.com">wangyooujin@gmail.com</a></li>
+      <li><strong>小红书</strong>：来了啊主任（<code>437599190</code>，<button type="button" class="doc-link-btn" data-xhs-open>扫码关注</button>）· 更新动态与日常交流</li>
       <li><strong>官网与下载</strong>：<a class="doc-link" href="https://wangyooujin.github.io/tivinbplus-site/">https://wangyooujin.github.io/tivinbplus-site/</a></li>
       <li><strong>版本发布与更新日志</strong>：请前往 <a class="doc-link" href="./index.html#downloads">首页下载区</a> 或 <a class="doc-link" href="https://github.com/wangyooujin/tivinbplus-site/releases">GitHub Releases</a></li>
     </ul>
@@ -99,11 +100,27 @@
       <div>© 2026 tivinbplus</div>
       <div class="footer-links">
         <a href="./index.html">中文首页</a>
+        <button type="button" class="footer-link-btn" data-xhs-open>小红书</button>
         <a href="./privacy.html">隐私政策</a>
         <a href="./en/index.html">English</a>
       </div>
     </div>
   </footer>
+
+  <dialog class="xhs-modal" id="xhs-modal" aria-labelledby="xhs-modal-title">
+    <button type="button" class="xhs-close" data-xhs-close aria-label="关闭">×</button>
+    <h3 class="xhs-title" id="xhs-modal-title">来了啊主任</h3>
+    <p class="xhs-desc">版本更新与使用交流，欢迎在小红书找我</p>
+    <div class="xhs-qr-wrap">
+      <img src="./assets/xiaohongshu-qr.jpg" alt="小红书二维码：来了啊主任（437599190）" width="320" height="440" loading="lazy" />
+    </div>
+    <div class="xhs-id-row">
+      <span>小红书号 <code>437599190</code></span>
+      <button type="button" class="xhs-copy-btn" data-copy-xhs="437599190">复制</button>
+    </div>
+  </dialog>
+
+  <script src="./site.js"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "27960c9c22e0477f930b5d238a89368a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

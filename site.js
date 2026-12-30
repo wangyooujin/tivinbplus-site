@@ -137,3 +137,61 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+// Subtle Xiaohongshu QR modal (shared across Chinese pages)
+document.addEventListener("DOMContentLoaded", () => {
+  const modal = document.getElementById("xhs-modal");
+  if (!modal) return;
+
+  const openButtons = document.querySelectorAll("[data-xhs-open]");
+  const closeButton = modal.querySelector("[data-xhs-close]");
+  const copyButton = modal.querySelector("[data-copy-xhs]");
+
+  openButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (typeof modal.showModal === "function") {
+        modal.showModal();
+      } else {
+        modal.setAttribute("open", "");
+      }
+    });
+  });
+
+  const closeModal = () => {
+    if (typeof modal.close === "function") {
+      modal.close();
+    } else {
+      modal.removeAttribute("open");
+    }
+  };
+
+  if (closeButton) closeButton.addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  if (copyButton) {
+    const defaultLabel = copyButton.textContent;
+    let timer = null;
+    copyButton.addEventListener("click", async () => {
+      const value = copyButton.getAttribute("data-copy-xhs") || "";
+      try {
+        await navigator.clipboard.writeText(value);
+      } catch {
+        const input = document.createElement("input");
+        input.value = value;
+        document.body.appendChild(input);
+        input.select();
+        document.execCommand("copy");
+        document.body.removeChild(input);
+      }
+      copyButton.textContent = "已复制";
+      copyButton.classList.add("copied");
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        copyButton.textContent = defaultLabel;
+        copyButton.classList.remove("copied");
+      }, 1800);
+    });
+  }
+});

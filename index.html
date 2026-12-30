@@ -514,11 +514,25 @@
       <div class="footer-links">
         <a href="#downloads">下载</a>
         <a href="./support.html">技术支持</a>
+        <button type="button" class="footer-link-btn" data-xhs-open>小红书</button>
         <a href="./privacy.html">隐私政策</a>
         <a href="./en/index.html">English</a>
       </div>
     </div>
   </footer>
+
+  <dialog class="xhs-modal" id="xhs-modal" aria-labelledby="xhs-modal-title">
+    <button type="button" class="xhs-close" data-xhs-close aria-label="关闭">×</button>
+    <h3 class="xhs-title" id="xhs-modal-title">来了啊主任</h3>
+    <p class="xhs-desc">版本更新与使用交流，欢迎在小红书找我</p>
+    <div class="xhs-qr-wrap">
+      <img src="./assets/xiaohongshu-qr.jpg" alt="小红书二维码：来了啊主任（437599190）" width="320" height="440" loading="lazy" />
+    </div>
+    <div class="xhs-id-row">
+      <span>小红书号 <code>437599190</code></span>
+      <button type="button" class="xhs-copy-btn" data-copy-xhs="437599190">复制</button>
+    </div>
+  </dialog>
 
   <script src="./site.js"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "27960c9c22e0477f930b5d238a89368a"}'></script><!-- End Cloudflare Web Analytics -->

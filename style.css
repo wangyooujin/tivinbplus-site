@@ -1215,3 +1215,172 @@ body::before {
     animation: none !important;
   }
 }
+
+/* =========================
+   Social QR Modal (Subtle)
+   ========================= */
+.footer-link-btn {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: color 0.16s ease;
+}
+
+.footer-link-btn:hover {
+  color: #fff;
+}
+
+.doc-link-btn {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.doc-link-btn:hover {
+  opacity: 0.85;
+}
+
+.xhs-modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(calc(100% - 32px), 340px);
+  padding: 26px 24px 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(18, 18, 20, 0.96);
+  color: var(--text);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.82);
+  text-align: center;
+}
+
+.xhs-modal::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.xhs-modal[open] {
+  animation: xhsFadeIn 0.18s ease-out;
+}
+
+@keyframes xhsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.xhs-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.16s, background 0.16s, border-color 0.16s;
+}
+
+.xhs-close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--border-strong);
+}
+
+.xhs-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-bottom: 4px;
+}
+
+.xhs-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.xhs-qr-wrap {
+  width: 210px;
+  margin: 0 auto 14px;
+  padding: 10px;
+  border-radius: 16px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.xhs-qr-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.xhs-id-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 8px 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.xhs-id-row code {
+  font-size: 12.5px;
+  color: #ffffff;
+}
+
+.xhs-copy-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s, color 0.16s, border-color 0.16s;
+}
+
+.xhs-copy-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.xhs-copy-btn.copied {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xhs-modal[open] {
+    animation: none !important;
+  }
+}
