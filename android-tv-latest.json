@@ -1,37 +1,37 @@
 {
-  "version": "1.0.11",
-  "tag_name": "v1.0.11",
-  "apk_name": "tivinbplus-1.0.11-android-tv.apk",
-  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-tv.apk",
+  "version": "1.0.12",
+  "tag_name": "v1.0.12",
+  "apk_name": "tivinbplus-1.0.12-android-tv.apk",
+  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-tv.apk",
   "mirror_urls": [
-    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-tv.apk",
-    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-tv.apk"
+    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-tv.apk",
+    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-tv.apk"
   ],
-  "size": 6227305,
-  "sha256": "d5594d1f2872af7e29404a075603dbcb9733ed6038e39462f5bc971333b84021",
+  "size": 6227157,
+  "sha256": "5aa970bce10730705b28d84c7efa1544ae18ed8cd6f42b2ca9c586e506905cb7",
   "abis": {
     "arm64-v8a": {
-      "apk_name": "tivinbplus-1.0.11-android-arm64-v8a.apk",
-      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-arm64-v8a.apk",
+      "apk_name": "tivinbplus-1.0.12-android-arm64-v8a.apk",
+      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-arm64-v8a.apk",
       "mirror_urls": [
-        "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-arm64-v8a.apk"
+        "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-arm64-v8a.apk"
       ],
-      "size": 4166451,
-      "sha256": "5fca0792359768165cc74d6de75b78443f608a8e6bfcdb1d15ec7aebe74e63cc"
+      "size": 4166299,
+      "sha256": "0dd8c8e40ebab6b266cbb174b1f28524d43c763cfe42898c12a81871b7633b12"
     },
     "armeabi-v7a": {
-      "apk_name": "tivinbplus-1.0.11-android-armeabi-v7a.apk",
-      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-armeabi-v7a.apk",
+      "apk_name": "tivinbplus-1.0.12-android-armeabi-v7a.apk",
+      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-armeabi-v7a.apk",
       "mirror_urls": [
-        "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-armeabi-v7a.apk"
+        "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.12/tivinbplus-1.0.12-android-armeabi-v7a.apk"
       ],
-      "size": 4082437,
-      "sha256": "caa8e9dc99fabbbfade338752fa6a495ecfa86d99d3a4bca1f738782ed2ab294"
+      "size": 4082289,
+      "sha256": "01b60cbd4edb2f9af3d2d7c9257d2e5433e1eb765987a631a4aef5c96ff7be42"
     }
   },
   "notes": "多端同步更新，优化播放稳定性与体验。",
   "date": "2026-12-30",
-  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.11"
+  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.12"
 }
