@@ -1,15 +1,15 @@
 {
-  "version": "1.0.9",
-  "tag_name": "v1.0.9",
-  "apk_name": "tivinbplus-1.0.9-android-tv.apk",
-  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.9/tivinbplus-1.0.9-android-tv.apk",
+  "version": "1.0.10",
+  "tag_name": "v1.0.10",
+  "apk_name": "tivinbplus-1.0.10-android-tv.apk",
+  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.10/tivinbplus-1.0.10-android-tv.apk",
   "mirror_urls": [
-    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.9/tivinbplus-1.0.9-android-tv.apk",
-    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.9/tivinbplus-1.0.9-android-tv.apk"
+    "https://ghfast.top/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.10/tivinbplus-1.0.10-android-tv.apk",
+    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.10/tivinbplus-1.0.10-android-tv.apk"
   ],
-  "size": 16191475,
-  "sha256": "90e63ddbb3982653cfb6d45ca681fd5c2936e7c5d4893eaf446cae2defa97410",
+  "size": 16211075,
+  "sha256": "e422ffeae8269642040bebb35ea07d07570286bf1999248fb1f189bde7165c2f",
   "notes": "多端同步更新，优化播放稳定性与体验。",
-  "date": "2026-12-29",
-  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.9"
+  "date": "2026-12-30",
+  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.10"
 }
