@@ -278,19 +278,19 @@
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
             <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
-            <h3>走电视原生硬解，体积小更省资源</h3>
-            <p>不打包 FFmpeg 软解，直接调用电视或盒子的 MediaCodec 硬解和 SurfaceView 输出，适合日常长期挂着看直播。</p>
+            <h3>走电视原生硬解，按架构拆包更轻量</h3>
+            <p>视频直接调用电视或盒子的 MediaCodec 硬解和 SurfaceView 输出，音频内置裁剪版 LGPL FFmpeg 支持 E-AC-3 解码与实时响度均衡，按 CPU 架构拆包后仅约 4–5 MB。</p>
             <ul class="check-list">
               <li>已升级至 Media3 ExoPlayer 1.9.3，支持 HLS、DASH 及 RTSP 回放</li>
-              <li>支持无缝帧率匹配（Android 11+）、音频直通、可选 Tunneling 解码与开机自启</li>
+              <li>支持无缝帧率匹配（Android 11+）、Pro 实时响度均衡、可选 Tunneling 解码与开机自启</li>
               <li>支持数字键输台号、长按收藏、三列抽屉与回放进度拖动/快进</li>
-              <li>内置应用内检查更新（支持多镜像回退），与 tvOS 共享同一套播放列表和回放规则</li>
+              <li>内置应用内自动更新（自动识别设备架构并匹配多镜像），与 tvOS 共享同一套播放列表和回放规则</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">获取方式</span>
-              <span class="spec-value">v1.0.6 APK 已发布（Google Play 筹备中）</span>
+              <span class="spec-value">v1.0.11 APK 已发布（Google Play 筹备中）</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">授权方式</span>
@@ -302,7 +302,7 @@
             </div>
             <div class="spec-row">
               <span class="spec-label">支持架构</span>
-              <span class="spec-value">arm64-v8a / armeabi-v7a / x86_64</span>
+              <span class="spec-value">arm64-v8a（64 位推荐）/ armeabi-v7a（32 位兼容）/ 通用合包</span>
             </div>
           </div>
         </div>
@@ -364,20 +364,24 @@
           <article class="download-card">
             <div class="download-card-head">
               <h3>Android TV</h3>
-              <span class="download-status ready">v1.0.10 已发布</span>
+              <span class="download-status ready">v1.0.11 已发布</span>
             </div>
             <div class="download-meta">
-              <span>版本：<code>v1.0.10</code> · 2026-12-30</span>
+              <span>版本：<code>v1.0.11</code> · 2026-12-30</span>
               <span>系统要求：Android TV 8.0+ (API 26+)</span>
-              <span>安装包：<code>tivinbplus-1.0.10-android-tv.apk</code>（15M）</span>
+              <span>推荐 64 位：<code>arm64-v8a</code>（4.0M） · 32 位老盒子：<code>armeabi-v7a</code>（3.9M）</span>
             </div>
             <div class="checksum-box">
               <span class="checksum-label">SHA-256 校验值</span>
-              e422ffeae8269642040bebb35ea07d07570286bf1999248fb1f189bde7165c2f
+              <div class="checksum-row"><strong>arm64-v8a:</strong> 5fca0792359768165cc74d6de75b78443f608a8e6bfcdb1d15ec7aebe74e63cc</div>
+              <div class="checksum-row"><strong>armeabi-v7a:</strong> caa8e9dc99fabbbfade338752fa6a495ecfa86d99d3a4bca1f738782ed2ab294</div>
+              <div class="checksum-row"><strong>universal:</strong> d5594d1f2872af7e29404a075603dbcb9733ed6038e39462f5bc971333b84021</div>
             </div>
             <div class="download-actions">
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.10/tivinbplus-1.0.10-android-tv.apk" class="btn btn-primary btn-sm">下载 APK</a>
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.10" class="btn btn-secondary btn-sm">更新日志</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-arm64-v8a.apk" class="btn btn-primary btn-sm">下载 64 位推荐版（4.0M）</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-armeabi-v7a.apk" class="btn btn-secondary btn-sm">32 位版（3.9M）</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-tv.apk" class="btn btn-secondary btn-sm">通用合包（5.9M）</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.11" class="btn btn-secondary btn-sm">更新日志</a>
             </div>
           </article>
 
@@ -403,11 +407,11 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV 安装步骤</h3>
-            <p>APK 已包含 <code>arm64-v8a</code>、<code>armeabi-v7a</code> 与 <code>x86_64</code>，装一个包就行。</p>
+            <h3>Android TV 安装与选包说明</h3>
+            <p>近几年的 64 位电视与盒子（索尼、小米、TCL、Shield、Chromecast、Onn 等）优先选 <code>arm64-v8a</code>；较老的 32 位盒子选 <code>armeabi-v7a</code>；不确定架构时下载<strong>通用合包</strong>即可。安装后应用内更新会自动识别设备架构并下载对应精简包。</p>
             <p style="margin-top: 8px;">1. 在电视“安全与限制”里允许安装未知来源应用，用 U 盘或文件管理器安装 APK。</p>
             <p style="margin-top: 6px;">2. 开启了网络调试的话，也可以直接用 ADB 安装：</p>
-            <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.6-android-tv.apk</div>
+            <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.11-android-arm64-v8a.apk</div>
           </div>
           <div class="card">
             <h3>macOS / Apple TV 获取说明</h3>

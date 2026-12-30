@@ -278,19 +278,19 @@
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
             <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
-            <h3>Direct Hardware Decoding</h3>
-            <p>Lightweight native playback using Android TV's MediaCodec and SurfaceView passthrough—no bundled FFmpeg.</p>
+            <h3>Direct Hardware Decoding, Slim Per-ABI Builds</h3>
+            <p>Hardware video playback via MediaCodec and SurfaceView, paired with a trimmed LGPL FFmpeg audio decoder for E-AC-3 and Pro loudness leveling—delivered as compact ~4–5 MB per-ABI APKs.</p>
             <ul class="check-list">
               <li>Media3 ExoPlayer 1.9.3 with HLS, DASH, and RTSP catch-up support</li>
-              <li>Seamless frame-rate matching (Android 11+), audio passthrough, optional tunneling mode, and boot auto-start</li>
+              <li>Seamless frame-rate matching (Android 11+), Pro loudness leveling, optional tunneling mode, and boot auto-start</li>
               <li>Numeric channel jump, long-press favorites, guide drawer &amp; catch-up scrubbing</li>
-              <li>Built-in update checker with mirror fallback; shares the same Rust core rules as tvOS</li>
+              <li>Built-in auto-updater that detects your TV's CPU architecture automatically with mirror fallback</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">Availability</span>
-              <span class="spec-value">v1.0.6 APK available (Google Play coming soon)</span>
+              <span class="spec-value">v1.0.11 APK available (Google Play coming soon)</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">Licensing</span>
@@ -302,7 +302,7 @@
             </div>
             <div class="spec-row">
               <span class="spec-label">ABIs</span>
-              <span class="spec-value">arm64-v8a / armeabi-v7a / x86_64</span>
+              <span class="spec-value">arm64-v8a (64-bit, recommended) / armeabi-v7a (32-bit) / Universal ARM</span>
             </div>
           </div>
         </div>
@@ -364,20 +364,24 @@
           <article class="download-card">
             <div class="download-card-head">
               <h3>Android TV</h3>
-              <span class="download-status ready">v1.0.10 Available</span>
+              <span class="download-status ready">v1.0.11 Available</span>
             </div>
             <div class="download-meta">
-              <span>Version: <code>v1.0.10</code> · 2026-12-30</span>
+              <span>Version: <code>v1.0.11</code> · 2026-12-30</span>
               <span>Requirements: Android TV 8.0+ (API 26+)</span>
-              <span>Package: <code>tivinbplus-1.0.10-android-tv.apk</code> (15M)</span>
+              <span>Recommended (64-bit): <code>arm64-v8a</code> (4.0M) · 32-bit: <code>armeabi-v7a</code> (3.9M)</span>
             </div>
             <div class="checksum-box">
-              <span class="checksum-label">SHA-256 Checksum</span>
-              e422ffeae8269642040bebb35ea07d07570286bf1999248fb1f189bde7165c2f
+              <span class="checksum-label">SHA-256 Checksums</span>
+              <div class="checksum-row"><strong>arm64-v8a:</strong> 5fca0792359768165cc74d6de75b78443f608a8e6bfcdb1d15ec7aebe74e63cc</div>
+              <div class="checksum-row"><strong>armeabi-v7a:</strong> caa8e9dc99fabbbfade338752fa6a495ecfa86d99d3a4bca1f738782ed2ab294</div>
+              <div class="checksum-row"><strong>universal:</strong> d5594d1f2872af7e29404a075603dbcb9733ed6038e39462f5bc971333b84021</div>
             </div>
             <div class="download-actions">
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.10/tivinbplus-1.0.10-android-tv.apk" class="btn btn-primary btn-sm">Download APK</a>
-              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.10" class="btn btn-secondary btn-sm">Release Notes</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-arm64-v8a.apk" class="btn btn-primary btn-sm">Download 64-bit (4.0M)</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-armeabi-v7a.apk" class="btn btn-secondary btn-sm">32-bit (3.9M)</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.11/tivinbplus-1.0.11-android-tv.apk" class="btn btn-secondary btn-sm">Universal (5.9M)</a>
+              <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.11" class="btn btn-secondary btn-sm">Release Notes</a>
             </div>
           </article>
 
@@ -403,11 +407,11 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV Install Steps</h3>
-            <p>The APK bundles <code>arm64-v8a</code>, <code>armeabi-v7a</code>, and <code>x86_64</code> in a single download.</p>
+            <h3>Android TV Install &amp; ABI Guide</h3>
+            <p>Choose <code>arm64-v8a</code> for most modern 64-bit Android TVs &amp; boxes (smallest download), <code>armeabi-v7a</code> for older 32-bit boxes, or <strong>Universal</strong> if you are unsure. In-app updates automatically pick the matching ABI for your device.</p>
             <p style="margin-top: 8px;">1. Allow installing unknown apps in your TV settings, then install via USB drive or a file manager.</p>
             <p style="margin-top: 6px;">2. Or install over ADB if network debugging is turned on:</p>
-            <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.6-android-tv.apk</div>
+            <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.11-android-arm64-v8a.apk</div>
           </div>
           <div class="card">
             <h3>macOS &amp; Apple TV Distribution</h3>

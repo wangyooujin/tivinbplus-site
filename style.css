@@ -569,6 +569,17 @@ code {
   margin-bottom: 4px;
 }
 
+.checksum-row {
+  margin-top: 3px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.checksum-row strong {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
 .download-actions {
   display: flex;
   flex-wrap: wrap;
