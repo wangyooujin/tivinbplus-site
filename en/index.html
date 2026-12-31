@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>tivinbplus — Fast zapping, clean picture, launch straight into live TV</title>
-  <meta name="description" content="tivinbplus is a fast, straightforward IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS. M3U / Xtream / XMLTV, catch-up replay, 1080i deinterlacing, 4K HDR, and free on-device live captions. No ads, no accounts." />
+  <meta name="description" content="tivinbplus is a fast, straightforward IPTV live player for Apple TV (tvOS 17+), Android TV / HarmonyOS 2.0–4.3, and macOS. M3U / Xtream / XMLTV, catch-up replay, 1080i deinterlacing, 4K HDR, and on-device live captions (zero API fees). No ads, no accounts." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="tivinbplus — Fast zapping, clean picture, launch straight into live TV" />
-  <meta property="og:description" content="A fast, clean IPTV player for tvOS 17+, Android TV, and macOS. No ads, no accounts." />
+  <meta property="og:description" content="A fast, clean IPTV player for tvOS 17+, Android TV / HarmonyOS 2.0–4.3, and macOS. No ads, no accounts." />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="../assets/favicon.png" />
   <link rel="stylesheet" href="../style.css" />
@@ -51,10 +51,10 @@
         <div class="hero-copy">
           <div class="hero-badge-row">
             <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
-            <span class="pill">Android TV 8.0+</span>
+            <span class="pill">Android TV 8.0+ / HarmonyOS 2.0–4.3</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
             <span class="pill">Optional FCC Fast Switch</span>
-            <span class="pill">Free On-Device Captions</span>
+            <span class="pill">On-Device Live Captions (Pro · $0 API)</span>
             <span class="pill">10 Languages (incl. RTL)</span>
             <span class="pill">No Ads · No Accounts</span>
           </div>
@@ -150,15 +150,15 @@
     <section class="section caption-section" id="captions">
       <div class="container">
         <div class="section-header">
-          <div class="kicker-badge"><span class="kicker-dot"></span>NEW · On-Device Live Captions</div>
-          <h2>Use your Mac to translate foreign live TV on Apple TV for free</h2>
-          <p>No API keys, no cloud uploads, and no per-minute bills. Apple's built-in speech recognition and translation frameworks run locally so you get real-time subtitles right on your TV.</p>
+          <div class="kicker-badge"><span class="kicker-dot"></span>PRO · On-Device Live Captions</div>
+          <h2>Use your Mac to translate foreign live TV on Apple TV — $0 API fees</h2>
+          <p>Included with Pro—no third-party API keys, no cloud uploads, and no per-minute bills. Apple's built-in speech recognition and translation frameworks run locally so you get real-time subtitles right on your TV.</p>
         </div>
 
         <div class="caption-pillars">
           <div class="caption-stat">
-            <div class="caption-stat-value accent">$0 / No API Fee</div>
-            <div class="caption-stat-label">Runs locally via Apple's <code>SpeechTranscriber</code> and <code>Translation</code> frameworks—no third-party keys or usage charges.</div>
+            <div class="caption-stat-value accent">$0 Extra API Fee</div>
+            <div class="caption-stat-label">Included in Pro and runs locally via Apple's <code>SpeechTranscriber</code> and <code>Translation</code> frameworks—no third-party keys or usage bills.</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">AES-256-GCM</div>
@@ -238,12 +238,12 @@
         <div class="section-header">
           <div class="section-kicker">Cross-Platform</div>
           <h2>One Rust core across TV and desktop</h2>
-          <p>Playlist parsing, EPG, favorites, and catch-up rules behave the same on Apple TV, Android TV, and Mac.</p>
+          <p>Playlist parsing, EPG, favorites, and catch-up rules behave the same on Apple TV, Android TV / HarmonyOS 2.0–4.3, and Mac.</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Platforms">
           <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tvos">Apple TV (tvOS)</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV / HarmonyOS</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="macos">macOS</button>
         </div>
 
@@ -277,20 +277,24 @@
 
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
-            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
-            <h3>Direct Hardware Decoding, Slim Per-ABI Builds</h3>
-            <p>Hardware video playback via MediaCodec and SurfaceView, paired with a trimmed LGPL FFmpeg audio decoder for E-AC-3 and Pro loudness leveling—delivered as compact ~4–5 MB per-ABI APKs.</p>
+            <div class="meta">Android TV 8.0+ / HarmonyOS 2.0–4.3 · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
+            <h3>Direct Hardware Decoding &amp; Compatible HarmonyOS TVs</h3>
+            <p>Hardware video playback via MediaCodec and SurfaceView, paired with a trimmed LGPL FFmpeg audio decoder for E-AC-3 and Pro loudness leveling—delivered as compact ~4–5 MB per-ABI APKs that also run on APK-compatible HarmonyOS Smart Screens (HarmonyOS 2.0–4.3).</p>
             <ul class="check-list">
               <li>Media3 ExoPlayer 1.9.3 with HLS, DASH, and RTSP catch-up support</li>
-              <li>Seamless frame-rate matching (Android 11+), Pro loudness leveling, optional tunneling mode, and boot auto-start</li>
-              <li>Numeric channel jump, long-press favorites, guide drawer &amp; catch-up scrubbing</li>
-              <li>Built-in auto-updater that detects your TV's CPU architecture automatically with mirror fallback</li>
+              <li>Pro unlocks unlimited playlists, catch-up, auto failover, FCC, frame-rate matching (AFR), loudness leveling, hardware tunneling, and boot auto-start</li>
+              <li>Numeric channel jump, phone QR playlist input, long-press favorites, guide drawer &amp; catch-up scrubbing</li>
+              <li>Adapted for Huawei Lingxi pointer remotes (click &amp; edge-tap drawers, ESC back) with built-in ABI-aware auto-updates</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">Availability</span>
               <span class="spec-value">v1.0.14 APK available (Google Play coming soon)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">HarmonyOS</span>
+              <span class="spec-value">Supports HarmonyOS 2.0–4.3 TVs via APK; HarmonyOS NEXT (5.x+) is not supported</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">Licensing</span>
@@ -311,7 +315,7 @@
           <div>
             <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
             <h3>Keyboard &amp; Trackpad Live TV</h3>
-            <p>The same Rust core and playback engine in a native Mac window—and on macOS 26+, it can also serve free live captions to your Apple TV.</p>
+            <p>The same Rust core and playback engine in a native Mac window—and on macOS 26+, it can also serve on-device live captions to your Apple TV (Pro, $0 API fees).</p>
             <ul class="check-list">
               <li>Full keyboard controls: arrows, number jump, <code>⌘F</code> search, <code>F</code> favorite/fullscreen</li>
               <li>Mouse wheel, trackpad, and Magic Mouse swipe gestures</li>
@@ -363,12 +367,12 @@
 
           <article class="download-card">
             <div class="download-card-head">
-              <h3>Android TV</h3>
+              <h3>Android TV / HarmonyOS</h3>
               <span class="download-status ready">v1.0.14 Available</span>
             </div>
             <div class="download-meta">
               <span>Version: <code>v1.0.14</code> · 2026-12-31</span>
-              <span>Requirements: Android TV 8.0+ (API 26+)</span>
+              <span>Requirements: Android TV 8.0+ / HarmonyOS 2.0–4.3 (excludes HarmonyOS NEXT 5.x+)</span>
               <span>Recommended (64-bit): <code>arm64-v8a</code> (4.0M) · 32-bit: <code>armeabi-v7a</code> (3.9M)</span>
             </div>
             <div class="checksum-box">
@@ -407,11 +411,11 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV Install &amp; ABI Guide</h3>
-            <p>Choose <code>arm64-v8a</code> for most modern 64-bit Android TVs &amp; boxes (smallest download), <code>armeabi-v7a</code> for older 32-bit boxes, or <strong>Universal</strong> if you are unsure. In-app updates automatically pick the matching ABI for your device.</p>
-            <p style="margin-top: 8px;">1. Allow installing unknown apps in your TV settings, then install via USB drive or a file manager.</p>
-            <p style="margin-top: 6px;">2. Or install over ADB if network debugging is turned on:</p>
+            <h3>Android TV &amp; HarmonyOS Install Guide</h3>
+            <p>Choose <code>arm64-v8a</code> for most modern 64-bit Android TVs, boxes, and HarmonyOS 2.0–4.3 Smart Screens (smallest download), <code>armeabi-v7a</code> for older 32-bit boxes, or <strong>Universal</strong> if you are unsure. In-app updates automatically pick the matching ABI for your device.</p>
+            <p style="margin-top: 8px;">1. <strong>Android TV</strong>: Allow installing unknown apps in TV settings and install via USB or a file manager, or install over ADB:</p>
             <div class="code-block">adb connect &lt;TV-IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk</div>
+            <p style="margin-top: 8px;">2. <strong>Huawei Vision / HarmonyOS 2.0–4.3</strong>: Copy the APK to a USB drive (enable external app installs in TV settings) or push it via the Huawei AI Life app. <em>Note: Pure HarmonyOS NEXT (5.x+) drops APK support and is not supported.</em></p>
           </div>
           <div class="card">
             <h3>macOS &amp; Apple TV Distribution</h3>
@@ -455,7 +459,7 @@
           </div>
           <div class="spec-row">
             <span class="spec-label">Open Source</span>
-            <span class="spec-value">tvOS &amp; macOS include a trimmed FFmpeg 7.1.1 build (LGPL 2.1+)</span>
+            <span class="spec-value">tvOS &amp; macOS include a trimmed FFmpeg 7.1.1 build (LGPL 2.1+); Android TV includes the Media3 FFmpeg audio decoder extension (LGPL 2.1+)</span>
           </div>
         </div>
       </div>
@@ -478,7 +482,13 @@
           <details class="faq-item">
             <summary>What is the difference between Free and Pro?</summary>
             <div class="faq-body">
-              Live playback, search, favorites, and 1 playlist are free forever. Pro unlocks unlimited playlists, catch-up replay, automatic backup source switching, and advanced TV controls. Apple TV / macOS use App Store subscriptions or a lifetime unlock (Universal Purchase with Family Sharing); Android TV uses a lifetime license key with QR pairing for up to 3 TVs and self-service unbinding. See <a href="../support.html" class="doc-link">Support &amp; Pro details</a>.
+              Live playback, search, favorites, EPG, and 1 playlist are free forever. Across all platforms, Pro unlocks unlimited playlists, catch-up replay, automatic backup source switching, FCC fast-switch adaptation, and real-time loudness leveling. <strong>Apple TV / macOS</strong> Pro additionally includes on-device live captions &amp; translation ($0 API fees), multi-source probing, and frame rate / dynamic range matching on Apple TV (App Store subscription or lifetime, Universal Purchase with Family Sharing). <strong>Android TV / HarmonyOS</strong> Pro additionally includes frame-rate matching (AFR), hardware tunneling (on supported hardware), and boot auto-start (lifetime license key with QR pairing for up to 3 TVs and self-service unbinding). See <a href="../support.html" class="doc-link">Support &amp; Pro details</a>.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Does it work on Huawei Vision / HarmonyOS TVs?</summary>
+            <div class="faq-body">
+              Yes on <strong>APK-compatible HarmonyOS 2.0–4.3</strong> Huawei Vision TVs and set-top boxes—install the Android TV APK via USB drive or the Huawei AI Life app. Pointer/air-mouse controls (such as Huawei's Lingxi remote) are supported for opening drawers and returning with ESC. <strong>Pure HarmonyOS NEXT (5.x+) is not supported</strong> because it no longer runs Android APKs.
             </div>
           </details>
           <details class="faq-item">

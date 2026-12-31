@@ -4,16 +4,16 @@
 
 <h1>tivinbplus</h1>
 
-<p><strong>面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的清爽 IPTV 直播播放器。</strong></p>
+<p><strong>面向 Apple TV (tvOS 17+)、Android TV / 兼容鸿蒙（HarmonyOS 2.0–4.3）与 macOS 的清爽 IPTV 直播播放器。</strong></p>
 
 <p>
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://wangyooujin.github.io/tivinbplus-site/">官网</a> ·
-  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.6">Android TV v1.0.6</a>
+  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14">Android TV / 兼容鸿蒙 v1.0.14</a>
 </p>
 
 <p>
-  <code>tvOS 17+</code> · <code>Android TV 8.0+</code> · <code>macOS 14+ (arm64)</code> · <code>Rust + UniFFI</code> · <code>10 种语言（含 RTL）</code>
+  <code>tvOS 17+</code> · <code>Android TV 8.0+ / HarmonyOS 2.0–4.3</code> · <code>macOS 14+ (arm64)</code> · <code>Rust + UniFFI</code> · <code>10 种语言（含 RTL）</code>
 </p>
 
 </div>
@@ -39,31 +39,34 @@
 - **换台快，断流自动切源** — 内置仅监听 `127.0.0.1` 的 Rust 代理，支持 TS 解复用、fMP4/AU 供流与多源故障自动切换；配合支持 FCC 的上游（如 `rtp2httpd`）也可按需开启 FCC 快速换台（默认关闭）。
 - **1080i 反交错与 4K HDR** — 渐进式 4K H.265 HDR10/HLG 走系统原生硬解；tvOS 遇到 1080i / MBAFF 隔行流时自动启用 FFmpeg `bwdif` 反交错，并对显示模式切换做去重和冷却，减少电视/投影频繁黑屏。
 - **打开就看直播** — 没有首页广告，不需要注册账号。三端统一“播放列表 › 分组 › 频道 › 节目单/回放”结构，支持长按收藏、回放暂停左右加速选点、EPG 自动刷新与万级频道秒搜。
-- **免费端侧实时字幕翻译（macOS 26+ / tvOS 26+）** — 内置 `VoxLingua107` Core ML 语种识别模型（约 3 秒自动判别），搭配 Apple 原生端侧 `SpeechTranscriber`（11 种源语种）与 `Translation` 框架（19+ 目标语言）。Apple TV 通过 Bonjour（`_tivinbcap._tcp`）自动发现同局域网 Mac，经 4 位配对码完成 `Curve25519` ECDH + `AES-256-GCM` 加密配对，直接用家里的 Mac 免费实时出字幕——**零 API 费用、音频不出局域网。**
+- **端侧实时字幕翻译（Pro · 零 API 费用，macOS 26+ / tvOS 26+）** — 内置 `VoxLingua107` Core ML 语种识别模型（约 3 秒自动判别），搭配 Apple 原生端侧 `SpeechTranscriber`（11 种源语种）与 `Translation` 框架（19+ 目标语言）。Apple TV 通过 Bonjour（`_tivinbcap._tcp`）自动发现同局域网 Mac，经 4 位配对码完成 `Curve25519` ECDH + `AES-256-GCM` 加密配对，直接用家里的 Mac 实时出字幕——**零额外 API 费用、音频不出局域网。**
 - **本地优先与隐私保护** — 订阅源、频道列表、收藏、EPG 与播放设置全部保存在本地 SQLite (WAL) 数据库中，无账号系统、无广告或第三方追踪 SDK。
 
 ## 多端支持与下载
 
 | 平台 | 系统要求 | 当前版本 | 状态 / 下载 |
 | :--- | :--- | :--- | :--- |
-| **Android TV** | Android TV 8.0+ (API 26+) · `arm64-v8a` / `armeabi-v7a` / `x86_64` | `v1.0.6` (2026-12-29) | [下载 APK (11M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.6/tivinbplus-1.0.6-android-tv.apk) · [更新日志](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.6) |
+| **Android TV / 兼容鸿蒙** | Android TV 8.0+ / HarmonyOS 2.0–4.3（不含纯血鸿蒙 5.x+）· `arm64-v8a` / `armeabi-v7a` / 通用合包 | `v1.0.14` (2026-12-31) | [64 位推荐 (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-arm64-v8a.apk) · [32 位 (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-armeabi-v7a.apk) · [通用合包 (5.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-tv.apk) · [更新日志](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14) |
 | **Apple TV (tvOS)** | tvOS 17+ | App Store / TestFlight | 提审筹备中 |
 | **macOS** | macOS 14+ · Apple Silicon (`arm64`) | App Store / TestFlight | 提审筹备中 |
 
-### Android TV v1.0.6 SHA-256 校验值
+### Android TV / 兼容鸿蒙 v1.0.14 SHA-256 校验值
 
 ```text
-c97577301f243107981a94149819745d91c0e498a8d698ae7722dfb553122336
+arm64-v8a:   8652bab98e5d349a7a21427c2b8ef9beb531ab0aa9f4128fb79044b3af2a2a0d
+armeabi-v7a: 371f40cbead43635c734854a3003f0c223108b920ad47e47e5fd4a24a1f303f0
+universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
 ```
 
-### Android TV 侧载安装
+### Android TV / 兼容鸿蒙安装说明
 
-1. 在电视“安全与限制”中允许安装未知来源应用，通过 U 盘或文件管理器安装 APK。
-2. 若已开启网络调试，也可用 ADB 安装：
+1. **Android TV**：在电视“安全与限制”中允许安装未知来源应用，通过 U 盘或文件管理器安装 APK；若已开启网络调试，也可用 ADB 安装：
 
 ```bash
-adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.6-android-tv.apk
+adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk
 ```
+
+2. **华为鸿蒙智慧屏（HarmonyOS 2.0–4.3）**：将 APK 拷入 U 盘插入电视（在设置中允许安装外部来源应用），或通过手机「智慧生活」App 推送安装；已适配灵犀指向遥控器。**暂不支持纯血鸿蒙（HarmonyOS NEXT / 5.x+）**。
 
 <sub>组播流（`udp`/`rtp`）建议配合 `rtp2httpd` 或 `udpxy` 转为 HTTP 单播。</sub>
 
@@ -71,13 +74,13 @@ adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.6-android-tv.apk
 
 | 项目 | 说明 |
 | :--- | :--- |
-| **内核与架构** | 共享 Rust 内核 (`UniFFI`) + SwiftUI/FFmpeg (tvOS, macOS) · Kotlin/Media3 ExoPlayer 1.9.3 (Android TV) |
+| **内核与架构** | 共享 Rust 内核 (`UniFFI`) + SwiftUI/FFmpeg (tvOS, macOS) · Kotlin/Media3 ExoPlayer 1.9.3 (Android TV / 兼容鸿蒙) |
 | **播放列表协议** | M3U / M3U8（含 `tvg-id`、`tvg-logo`、`catchup` 属性）、Xtream Codes |
 | **节目指南 (EPG)** | XMLTV、M3U `url-tvg`、Xtream `xmltv.php`（支持后台自动刷新） |
 | **回放支持** | `default` / `append` / `shift` / `timeshift` / `archive` / `xc` / OTT Navigator / `/PLTV/` 自动推断 / RTSP 回放 |
 | **本地缓存** | 沙盒 SQLite (WAL) + 台标 LRU 缓存（可自定义上限） |
 | **界面语言（10 种）** | English、简体中文、繁體中文、Español、Português (Brasil)、Français、Deutsch、日本語、한국어、العربية（RTL） |
-| **开源组件说明** | tvOS / macOS 版内含裁剪版 FFmpeg 7.1.1（LGPL 2.1+） |
+| **开源组件说明** | tvOS / macOS 版内含裁剪版 FFmpeg 7.1.1（LGPL 2.1+）；Android TV 版内含 Media3 FFmpeg 音频解码扩展（LGPL 2.1+） |
 
 ## 仓库结构
 

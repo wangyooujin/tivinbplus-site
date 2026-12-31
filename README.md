@@ -4,16 +4,16 @@
 
 <h1>tivinbplus</h1>
 
-<p><strong>A fast, clean, local-first IPTV live player for Apple TV (tvOS 17+), Android TV, and macOS.</strong></p>
+<p><strong>A fast, clean, local-first IPTV live player for Apple TV (tvOS 17+), Android TV / HarmonyOS 2.0–4.3, and macOS.</strong></p>
 
 <p>
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://wangyooujin.github.io/tivinbplus-site/">Website</a> ·
-  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.6">Android TV v1.0.6</a>
+  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14">Android TV / HarmonyOS v1.0.14</a>
 </p>
 
 <p>
-  <code>tvOS 17+</code> · <code>Android TV 8.0+</code> · <code>macOS 14+ (arm64)</code> · <code>Rust + UniFFI</code> · <code>10 Languages (incl. RTL)</code>
+  <code>tvOS 17+</code> · <code>Android TV 8.0+ / HarmonyOS 2.0–4.3</code> · <code>macOS 14+ (arm64)</code> · <code>Rust + UniFFI</code> · <code>10 Languages (incl. RTL)</code>
 </p>
 
 </div>
@@ -39,31 +39,34 @@
 - **Fast Zapping & Automatic Failover** — Built-in loopback-only (`127.0.0.1`) Rust HTTP proxy with TS demuxing, dual fMP4/AU delivery, optional FCC fast channel change (for upstreams like `rtp2httpd`, off by default), and automatic backup source switching.
 - **1080i `bwdif` Deinterlacing & 4K HDR** — Progressive 4K H.265 HDR10/HLG streams play through the native hardware pipeline. On tvOS, interlaced 1080i/MBAFF feeds automatically route through FFmpeg `bwdif` deinterlacing with deduplicated, cooled-down display-mode matching.
 - **Straight Into Live TV** — No home-screen clutter, no ads, and no accounts. Consistent `Playlists › Groups › Channels › Guide/Catch-up` navigation across platforms, long-press favorites, accelerated paused scrubbing, EPG auto-refresh, and fast SQLite search across 10,000+ channels.
-- **Free On-Device Live Captions (macOS 26+ / tvOS 26+)** — Bundled `VoxLingua107` Core ML language ID (~3s auto-detect) paired with Apple's native on-device `SpeechTranscriber` (11 source locales) and `Translation` framework (19+ target languages). Pair Apple TV to a Mac on your LAN via Bonjour (`_tivinbcap._tcp`) and a 4-digit code (`Curve25519` ECDH + `AES-256-GCM`)—**$0 API cost, audio never leaves your home network.**
+- **On-Device Live Captions (Pro · $0 API Fees, macOS 26+ / tvOS 26+)** — Bundled `VoxLingua107` Core ML language ID (~3s auto-detect) paired with Apple's native on-device `SpeechTranscriber` (11 source locales) and `Translation` framework (19+ target languages). Pair Apple TV to a Mac on your LAN via Bonjour (`_tivinbcap._tcp`) and a 4-digit code (`Curve25519` ECDH + `AES-256-GCM`)—**$0 extra API fees, audio never leaves your home network.**
 - **Local-First Privacy** — Playlists, channels, favorites, EPG data, and settings stay locally in SQLite (WAL). No accounts, ads, or analytics SDKs inside the app.
 
 ## Platforms & Downloads
 
 | Platform | Requirements | Current Version | Status / Download |
 | :--- | :--- | :--- | :--- |
-| **Android TV** | Android TV 8.0+ (API 26+) · `arm64-v8a` / `armeabi-v7a` / `x86_64` | `v1.0.6` (2026-12-29) | [Download APK (11M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.6/tivinbplus-1.0.6-android-tv.apk) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.6) |
+| **Android TV / HarmonyOS** | Android TV 8.0+ / HarmonyOS 2.0–4.3 (excludes HarmonyOS NEXT 5.x+) · `arm64-v8a` / `armeabi-v7a` / Universal | `v1.0.14` (2026-12-31) | [64-bit (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-arm64-v8a.apk) · [32-bit (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-armeabi-v7a.apk) · [Universal (5.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-tv.apk) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14) |
 | **Apple TV (tvOS)** | tvOS 17+ | App Store / TestFlight | In preparation |
 | **macOS** | macOS 14+ · Apple Silicon (`arm64`) | App Store / TestFlight | In preparation |
 
-### Android TV v1.0.6 SHA-256 Checksum
+### Android TV / HarmonyOS v1.0.14 SHA-256 Checksums
 
 ```text
-c97577301f243107981a94149819745d91c0e498a8d698ae7722dfb553122336
+arm64-v8a:   8652bab98e5d349a7a21427c2b8ef9beb531ab0aa9f4128fb79044b3af2a2a0d
+armeabi-v7a: 371f40cbead43635c734854a3003f0c223108b920ad47e47e5fd4a24a1f303f0
+universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
 ```
 
-### Android TV Sideloading
+### Android TV & HarmonyOS Installation
 
-1. Enable installing apps from unknown sources in your TV settings and install the APK via USB or a file manager.
-2. Or install over ADB when network debugging is enabled:
+1. **Android TV**: Enable installing apps from unknown sources in TV settings and install the APK via USB or a file manager, or install over ADB:
 
 ```bash
-adb connect <TV-IP>:5555 && adb install -r tivinbplus-1.0.6-android-tv.apk
+adb connect <TV-IP>:5555 && adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk
 ```
+
+2. **Huawei Vision / HarmonyOS 2.0–4.3**: Copy the APK to a USB drive (enable external app installs in TV settings) or push it via the Huawei AI Life app. Pointer/air-mouse remotes (including Huawei Lingxi) are supported. **Pure HarmonyOS NEXT (5.x+) is not supported.**
 
 <sub>For multicast (`udp`/`rtp`) streams on Android TV, convert to HTTP unicast via `rtp2httpd` or `udpxy`.</sub>
 
@@ -71,13 +74,13 @@ adb connect <TV-IP>:5555 && adb install -r tivinbplus-1.0.6-android-tv.apk
 
 | Category | Details |
 | :--- | :--- |
-| **Core Architecture** | Shared Rust core (`UniFFI`) + SwiftUI/FFmpeg (tvOS, macOS) · Kotlin/Media3 ExoPlayer 1.9.3 (Android TV) |
+| **Core Architecture** | Shared Rust core (`UniFFI`) + SwiftUI/FFmpeg (tvOS, macOS) · Kotlin/Media3 ExoPlayer 1.9.3 (Android TV / HarmonyOS) |
 | **Playlists** | M3U / M3U8 (`tvg-id`, `tvg-logo`, `catchup`), Xtream Codes |
 | **Program Guide (EPG)** | XMLTV, M3U `url-tvg`, Xtream `xmltv.php` (with auto-refresh) |
 | **Catch-up Support** | `default` / `append` / `shift` / `timeshift` / `archive` / `xc` / OTT Navigator / `/PLTV/` auto-detect / RTSP |
 | **Storage** | On-device SQLite (WAL) + configurable LRU logo cache |
 | **Languages (10)** | English, 简体中文, 繁體中文, Español, Português (Brasil), Français, Deutsch, 日本語, 한국어, العربية (RTL) |
-| **Open Source Notice** | tvOS & macOS builds include a trimmed FFmpeg 7.1.1 (LGPL 2.1+) |
+| **Open Source Notice** | tvOS & macOS builds include a trimmed FFmpeg 7.1.1 (LGPL 2.1+); Android TV includes the Media3 FFmpeg audio decoder extension (LGPL 2.1+) |
 
 ## Repository Structure
 

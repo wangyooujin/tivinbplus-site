@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>tivinbplus — 换台快，画质稳，打开就看</title>
-  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的清爽 IPTV 直播播放器。支持 M3U / Xtream / XMLTV、节目回放、1080i 反交错、4K HDR 与端侧实时字幕翻译，无广告、无账号、启动即播。" />
+  <meta name="description" content="tivinbplus 是一款面向 Apple TV (tvOS 17+)、Android TV / 兼容鸿蒙（HarmonyOS 2.0–4.3）与 macOS 的清爽 IPTV 直播播放器。支持 M3U / Xtream / XMLTV、节目回放、1080i 反交错、4K HDR 与端侧实时字幕翻译，无广告、无账号、启动即播。" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="tivinbplus — 换台快，画质稳，打开就看" />
-  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV 与 macOS 的清爽 IPTV 播放器，无广告、无账号、启动即播。" />
+  <meta property="og:description" content="面向 Apple TV (tvOS 17+)、Android TV / 兼容鸿蒙与 macOS 的清爽 IPTV 播放器，无广告、无账号、启动即播。" />
   <meta property="og:url" content="https://wangyooujin.github.io/tivinbplus-site/" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="stylesheet" href="./style.css" />
@@ -51,10 +51,10 @@
         <div class="hero-copy">
           <div class="hero-badge-row">
             <span class="pill"><span class="pill-dot"></span>tvOS 17+</span>
-            <span class="pill">Android TV 8.0+</span>
+            <span class="pill">Android TV 8.0+ / 兼容鸿蒙 2.0–4.3</span>
             <span class="pill">macOS 14+ (Apple Silicon)</span>
             <span class="pill">支持 FCC 快速换台</span>
-            <span class="pill">端侧实时字幕 · 免费</span>
+            <span class="pill">端侧实时字幕（Pro · 零接口费）</span>
             <span class="pill">10 种语言（含 RTL）</span>
             <span class="pill">无广告 · 无需注册</span>
           </div>
@@ -150,15 +150,15 @@
     <section class="section caption-section" id="captions">
       <div class="container">
         <div class="section-header">
-          <div class="kicker-badge"><span class="kicker-dot"></span>新功能 · 端侧实时字幕翻译</div>
-          <h2>用家里的 Mac，免费给 Apple TV 翻译外语直播</h2>
-          <p>不用买 API、不上传云端、也不按时长计费。利用 Apple 自带的语音识别和翻译能力，外语频道打开就能在屏幕上看到实时字幕。</p>
+          <div class="kicker-badge"><span class="kicker-dot"></span>Pro 功能 · 端侧实时字幕翻译</div>
+          <h2>用家里的 Mac，给 Apple TV 实时翻译外语直播</h2>
+          <p>解锁 Pro 后即可使用，无需购买第三方 API、不上传云端、也不按时长计费。依托 Apple 端侧语音识别和翻译能力，外语频道打开就能在屏幕上看到实时字幕。</p>
         </div>
 
         <div class="caption-pillars">
           <div class="caption-stat">
-            <div class="caption-stat-value accent">¥0 / 无接口费</div>
-            <div class="caption-stat-label">全部在设备本地通过系统 <code>SpeechTranscriber</code> 和 <code>Translation</code> 完成，不需要填第三方 Key，也没有流量账单。</div>
+            <div class="caption-stat-value accent">¥0 额外接口费</div>
+            <div class="caption-stat-label">属于 Pro 权益，全部在设备本地通过系统 <code>SpeechTranscriber</code> 和 <code>Translation</code> 完成，无需第三方 Key 或按量付费。</div>
           </div>
           <div class="caption-stat">
             <div class="caption-stat-value">AES-256-GCM</div>
@@ -238,12 +238,12 @@
         <div class="section-header">
           <div class="section-kicker">多端支持</div>
           <h2>同一套 Rust 内核，电视和电脑都能用</h2>
-          <p>Apple TV、Android TV 和 Mac 上的频道管理、EPG、收藏和回放规则保持一致，换台设备也能很快上手。</p>
+          <p>Apple TV、Android TV / 兼容鸿蒙智慧屏和 Mac 上的频道管理、EPG、收藏和回放规则保持一致，换台设备也能很快上手。</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="平台切换">
           <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="tvos">Apple TV (tvOS)</button>
-          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="android">Android TV / 兼容鸿蒙</button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="macos">macOS</button>
         </div>
 
@@ -277,20 +277,24 @@
 
         <div class="tab-panel" data-tab-panel="android" role="tabpanel">
           <div>
-            <div class="meta">Android 8.0+ · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
-            <h3>走电视原生硬解，按架构拆包更轻量</h3>
-            <p>视频直接调用电视或盒子的 MediaCodec 硬解和 SurfaceView 输出，音频内置裁剪版 LGPL FFmpeg 支持 E-AC-3 解码与实时响度均衡，按 CPU 架构拆包后仅约 4–5 MB。</p>
+            <div class="meta">Android TV 8.0+ / HarmonyOS 2.0–4.3 · Kotlin + Media3 ExoPlayer 1.9.3 + Rust (UniFFI)</div>
+            <h3>走电视原生硬解，兼容鸿蒙智慧屏</h3>
+            <p>视频直接调用电视或盒子的 MediaCodec 硬解和 SurfaceView 输出，音频内置裁剪版 LGPL FFmpeg 支持 E-AC-3 等音频软解与 Pro 实时响度均衡，按 CPU 架构拆包后仅约 4–5 MB；同时兼容运行 APK 的鸿蒙智慧屏（HarmonyOS 2.0–4.3）。</p>
             <ul class="check-list">
               <li>已升级至 Media3 ExoPlayer 1.9.3，支持 HLS、DASH 及 RTSP 回放</li>
-              <li>支持无缝帧率匹配（Android 11+）、Pro 实时响度均衡、可选 Tunneling 解码与开机自启</li>
-              <li>支持数字键输台号、长按收藏、三列抽屉与回放进度拖动/快进</li>
-              <li>内置应用内自动更新（自动识别设备架构并匹配多镜像），与 tvOS 共享同一套播放列表和回放规则</li>
+              <li>Pro 支持无限列表、回放、自动切源、FCC、帧率匹配（AFR）、实时响度均衡、硬件直通（Tunneling）与开机自启</li>
+              <li>支持数字键输台号、手机扫码输源、长按收藏、三列抽屉与回放进度拖动/快进</li>
+              <li>适配华为智慧屏灵犀指向遥控器（点击唤出列表/设置、ESC 返回）与应用内自动更新（自动匹配架构与多镜像）</li>
             </ul>
           </div>
           <div class="spec-grid" style="grid-template-columns: 1fr;">
             <div class="spec-row">
               <span class="spec-label">获取方式</span>
               <span class="spec-value">v1.0.14 APK 已发布（Google Play 筹备中）</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-label">鸿蒙兼容</span>
+              <span class="spec-value">支持兼容鸿蒙 2.0–4.3 智慧屏（直接安装 APK）；暂不支持纯血鸿蒙（HarmonyOS NEXT / 5.x+）</span>
             </div>
             <div class="spec-row">
               <span class="spec-label">授权方式</span>
@@ -311,7 +315,7 @@
           <div>
             <div class="meta">macOS 14+ (Apple Silicon) · SwiftUI + AppKit + Rust (UniFFI)</div>
             <h3>在电脑上用键盘或触控板看直播</h3>
-            <p>与 Apple TV 共用同一套内核和播放引擎，放在书房或副屏看球、看新闻很方便；macOS 26+ 还能给 Apple TV 提供免费实时字幕翻译。</p>
+            <p>与 Apple TV 共用同一套内核和播放引擎，放在书房或副屏看球、看新闻很方便；macOS 26+ 还能为 Apple TV 提供端侧实时字幕翻译（Pro · 零接口费）。</p>
             <ul class="check-list">
               <li>键盘全操作：方向键换台/切列、数字键跳台、<code>⌘F</code> 搜索、<code>F</code> 收藏/全屏</li>
               <li>支持鼠标滚轮、触控板与 Magic Mouse 滑动手势</li>
@@ -363,12 +367,12 @@
 
           <article class="download-card">
             <div class="download-card-head">
-              <h3>Android TV</h3>
+              <h3>Android TV / 兼容鸿蒙</h3>
               <span class="download-status ready">v1.0.14 已发布</span>
             </div>
             <div class="download-meta">
               <span>版本：<code>v1.0.14</code> · 2026-12-31</span>
-              <span>系统要求：Android TV 8.0+ (API 26+)</span>
+              <span>系统要求：Android TV 8.0+ / HarmonyOS 2.0–4.3（不含纯血鸿蒙 5.x+）</span>
               <span>推荐 64 位：<code>arm64-v8a</code>（4.0M） · 32 位老盒子：<code>armeabi-v7a</code>（3.9M）</span>
             </div>
             <div class="checksum-box">
@@ -407,11 +411,11 @@
 
         <div class="install-guide">
           <div class="card">
-            <h3>Android TV 安装与选包说明</h3>
-            <p>近几年的 64 位电视与盒子（索尼、小米、TCL、Shield、Chromecast、Onn 等）优先选 <code>arm64-v8a</code>；较老的 32 位盒子选 <code>armeabi-v7a</code>；不确定架构时下载<strong>通用合包</strong>即可。安装后应用内更新会自动识别设备架构并下载对应精简包。</p>
-            <p style="margin-top: 8px;">1. 在电视“安全与限制”里允许安装未知来源应用，用 U 盘或文件管理器安装 APK。</p>
-            <p style="margin-top: 6px;">2. 开启了网络调试的话，也可以直接用 ADB 安装：</p>
+            <h3>Android TV / 兼容鸿蒙安装与选包说明</h3>
+            <p>近几年的 64 位电视与盒子（索尼、小米、TCL、华为鸿蒙 2.0–4.3 智慧屏、Shield、Chromecast、Onn 等）优先选 <code>arm64-v8a</code>；较老的 32 位盒子选 <code>armeabi-v7a</code>；不确定架构时下载<strong>通用合包</strong>即可。安装后应用内更新会自动识别设备架构并下载对应精简包。</p>
+            <p style="margin-top: 8px;">1. <strong>Android TV</strong>：在电视“安全与限制”里允许安装未知来源应用，用 U 盘或文件管理器安装 APK；开启网络调试后也可直接用 ADB 安装：</p>
             <div class="code-block">adb connect &lt;电视IP&gt;:5555 &amp;&amp; adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk</div>
+            <p style="margin-top: 8px;">2. <strong>华为鸿蒙智慧屏（HarmonyOS 2.0–4.3）</strong>：将 APK 拷入 U 盘插入电视（在设置中允许安装外部来源应用），或通过手机「智慧生活」App 推送安装。<em>注：纯血鸿蒙（HarmonyOS NEXT / 5.x+）不再兼容 APK，暂不支持。</em></p>
           </div>
           <div class="card">
             <h3>macOS / Apple TV 获取说明</h3>
@@ -455,7 +459,7 @@
           </div>
           <div class="spec-row">
             <span class="spec-label">开源组件</span>
-            <span class="spec-value">tvOS / macOS 版内含裁剪版 FFmpeg 7.1.1（LGPL 2.1+）</span>
+            <span class="spec-value">tvOS / macOS 版内含裁剪版 FFmpeg 7.1.1（LGPL 2.1+）；Android TV 版内含 Media3 FFmpeg 音频解码扩展（LGPL 2.1+）</span>
           </div>
         </div>
       </div>
@@ -478,7 +482,13 @@
           <details class="faq-item">
             <summary>免费版和 Pro 有什么区别？</summary>
             <div class="faq-body">
-              基础直播、搜索、收藏和 1 个播放列表长期免费。Pro 会解锁无限播放列表、节目回放（Catch-up）、自动切换备用源等进阶功能：Apple TV / macOS 通过 App Store 订阅或买断（通用购买，支持家庭共享）；Android TV 为终身买断激活码，支持扫码绑定最多 3 台设备，换电视时可在应用内自助解绑。详见 <a href="./support.html" class="doc-link">支持与 Pro 说明</a>。
+              基础直播、搜索、收藏、EPG 与 1 个播放列表长期免费。全平台 Pro 均解锁无限播放列表、节目回放（Catch-up）、自动切换备用源、FCC 快速换台适配与实时响度均衡；其中 <strong>Apple TV / macOS</strong> 额外包含端侧实时字幕翻译（零 API 费）、多源测速探测及 Apple TV 帧率/动态范围匹配（App Store 订阅或买断，通用购买支持家庭共享）；<strong>Android TV / 兼容鸿蒙</strong> 额外包含帧率匹配（AFR）、硬件直通（Tunneling，支持机型）与开机自启（终身买断激活码，支持扫码绑定最多 3 台设备并可自助解绑）。详见 <a href="./support.html" class="doc-link">支持与 Pro 说明</a>。
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>支持华为智慧屏 / 鸿蒙电视吗？</summary>
+            <div class="faq-body">
+              支持<strong>兼容鸿蒙系统（HarmonyOS 2.0–4.3）</strong>的华为智慧屏与电视盒子，直接下载 Android TV 版 APK 通过 U 盘或华为「智慧生活」App 安装即可使用，并已适配华为灵犀指向遥控器的点击、边缘唤出列表/设置与 ESC 返回。<strong>暂不支持纯血鸿蒙（HarmonyOS NEXT / 5.x+）</strong>，因为纯血鸿蒙已移除 Android APK 运行环境。
             </div>
           </details>
           <details class="faq-item">
