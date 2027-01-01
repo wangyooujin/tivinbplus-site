@@ -9,7 +9,8 @@
 <p>
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://wangyooujin.github.io/tivinbplus-site/">Website</a> ·
-  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14">Android TV / HarmonyOS v1.0.14</a>
+  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.16">Android TV / HarmonyOS v1.0.16</a> ·
+  <a href="https://afdian.com/a/tivinbplus">Afdian (Pro &amp; Support)</a>
 </p>
 
 <p>
@@ -19,6 +20,8 @@
 </div>
 
 > **Disclaimer:** tivinbplus is strictly a media player tool. It does **not** include, provide, sell, or recommend any TV channels, playlists, or third-party IPTV subscriptions. Bring your own legally obtained M3U/M3U8 playlists or Xtream Codes credentials.
+
+> **Pro License & Support Development:** tivinbplus is officially on Afdian! Get an Android TV / HarmonyOS 2.0–4.3 Pro lifetime license key (early-bird ¥16.8, up to 3 devices, self-service device unbinding) or support ongoing development at **[afdian.com/a/tivinbplus](https://afdian.com/a/tivinbplus)**.
 
 ## Screenshots
 
@@ -46,16 +49,16 @@
 
 | Platform | Requirements | Current Version | Status / Download |
 | :--- | :--- | :--- | :--- |
-| **Android TV / HarmonyOS** | Android TV 8.0+ / HarmonyOS 2.0–4.3 (excludes HarmonyOS NEXT 5.x+) · `arm64-v8a` / `armeabi-v7a` / Universal | `v1.0.14` (2026-12-31) | [64-bit (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-arm64-v8a.apk) · [32-bit (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-armeabi-v7a.apk) · [Universal (5.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-tv.apk) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14) |
+| **Android TV / HarmonyOS** | Android TV 8.0+ / HarmonyOS 2.0–4.3 (excludes HarmonyOS NEXT 5.x+) · `arm64-v8a` / `armeabi-v7a` / Universal | `v1.0.16` (2026-12-31) | [64-bit (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-arm64-v8a.apk) · [32-bit (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-armeabi-v7a.apk) · [Universal (6.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-tv.apk) · [Release Notes](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.16) |
 | **Apple TV (tvOS)** | tvOS 17+ | App Store / TestFlight | In preparation |
 | **macOS** | macOS 14+ · Apple Silicon (`arm64`) | App Store / TestFlight | In preparation |
 
-### Android TV / HarmonyOS v1.0.14 SHA-256 Checksums
+### Android TV / HarmonyOS v1.0.16 SHA-256 Checksums
 
 ```text
-arm64-v8a:   8652bab98e5d349a7a21427c2b8ef9beb531ab0aa9f4128fb79044b3af2a2a0d
-armeabi-v7a: 371f40cbead43635c734854a3003f0c223108b920ad47e47e5fd4a24a1f303f0
-universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
+arm64-v8a:   2d1468fac5b839193a26cd5380771f96760c113ccc9a19849c5b9bb79a25a137
+armeabi-v7a: 841e32e144934c17f9cb40629c3ab9aeb89424b841419b01a7b1110b3b3f4796
+universal:   0a59f21568dfb58d9078a6b406459e612a71af68df14113676c746735f08e77f
 ```
 
 ### Android TV & HarmonyOS Installation
@@ -63,7 +66,7 @@ universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
 1. **Android TV**: Enable installing apps from unknown sources in TV settings and install the APK via USB or a file manager, or install over ADB:
 
 ```bash
-adb connect <TV-IP>:5555 && adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk
+adb connect <TV-IP>:5555 && adb install -r tivinbplus-1.0.16-android-arm64-v8a.apk
 ```
 
 2. **Huawei Vision / HarmonyOS 2.0–4.3**: Copy the APK to a USB drive (enable external app installs in TV settings) or push it via the Huawei AI Life app. Pointer/air-mouse remotes (including Huawei Lingxi) are supported. **Pure HarmonyOS NEXT (5.x+) is not supported.**
@@ -100,6 +103,7 @@ This repository hosts the official product site (GitHub Pages) and release distr
 ## Links & Support
 
 - **Website:** https://wangyooujin.github.io/tivinbplus-site/
+- **Afdian (Pro License & Support):** https://afdian.com/a/tivinbplus
 - **Support & Feedback:** [support.html](./support.html) · `wangyooujin@gmail.com`
 - **Privacy Policy:** [privacy.html](./privacy.html)
 

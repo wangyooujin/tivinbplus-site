@@ -9,7 +9,8 @@
 <p>
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://wangyooujin.github.io/tivinbplus-site/">官网</a> ·
-  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14">Android TV / 兼容鸿蒙 v1.0.14</a>
+  <a href="https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.16">Android TV / 兼容鸿蒙 v1.0.16</a> ·
+  <a href="https://afdian.com/a/tivinbplus">爱发电（获取 Pro / 支持开发）</a>
 </p>
 
 <p>
@@ -19,6 +20,8 @@
 </div>
 
 > **免责声明：** tivinbplus 仅提供本地播放器能力，**不内置、不提供、不推荐**任何电视频道或第三方 IPTV 订阅源。请仅导入你合法拥有的 M3U / M3U8 列表或 Xtream Codes 账号。
+
+> **获取 Pro / 支持开发：** tivinbplus 已正式入驻爱发电！Android TV / 兼容鸿蒙（HarmonyOS 2.0–4.3）Pro 终身买断激活码（早鸟价 ¥16.8，最多绑定 3 台设备，换机可自助解绑）可前往 **[爱发电官方主页](https://afdian.com/a/tivinbplus)** 获取。
 
 ## 界面预览
 
@@ -46,16 +49,16 @@
 
 | 平台 | 系统要求 | 当前版本 | 状态 / 下载 |
 | :--- | :--- | :--- | :--- |
-| **Android TV / 兼容鸿蒙** | Android TV 8.0+ / HarmonyOS 2.0–4.3（不含纯血鸿蒙 5.x+）· `arm64-v8a` / `armeabi-v7a` / 通用合包 | `v1.0.14` (2026-12-31) | [64 位推荐 (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-arm64-v8a.apk) · [32 位 (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-armeabi-v7a.apk) · [通用合包 (5.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.14/tivinbplus-1.0.14-android-tv.apk) · [更新日志](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.14) |
+| **Android TV / 兼容鸿蒙** | Android TV 8.0+ / HarmonyOS 2.0–4.3（不含纯血鸿蒙 5.x+）· `arm64-v8a` / `armeabi-v7a` / 通用合包 | `v1.0.16` (2026-12-31) | [64 位推荐 (4.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-arm64-v8a.apk) · [32 位 (3.9M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-armeabi-v7a.apk) · [通用合包 (6.0M)](https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-tv.apk) · [更新日志](https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.16) |
 | **Apple TV (tvOS)** | tvOS 17+ | App Store / TestFlight | 提审筹备中 |
 | **macOS** | macOS 14+ · Apple Silicon (`arm64`) | App Store / TestFlight | 提审筹备中 |
 
-### Android TV / 兼容鸿蒙 v1.0.14 SHA-256 校验值
+### Android TV / 兼容鸿蒙 v1.0.16 SHA-256 校验值
 
 ```text
-arm64-v8a:   8652bab98e5d349a7a21427c2b8ef9beb531ab0aa9f4128fb79044b3af2a2a0d
-armeabi-v7a: 371f40cbead43635c734854a3003f0c223108b920ad47e47e5fd4a24a1f303f0
-universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
+arm64-v8a:   2d1468fac5b839193a26cd5380771f96760c113ccc9a19849c5b9bb79a25a137
+armeabi-v7a: 841e32e144934c17f9cb40629c3ab9aeb89424b841419b01a7b1110b3b3f4796
+universal:   0a59f21568dfb58d9078a6b406459e612a71af68df14113676c746735f08e77f
 ```
 
 ### Android TV / 兼容鸿蒙安装说明
@@ -63,7 +66,7 @@ universal:   e3b6c69f3b878a99cfe6bfce60415f2340bb7f71aa17c78239f0ac5d88038afb
 1. **Android TV**：在电视“安全与限制”中允许安装未知来源应用，通过 U 盘或文件管理器安装 APK；若已开启网络调试，也可用 ADB 安装：
 
 ```bash
-adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.14-android-arm64-v8a.apk
+adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.16-android-arm64-v8a.apk
 ```
 
 2. **华为鸿蒙智慧屏（HarmonyOS 2.0–4.3）**：将 APK 拷入 U 盘插入电视（在设置中允许安装外部来源应用），或通过手机「智慧生活」App 推送安装；已适配灵犀指向遥控器。**暂不支持纯血鸿蒙（HarmonyOS NEXT / 5.x+）**。
@@ -100,6 +103,7 @@ adb connect <电视IP>:5555 && adb install -r tivinbplus-1.0.14-android-arm64-v8
 ## 链接与支持
 
 - **官网：** https://wangyooujin.github.io/tivinbplus-site/
+- **爱发电（Pro 激活码 / 支持开发）：** https://afdian.com/a/tivinbplus
 - **技术支持与反馈：** [support.html](./support.html) · `wangyooujin@gmail.com`
 - **隐私政策：** [privacy.html](./privacy.html)
 
