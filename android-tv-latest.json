@@ -1,34 +1,34 @@
 {
-  "version": "1.0.16",
-  "tag_name": "v1.0.16",
-  "apk_name": "tivinbplus-1.0.16-android-tv.apk",
-  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-tv.apk",
+  "version": "1.0.17",
+  "tag_name": "v1.0.17",
+  "apk_name": "tivinbplus-1.0.17-android-tv.apk",
+  "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-tv.apk",
   "mirror_urls": [
-    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-tv.apk"
+    "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-tv.apk"
   ],
-  "size": 6253441,
-  "sha256": "0a59f21568dfb58d9078a6b406459e612a71af68df14113676c746735f08e77f",
+  "size": 6283609,
+  "sha256": "6feae4555f5941a6948a3ed7bb66a7460eb57df0bf9358ed31f58847da8ddc83",
   "abis": {
     "arm64-v8a": {
-      "apk_name": "tivinbplus-1.0.16-android-arm64-v8a.apk",
-      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-arm64-v8a.apk",
+      "apk_name": "tivinbplus-1.0.17-android-arm64-v8a.apk",
+      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-arm64-v8a.apk",
       "mirror_urls": [
-        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-arm64-v8a.apk"
+        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-arm64-v8a.apk"
       ],
-      "size": 4185047,
-      "sha256": "2d1468fac5b839193a26cd5380771f96760c113ccc9a19849c5b9bb79a25a137"
+      "size": 4206415,
+      "sha256": "b75843c29fc188f503e690bad3a0ac0ef99a383cdeb522a67dd4543ada80f3da"
     },
     "armeabi-v7a": {
-      "apk_name": "tivinbplus-1.0.16-android-armeabi-v7a.apk",
-      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-armeabi-v7a.apk",
+      "apk_name": "tivinbplus-1.0.17-android-armeabi-v7a.apk",
+      "apk_url": "https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-armeabi-v7a.apk",
       "mirror_urls": [
-        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.16/tivinbplus-1.0.16-android-armeabi-v7a.apk"
+        "https://ghproxy.net/https://github.com/wangyooujin/tivinbplus-site/releases/download/v1.0.17/tivinbplus-1.0.17-android-armeabi-v7a.apk"
       ],
-      "size": 4099673,
-      "sha256": "841e32e144934c17f9cb40629c3ab9aeb89424b841419b01a7b1110b3b3f4796"
+      "size": 4121765,
+      "sha256": "898e5cdef04e1a9b8edeee1c43fb1df136a06bab76101b85a1449ac82f64fccb"
     }
   },
-  "notes": "频道切换优化",
-  "date": "2026-12-31",
-  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.16"
+  "notes": "增加频道去重(自动测速最快频道)功能 统一增加多源频道标识 这里祝各位老铁们新年快乐~~",
+  "date": "2027-01-01",
+  "html_url": "https://github.com/wangyooujin/tivinbplus-site/releases/tag/v1.0.17"
 }
